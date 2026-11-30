@@ -1,25 +1,139 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## Identitas & Kompetensi Target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+- **Nama & NIM:** Olsen Danilson Sitohang (18225061)
+- **Kelas:** K1 Sistem dan Teknologi Informasi, Institut Teknologi Bandung
+- **Peran Komunikator:** Pengembang Solusi & Koordinator Uji Coba (*Student Contributor*)
+- **Kompetensi Target:** Memilih peran AI secara proporsional pada tahap persiapan komunikasi, membatasi kewenangan AI melalui pagar pengaman (*human-centered prompting*), melakukan verifikasi serta revisi manusia secara ketat terhadap keluaran AI, dan mempertahankan otoritas moral serta keaslian relasi dengan mitra lapangan.
 
-## Evidence wajib
+---
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+## Communication Design: Persons, Characters, Objective & TAIDA State
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+### Pemetaan Pribadi, Peran (*Characters*) & Otoritas Manusia
+
+1. **Olsen Danilson Sitohang (Komunikator & Pengembang Sistem — Lapis Otoritas Puncak):** Bertanggung jawab penuh atas akurasi data teknis, kejujuran batasan sistem, dan pemeliharaan relasi dengan mitra stan. AI tidak diberi mandat untuk berbicara langsung atas nama Olsen.
+2. **Pak Hendra (Pemilik Stan Kantin — Pemegang Otoritas Operasional Stan):** Peninjau dan pemberi persetujuan akhir (*final approval*) untuk setiap informasi publik yang menyangkut jam operasional, alur pembayaran, dan aturan di stannya.
+3. **Mbak Maya (Staf Kasir Utama — Pelaksana Garis Depan):** Mitra kerja yang memahami ritme transaksi harian dan penggunaan buku nota cadangan; martabat serta kenyamanan kerjanya wajib dilindungi dari bahasa mesin yang menyudutkan.
+4. **Pengunjung Kantin Kampus (Pembaca / Penerima Informasi):** Mahasiswa dan staf yang membutuhkan lembar Tanya-Jawab (FAQ) singkat dan akurat mengenai pembaruan uji coba minggu kedua (10–17 November 2026) berdasarkan 19 catatan masukan di kotak saran anonim.
+
+### Objective & TAIDA State Map
+
+- **Objective Komunikasi:** Menyusun lembar pembaruan informasi dan FAQ minggu kedua uji coba Draf Kasir 1-Klik & Papan Antrean TV Lokal di Stan Pak Hendra secara jernih dan jujur—menjawab pertanyaan pengunjung tanpa menjanjikan fitur yang belum tersedia serta tanpa mendelegasikan keputusan relasional kepada AI.
+- **TAIDA State Map:**
+  - **Target:** Pengunjung kantin dan mitra stan yang membaca lembar pembaruan informasi minggu kedua uji coba.
+  - **Attention:** Menyadari bahwa masukan pengunjung pada minggu pertama telah dibaca dan ditindaklanjuti secara terbuka.
+  - **Interest:** Memahami cara kerja layar TV antrean lokal (rata-rata catat kasir 2,1 detik, 0% salah nota dapur) serta alasan teknis mengapa fitur tertentu belum aktif.
+  - **Desire:** Merasakan kepastian dan rasa percaya terhadap transparansi uji coba tanpa ekspektasi keliru.
+  - **Action:** Melakukan pemesanan langsung di meja kasir, memantau nomor antrean di layar TV, dan menyampaikan pengecualian/keluhan langsung kepada petugas manusia (bukan bot otomatis).
+
+### Pembagian Peran Manusia vs. AI (Arsitektur 3 Lapis)
+
+| Tugas Komunikasi | Peran AI (*AI Role*) | Tingkat Risiko | Tanggung Jawab & Otoritas Manusia (*Human-in-the-Loop*) |
+|---|---|---|---|
+| Mengelompokkan tema 19 catatan kotak saran anonim | **Kopilot** (Pengelompok pola) | Hijau (Rendah) | Olsen menghapus seluruh identitas/konteks sensitif sebelum input dan memeriksa ulang hasil pengelompokan tema. |
+| Menyusun draf awal jawaban FAQ berbahasa sederhana | **Penerjemah & Kopilot** (Penyusun draf) | Kuning (Sedang) | Olsen memeriksa halusinasi fakta, menghapus klaim berlebih, dan menyesuaikan nada agar menghormati staf kasir. |
+| Meninjau kebenaran jam operasional & aturan stan | **Tidak Digunakan** | Kuning (Sedang) | Pak Hendra dan Mbak Maya memverifikasi kesesuaian draf dengan kondisi riil dapur dan meja kasir. |
+| Menangani komplain pembeli, permintaan maaf, atau evaluasi beban kerja kasir | **Tidak Digunakan** (*Dilarang*) | Merah (Tinggi) | Olsen, Pak Hendra, dan Mbak Maya berkomunikasi langsung secara tatap muka dengan empati penuh. |
+
+---
+
+## Prompt, Output AI & Human Revision
+
+### Prompt Berpusat pada Manusia (*Human-Centered Prompt*)
+
+Prompt disusun dengan menerapkan tiga pagar pengaman (*Pagar Pengaman*, *Konteks Relasi*, dan *Batas Tindakan*) menggunakan data yang telah dianonimkan:
+
+> "Saya adalah mahasiswa pengembang uji coba sistem kasir 1-klik dan papan antrean TV lokal di satu stan kantin kampus. Bantu saya mengelompokkan ringkasan 19 catatan masukan anonim berikut menjadi 3 poin Tanya-Jawab (FAQ) singkat dalam bahasa Indonesia yang ramah dan mudah dipahami pengunjung kantin.  
+> **Fakta yang wajib dipakai:** (1) Uji coba berlangsung 3–17 November 2026 hanya di satu stan; (2) Rata-rata waktu catat kasir 2,1 detik dan 0% salah nota dapur pada uji awal; (3) Sistem berjalan lokal tanpa internet sehingga belum bisa pesan/bayar dari HP dan belum menampilkan estimasi menit tunggu; (4) Buku nota kertas tetap siaga di meja kasir.  
+> **Pagar pengaman & batas tindakan:** Jangan mengarang fitur yang belum ada, jangan mengklaim sistem sebagai kebijakan resmi seluruh kampus, dan hindari kalimat yang merendahkan cara kerja kasir manual. Tandai bagian yang perlu saya konfirmasi langsung ke pemilik stan sebelum dipublikasikan."
+
+### Analisis Output Mentah AI & Temuan Bahaya AI
+
+Meskipun prompt telah diberi batasan, keluaran mentah AI masih memunculkan empat kekeliruan yang termasuk dalam kategori bahaya AI:
+
+1. **Kekeliruan / Halusinasi Fakta:** AI menulis *"Layar TV menampilkan estimasi sisa waktu masak secara otomatis dalam hitungan menit"* — padahal di fakta input tertulis bahwa fitur estimasi waktu tunggu **belum tersedia** dan baru berupa usulan pengunjung.
+2. **Kesalahan Kewenangan (*Authority Overreach*):** AI mengubah *"uji coba terbatas di satu stan hingga 17 November 2026"* menjadi *"layanan digital baru Kantin Kampus ITB"*, yang melampaui otoritas Olsen sebagai mahasiswa kontributor.
+3. **Hilangnya Keaslian & Nada Menyudutkan:** AI menulis *"Menggantikan pencatatan kasir tradisional yang lambat dan sering keliru"*, yang terdengar seperti serangan terhadap Mbak Maya dan bertentangan dengan memori relasi kerja di stan.
+4. **Klaim Absolut Tidak Terverifikasi:** AI menambahkan kalimat *"Dijamin bebas antre di jam makan siang"*, yang bertentangan dengan fakta lapangan bahwa antrean fisik pemesanan awal tetap terjadi pada pukul 12.15 WIB.
+
+### Tabel Revisi Manusia (*Human Revision Log*)
+
+| Output Mentah AI | Revisi Manusia (Olsen & Mitra Stan) | Alasan & Prinsip Etik |
+|---|---|---|
+| *"Layar TV menampilkan estimasi sisa waktu masak secara otomatis dalam hitungan menit."* | *"Layar TV menampilkan status antrean (Sedang Dimasak / Siap Diambil). Fitur estimasi menit tunggu belum tersedia dan sedang kami catat sebagai bahan evaluasi."* | **Akurasi Fakta:** Menghapus halusinasi AI agar pengunjung tidak kecewa oleh fitur fiktif. |
+| *"Layanan digital baru Kantin Kampus ITB."* | *"Uji coba terbatas di Stan Pak Hendra (3–17 November 2026) atas izin pemilik stan dan Sarpras."* | **Batas Kewenangan:** Mencegah klaim otoritas resmi kampus yang bukan wewenang mahasiswa. |
+| *"Menggantikan pencatatan kasir tradisional yang lambat dan sering keliru."* | *"Membantu mempercepat pencatatan pesanan saat jam ramai, dengan buku nota kertas tetap siaga di meja kasir."* | **Martabat Relasi:** Melindungi harga diri staf kasir dan menjaga kesepakatan *backup* manual. |
+| *"Dijamin bebas antre di jam makan siang."* | *"Mempercepat pencatatan di kasir menjadi rata-rata 2,1 detik, meski pemesanan tetap dilakukan langsung di meja kasir."* | **Kejujuran Batas:** Menghindari janji berlebihan (*overpromising*) yang merusak kepercayaan publik. |
+
+---
+
+## Transkrip Dialog Utama (Verifikasi Lapangan & Pemulihan Konteks)
+
+Berikut adalah transkrip lengkap percakapan lisan saat Olsen memverifikasi draf hasil revisi bersama pemilik stan dan staf kasir sebelum ditempel di meja stan, dalam bentuk teks utuh tanpa tautan atau lampiran berkas:
+
+- **Olsen (Communicator):** "Pak Hendra dan Mbak Maya, dari 19 catatan di kotak saran minggu pertama, pertanyaan terbanyak pengunjung adalah soal apakah bisa pesan dari HP, kapan jam layanan layar TV dimulai, dan apakah ada estimasi waktu tunggu. Saya sudah menyusun draf 3 poin FAQ singkat dengan bantuan AI untuk merapikan bahasanya, lalu saya koreksi bagian-bagian yang keliru. Sebelum saya cetak, saya ingin Bapak dan Mbak Maya periksa dulu apakah isinya sudah sesuai dengan kondisi kerja di stan."
+- **Pak Hendra (Pemilik Stan):** *(Membaca draf lembar FAQ dengan teliti)* "Bahasa penjelasannya enak dibaca dek, jelas bahwa ini masih uji coba di stan kita saja dan belum bisa pesan online. Cuma di poin pertama ini tertulis layar antrean aktif mulai pukul 10.00 WIB. Padahal jam 10.00 sampai 10.30 itu Mbak Maya dan dapur masih sibuk menyiapkan bumbu dan gorengan awal, kasir baru siap melayani penuh pukul 10.30 WIB."
+- **Olsen (Communicator):** "Wah, untung Bapak cek detail jamnya. Tadi AI menyusun jam 10.00 berdasarkan asumsi jam buka umum kantin. Saya ubah langsung menjadi aktif pukul 10.30 sampai 14.00 WIB sesuai jadwal siap saji stan Bapak."
+- **Mbak Maya (Kasir):** "Saya juga lega dek karena di tulisan ini disebut buku nota kertas tetap ada di meja kasir sebagai cadangan, bukan dibilang sistem lama dihapus. Jadi pembeli juga ngerti kalau sewaktu-waktu saya pakai nota kertas saat listrik berkedip, itu memang bagian dari aturan uji coba."
+- **Olsen (Communicator):** "Betul Mbak. Kemarin sempat ada usulan teman untuk membuat bot balasan otomatis lewat QR WhatsApp kalau pembeli mau tanya status pesanan, tapi saya putuskan tidak memakai bot itu. Soalnya jumlah pertanyaan harian cuma sekitar 3 sampai 5 orang, dan kalau ada pembeli yang komplain pesanan tertukar atau minta tukar menu, bot otomatis justru bisa salah jawab dan bikin pembeli makin kesal. Lebih aman ditangani langsung oleh kita di meja stan."
+- **Pak Hendra (Pemilik Stan):** "Setuju sekali dek. Urusan komplain pembeli memang harus orang langsung yang ngomong biar enak dan jelas tanggung jawabnya. Setelah jam 10.30-nya diperbaiki, silakan ditempel di samping layar TV."
+
+---
+
+## Privacy, Authority, Risk Review & Alasan Tidak Menggunakan Lebih Banyak AI
+
+### 1. Tinjauan Privasi (*Data Minimization*)
+- Seluruh 19 catatan kotak saran disalin secara manual ke dalam ringkasan poin anonim sebelum dimasukkan ke AI.
+- Nama pribadi pemilik stan (Pak Hendra), nama kasir (Mbak Maya), nominal omzet harian, serta tulisan tangan/identitas pengunjung sama sekali tidak dimasukkan ke dalam sistem AI.
+
+### 2. Tinjauan Kewenangan (*Authority Boundaries*)
+- AI ditempatkan secara ketat pada **Lapis Bawah** (pengelompokan pola dan saran redaksional awal).
+- **Lapis Tengah** (verifikasi fakta teknis dan penyuntingan bias) dilakukan oleh Olsen, sedangkan **Lapis Puncak** (persetujuan publikasi di area stan) tetap dipegang penuh oleh Pak Hendra.
+
+### 3. Tinjauan Risiko & Alasan Tidak Menggunakan Lebih Banyak AI
+- **Larangan pada Domain Merah (*Relationship-Driven*):** Permintaan maaf atas keterlambatan makanan, penanganan pembeli yang kesal karena pesanan tertukar, maupun diskusi evaluasi beban kerja kasir dilarang menggunakan AI karena membutuhkan empati tulus dan kehadiran moral manusia.
+- **Alasan Menolak Otomasi Chatbot / Agen Terdelegasi:** Olsen secara sadar memutuskan untuk **tidak** membuat chatbot tanya-jawab otomatis bagi pengunjung kantin karena: (a) skala interaksi harian kecil (3–5 pertanyaan/hari) sehingga jauh lebih efektif dijawab langsung secara manusiawi; (b) pengecualian di lapangan (seperti permintaan ganti porsi atau pengembalian uang tunai) memerlukan otoritas keputusan manusia secara langsung; dan (c) agen AI otonom berisiko mengeluarkan halusinasi janji layanan yang sulit dibatalkan di hadapan pembeli.
+
+---
+
+## Verbatim Peer Feedback & Catatan Deklarasi Penggunaan AI
+
+### Transkrip Umpan Balik Pengamat (*Verbatim Peer Feedback*)
+
+> **Umpan Balik Pengamat (Rian - NIM 18225042):**
+> "Saya mengamati proses Olsen menggunakan AI dari awal penyusunan prompt hingga verifikasi akhir bersama Pak Hendra dan Mbak Maya. Hal yang paling menonjol adalah sikap kritis Olsen yang tidak menelan mentah-mentah keluaran AI—ia langsung menangkap empat kesalahan serius, termasuk halusinasi fitur estimasi waktu tunggu dan kalimat yang menyudutkan kasir manual. Selain itu, saat draf dibawa ke Pak Hendra, proses verifikasi manusia berhasil menemukan kesalahan jam buka operasional (10.00 vs 10.30 WIB) yang luput dari mesin. Keputusan Olsen untuk menolak penggunaan chatbot otomatis demi menjaga akuntabilitas komplain pembeli juga sangat tepat."
+
+### Catatan Deklarasi Penggunaan AI
+Peranti AI digunakan secara terbatas pada tahap persiapan sebagai **Kopilot** pengelompok tema catatan saran anonim dan **Penerjemah** bahasa teknis menjadi draf awal FAQ yang sederhana. Seluruh penyaringan data privasi, audit halusinasi, revisi redaksional, verifikasi operasional bersama pemilik stan dan kasir, transkrip dialog, serta keputusan akhir publikasi sepenuhnya dilakukan dan dipertanggungjawabkan oleh Olsen Danilson Sitohang.
+
+---
+
+## Self-Assessment
+
+| Dimensi Penilaian | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Pribadi, peran, memori relasi, dan batas otoritas antara manusia (Olsen, Pak Hendra, Mbak Maya) dan AI dipetakan tegas. |
+| **Objective & State** | 3 | *Objective* penyusunan FAQ minggu kedua dan peta transisi TAIDA dirumuskan terukur tanpa janji berlebih. |
+| **Repertoire, Language & AI** | 4 | Menerapkan *human-centered prompt*, mencatat output mentah AI, dan mendokumentasikan 4 revisi manusia secara sistematis. |
+| **Response & Adaptation** | 4 | Tinjauan langsung bersama Pak Hendra mengoreksi detail jam operasional (10.30 WIB) dan melindungi martabat kerja Mbak Maya. |
+| **Agreement, Action & Relationship** | 3 | Menjaga privasi data anonim, menetapkan pagar risiko Merah, dan memberikan alasan rasional untuk tidak memakai chatbot otomatis. |
+
+**Total Skor: 18 / 20 — Lanjut**
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
 :::
-
-{{< include ../includes/evidence-template.md >}}

@@ -79,6 +79,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -270,14 +299,26 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
-  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <li><a href="#identitas-konteks-negosiasi" id="toc-identitas-konteks-negosiasi" class="nav-link active" data-scroll-target="#identitas-konteks-negosiasi">Identitas &amp; Konteks Negosiasi</a></li>
+  <li><a href="#stakeholder-person-map-multi-state-taida" id="toc-stakeholder-person-map-multi-state-taida" class="nav-link" data-scroll-target="#stakeholder-person-map-multi-state-taida">Stakeholder Person Map &amp; Multi-State TAIDA</a></li>
+  <li><a href="#positioninterest-analysis-options-trade-offs" id="toc-positioninterest-analysis-options-trade-offs" class="nav-link" data-scroll-target="#positioninterest-analysis-options-trade-offs">Position–Interest Analysis, Options &amp; Trade-Offs</a>
+  <ul class="collapse">
+  <li><a href="#menyelam-di-bawah-permukaan-posisi-vs-kepentingan" id="toc-menyelam-di-bawah-permukaan-posisi-vs-kepentingan" class="nav-link" data-scroll-target="#menyelam-di-bawah-permukaan-posisi-vs-kepentingan">Menyelam di Bawah Permukaan (Posisi vs Kepentingan)</a></li>
+  <li><a href="#opsi-solusi-analisis-trade-off-dihasilkan-sebelum-penilaian" id="toc-opsi-solusi-analisis-trade-off-dihasilkan-sebelum-penilaian" class="nav-link" data-scroll-target="#opsi-solusi-analisis-trade-off-dihasilkan-sebelum-penilaian">Opsi Solusi &amp; Analisis Trade-Off (Dihasilkan Sebelum Penilaian)</a></li>
+  </ul></li>
+  <li><a href="#negotiation-evidence-transkrip-dialog-meja-bundar" id="toc-negotiation-evidence-transkrip-dialog-meja-bundar" class="nav-link" data-scroll-target="#negotiation-evidence-transkrip-dialog-meja-bundar">Negotiation Evidence (Transkrip Dialog Meja Bundar)</a></li>
+  <li><a href="#agreement-specific-dissent-ambang-evaluasi" id="toc-agreement-specific-dissent-ambang-evaluasi" class="nav-link" data-scroll-target="#agreement-specific-dissent-ambang-evaluasi">Agreement, Specific Dissent &amp; Ambang Evaluasi</a>
+  <ul class="collapse">
+  <li><a href="#formula-kesepakatan-presisi-6-elemen" id="toc-formula-kesepakatan-presisi-6-elemen" class="nav-link" data-scroll-target="#formula-kesepakatan-presisi-6-elemen">Formula Kesepakatan Presisi (6 Elemen)</a></li>
+  <li><a href="#catatan-ketidaksetujuan-spesifik-specific-dissent" id="toc-catatan-ketidaksetujuan-spesifik-specific-dissent" class="nav-link" data-scroll-target="#catatan-ketidaksetujuan-spesifik-specific-dissent">Catatan Ketidaksetujuan Spesifik (<em>Specific Dissent</em>)</a></li>
+  </ul></li>
+  <li><a href="#relationship-review-verbatim-peer-feedback-ai-statement" id="toc-relationship-review-verbatim-peer-feedback-ai-statement" class="nav-link" data-scroll-target="#relationship-review-verbatim-peer-feedback-ai-statement">Relationship Review, Verbatim Peer Feedback &amp; AI Statement</a>
+  <ul class="collapse">
+  <li><a href="#evaluasi-jalur-ganda-dual-track-evaluation" id="toc-evaluasi-jalur-ganda-dual-track-evaluation" class="nav-link" data-scroll-target="#evaluasi-jalur-ganda-dual-track-evaluation">Evaluasi Jalur Ganda (<em>Dual-Track Evaluation</em>)</a></li>
+  <li><a href="#transkrip-umpan-balik-pengamat-verbatim-peer-feedback" id="toc-transkrip-umpan-balik-pengamat-verbatim-peer-feedback" class="nav-link" data-scroll-target="#transkrip-umpan-balik-pengamat-verbatim-peer-feedback">Transkrip Umpan Balik Pengamat (<em>Verbatim Peer Feedback</em>)</a></li>
+  <li><a href="#catatan-deklarasi-penggunaan-ai" id="toc-catatan-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#catatan-deklarasi-penggunaan-ai">Catatan Deklarasi Penggunaan AI</a></li>
+  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-Assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
   </ul></li>
@@ -315,136 +356,232 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="kompetensi-target" class="level2">
-<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.</p>
-</section>
-<section id="evidence-wajib" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
+<section id="identitas-konteks-negosiasi" class="level2">
+<h2 class="anchored" data-anchor-id="identitas-konteks-negosiasi">Identitas &amp; Konteks Negosiasi</h2>
 <ul>
-<li>Stakeholder person map dan multi-state TAIDA.</li>
-<li>Position–interest analysis, common ground, dan options.</li>
-<li>Negotiation evidence, agreement/dissent, dan relationship review.</li>
+<li><strong>Nama &amp; NIM:</strong> Olsen Danilson Sitohang (18225061)</li>
+<li><strong>Kelas:</strong> K1 Sistem dan Teknologi Informasi, Institut Teknologi Bandung</li>
+<li><strong>Peran Komunikator:</strong> Pengembang Sistem &amp; Fasilitator Deliberasi Meja Bundar</li>
+<li><strong>Konteks Kasus:</strong> Setelah uji coba terbatas (<em>pilot test</em>) 20 transaksi berhasil pada Minggu 10, muncul kebutuhan untuk menyepakati aturan operasional harian Draf Kasir 1-Klik &amp; Papan Antrean TV Dinamis di Kantin Kampus ITB yang melibatkan 4 pemangku kepentingan dengan posisi, wewenang, dan keadaan TAIDA yang berbeda.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-11.html">Buka contoh fiktif Minggu 11</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
+<hr>
 </section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
-</section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
-</section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<section id="stakeholder-person-map-multi-state-taida" class="level2">
+<h2 class="anchored" data-anchor-id="stakeholder-person-map-multi-state-taida">Stakeholder Person Map &amp; Multi-State TAIDA</h2>
+<p>Pemetaan berikut membedakan setiap pemangku kepentingan sebagai pribadi dan peran nyata (bukan kategori umum), lengkap dengan posisi di permukaan, kepentingan batin, kendala wewenang, nilai yang tidak bisa ditawar, serta keadaan TAIDA awal:</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
+<th>Pribadi &amp; Peran</th>
+<th>Posisi (Tuntutan Kaku)</th>
+<th>Kepentingan &amp; Nilai Tidak Ditawar</th>
+<th>Kendala &amp; Wewenang (<em>Authority</em>)</th>
+<th>State TAIDA Awal</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Pak Hendra</strong> (Pemilik Stan Utama)</td>
+<td>“Saya mau sistem ini dipakai harian, asal 100% gratis dan tanpa potongan komisi pembayaran.”</td>
+<td><strong>Kepentingan:</strong> Margin keuntungan tipis terjaga; uang penjualan harus cair tunai sore hari untuk belanja pasar subuh.<br><strong>Nilai:</strong> Kemandirian usaha &amp; keamanan modal harian.</td>
+<td>Memegang <strong>wewenang final</strong> izin alat &amp; alur transaksi di stannya, tetapi terbatas modal investasi perangkat.</td>
+<td><strong>Desire</strong> (Ingin melanjutkan setelah melihat hasil pilot, namun sensitif pada biaya).</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Mbak Maya</strong> (Staf Kasir Stan)</td>
+<td><em>(Awalnya diam)</em> “Saya ikut keputusan Pak Hendra saja, asal jangan disuruh input dua kali dan buku nota tetap ada.”</td>
+<td><strong>Kepentingan:</strong> Beban kerja terkendali saat jam puncak (11.30–12.30 WIB), tidak gugup salah pencet, dan posisi kerja tetap aman.<br><strong>Nilai:</strong> Martabat pekerjaan &amp; ketenangan batin saat bekerja.</td>
+<td><strong>Daya struktural rendah</strong> (tidak menentukan kebijakan), namun menanggung <strong>risiko operasional terbesar</strong> di garis depan.</td>
+<td><strong>Interest (Reserved)</strong> (Menyukai tombol 1-klik, tetapi segan bicara di depan pemilik &amp; pihak kampus).</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Pak Budi</strong> (Koordinator Sarpras &amp; Pengelola Kantin)</td>
+<td>“Layar TV antrean di area publik wajib memenuhi standar kabel listrik kampus dan terhubung ke portal resmi.”</td>
+<td><strong>Kepentingan:</strong> Keselamatan instalasi listrik di area makan umum, kerapian tata ruang, dan kepatuhan tata kelola.<br><strong>Nilai:</strong> Keselamatan publik &amp; ketertiban administrasi kampus.</td>
+<td>Memegang <strong>technical &amp; facility clearance</strong> untuk pemasangan braket TV, jalur kabel, dan integrasi jaringan kampus.</td>
+<td><strong>Attention</strong> (Sadar masalah antrean kantin, namun hati-hati terhadap prototipe mandiri mahasiswa).</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Ari</strong> (Perwakilan Mahasiswa Pelanggan)</td>
+<td>“Mahasiswa harus bisa pesan dan bayar QRIS langsung dari HP sebelum ke kantin supaya tidak usah antre sama sekali.”</td>
+<td><strong>Kepentingan:</strong> Waktu istirahat kuliah hanya 50 menit (12.00–13.00 WIB); butuh kepastian porsi &amp; waktu tunggu.<br><strong>Nilai:</strong> Efisiensi waktu &amp; keadilan urutan antrean.</td>
+<td>Dapat memengaruhi adopsi atau penolakan mahasiswa pelanggan, tetapi tidak memiliki wewenang operasional dapur/stan.</td>
+<td><strong>Desire</strong> (Sangat menginginkan layanan cepat, menuntut fitur penuh sejak hari pertama).</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Common Ground (Titik Temu Kepentingan):</strong> Seluruh pihak sepakat bahwa kerumunan antrean jam 12.00–13.00 WIB dan kesalahan pesanan harus dikurangi secara nyata tanpa membahayakan keselamatan instalasi listrik, tanpa menambah beban input ganda bagi kasir, dan tanpa mengorbankan likuiditas harian pemilik stan.</p>
+<hr>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="positioninterest-analysis-options-trade-offs" class="level2">
+<h2 class="anchored" data-anchor-id="positioninterest-analysis-options-trade-offs">Position–Interest Analysis, Options &amp; Trade-Offs</h2>
+<section id="menyelam-di-bawah-permukaan-posisi-vs-kepentingan" class="level3">
+<h3 class="anchored" data-anchor-id="menyelam-di-bawah-permukaan-posisi-vs-kepentingan">Menyelam di Bawah Permukaan (Posisi vs Kepentingan)</h3>
+<ol type="1">
+<li><strong>Konflik Kecepatan vs Likuiditas &amp; Keamanan (Ari vs Pak Hendra &amp; Pak Budi):</strong>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><em>Posisi Ari:</em> Wajib ada <em>mobile pre-order</em> dan pembayaran QRIS terintegrasi sejak peluncuran.</li>
+<li><em>Kepentingan Tersembunyi:</em> Ari hanya ingin kepastian tidak terlambat masuk kuliah jam 13.00. Sementara Pak Hendra membutuhkan uang tunai/cair langsung pukul 16.00 WIB untuk belanja bahan pasar esok pagi (khawatir pencairan <em>payment gateway</em> tertunda T+1), dan Pak Budi melarang integrasi transaksi keuangan ke jaringan kampus sebelum audit keamanan selesai.</li>
+</ul></li>
+<li><strong>Ilusi Keheningan &amp; Ilusi Kekuasaan (Mbak Maya):</strong>
+<ul>
+<li>Saat Pak Hendra, Pak Budi, dan Ari berdebat tentang fitur dan kebijakan, Mbak Maya terdiam. Fasilitator membaca ini bukan sebagai persetujuan (<em>Ilusi Keheningan</em>), melainkan rasa sungkan karena perbedaan hierarki (<em>Ilusi Kekuasaan</em>), padahal Mbak Maya yang akan menanggung beban jika sistem macet.</li>
+</ul></li>
+</ol>
+</section>
+<section id="opsi-solusi-analisis-trade-off-dihasilkan-sebelum-penilaian" class="level3">
+<h3 class="anchored" data-anchor-id="opsi-solusi-analisis-trade-off-dihasilkan-sebelum-penilaian">Opsi Solusi &amp; Analisis Trade-Off (Dihasilkan Sebelum Penilaian)</h3>
+<ul>
+<li><strong>Opsi 1 — Peluncuran Penuh Sekaligus (<em>Big Bang</em>):</strong> Kasir 1-klik + TV antrean + <em>mobile pre-order</em> QRIS langsung aktif.
+<ul>
+<li><em>Trade-off:</em> Memenuhi seluruh tuntutan mahasiswa, tetapi berisiko tinggi ditolak Pak Budi (masalah keamanan jaringan) dan membebani Mbak Maya dengan antrean fisik sekaligus pesanan online secara bersamaan.</li>
+</ul></li>
+<li><strong>Opsi 2 — Implementasi Bertahap (<em>Phased Roll-Out</em> 2 Tahap):</strong>
+<ul>
+<li><strong>Tahap 1 (2 Minggu Pertama):</strong> Operasional harian Draf Kasir 1-Klik (<em>offline-first</em>) + Layar TV Antrean publik dengan jalur kabel rapi bersertifikat (<em>safety duct</em>), pembayaran tetap tunai/QRIS statis stan yang langsung cair, dan buku nota kertas tetap siaga di meja kasir.</li>
+<li><strong>Tahap 2 (Bersyarat):</strong> Penayangan status antrean <em>read-only</em> pada kanal informasi mahasiswa hanya dibuka setelah evaluasi 2 minggu dan <em>technical clearance</em> dari Pak Budi.</li>
+<li><em>Trade-off:</em> Menjaga keselamatan listrik, likuiditas harian stan, dan ketenangan kerja kasir, meskipun mahasiswa belum bisa memesan dari jarak jauh. <strong>(OPSI DIPILIH)</strong></li>
+</ul></li>
+<li><strong>Opsi 3 — Status Quo Manual:</strong> Tetap memakai nota kertas tanpa layar TV.
+<ul>
+<li><em>Trade-off:</em> Nol biaya teknis, tetapi masalah 9,37% kesalahan nota dan antrean 18 menit terus berulang.</li>
+</ul></li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="negotiation-evidence-transkrip-dialog-meja-bundar" class="level2">
+<h2 class="anchored" data-anchor-id="negotiation-evidence-transkrip-dialog-meja-bundar">Negotiation Evidence (Transkrip Dialog Meja Bundar)</h2>
+<p>Berikut adalah transkrip lengkap simulasi negosiasi empat pihak beserta fasilitator dalam bentuk teks utuh tanpa tautan atau lampiran berkas:</p>
+<ul>
+<li><strong>Olsen (Fasilitator):</strong> “Terima kasih Pak Hendra, Pak Budi, Mbak Maya, dan Ari sudah meluangkan waktu. Kita punya tujuan yang sama: membuat layanan jam makan siang cepat dan tertib. Sebelum membahas teknis, mari kita dengarkan kebutuhan utama masing-masing. Ari dan Pak Budi sudah menyampaikan soal kepastian antrean dan keamanan instalasi kabel. Saya perhatikan Mbak Maya dari tadi belum bersuara. Karena Mbak Maya yang setiap hari memegang langsung proses di kasir, menurut Mbak Maya apa yang paling penting supaya sistem ini benar-benar membantu dan bukan malah merepotkan?”</li>
+<li><strong>Mbak Maya (Kasir):</strong> <em>(Tampak sedikit terkejut lalu menjawab dengan jujur)</em> “Terima kasih sudah ditanya dek. Terus terang saya sempat diam karena takut salah bicara di depan Pak Hendra dan Pak Budi. Buat saya, yang penting saya tidak disuruh mencatat dua kali—sekali di tablet, sekali di laporan kampus—dan buku nota kertas tetap boleh ditaruh di sebelah saya buat jaga-jaga kalau layar macet.”</li>
+<li><strong>Pak Budi (Koordinator Sarpras):</strong> “Soal pencatatan kampus, pihak Sarpras tidak meminta kasir mengisi laporan ganda kok Mbak. Yang kami tekankan hanya dua: kabel daya TV antrean harus masuk pelindung kabel (<em>cable duct</em>) agar tidak tersandung pembeli, dan alat tidak boleh memakai jalur Wi-Fi internal administrasi kampus.”</li>
+<li><strong>Olsen (Fasilitator):</strong> “Nah, di sini terlihat titik temunya. Sistem kita berjalan 100% <em>offline-first</em> lewat jaringan lokal mandiri tanpa menyentuh Wi-Fi administrasi kampus, dan Mbak Maya cukup tekan 1-klik di tablet tanpa input ganda. Sekarang bagaimana dengan usulan Ari soal <em>pre-order</em> dan pembayaran dari HP mahasiswa?”</li>
+<li><strong>Pak Hendra (Pemilik Stan):</strong> “Kalau bayar lewat aplikasi online lalu uangnya baru cair besoknya, saya keberatan dek. Tiap jam 4 sore uang laci harus langsung saya putar untuk beli ayam dan sayur subuh besok. Selain itu, saya belum sanggup kalau ada biaya sewa bulanan.”</li>
+<li><strong>Ari (Perwakilan Mahasiswa):</strong> “Saya paham soal modal belanja harian Pak Hendra. Tapi kalau tidak ada pemesanan dari HP sama sekali, teman-teman mahasiswa yang keluar kelas jam 12.15 tetap harus berdiri antre panjang di depan meja kasir untuk pesan.”</li>
+<li><strong>Olsen (Fasilitator):</strong> “Dua kekhawatiran ini sama-sama valid. Bagaimana jika kita bagi kesepakatan menjadi dua tahap agar tidak ada pihak yang menanggung risiko berlebihan? <strong>Tahap 1</strong> selama dua minggu ke depan: kita jalankan Kasir 1-Klik dan Layar TV Antrean dengan kabel berpelindung sesuai standar Pak Budi, pembayaran tetap langsung di kasir agar uang Pak Hendra cair hari itu juga, dan nota kertas tetap siaga untuk Mbak Maya. <strong>Tahap 2</strong> baru kita bahas setelah evaluasi dua minggu jika Pak Budi memberi izin tampilan status antrean <em>read-only</em>. Bagaimana tanggapan semua pihak?”</li>
+<li><strong>Pak Budi (Koordinator Sarpras):</strong> “Untuk Tahap 1 dengan pelindung kabel dan jaringan mandiri tanpa Wi-Fi kampus, saya setuju dan berikan izin pemasangan.”</li>
+<li><strong>Pak Hendra (Pemilik Stan):</strong> “Saya setuju Tahap 1, karena modal harian saya aman dan tidak ada biaya sewa.”</li>
+<li><strong>Mbak Maya (Kasir):</strong> “Saya juga setuju, soalnya tidak ada input ganda dan nota kertas tetap ada di samping saya.”</li>
+<li><strong>Ari (Perwakilan Mahasiswa):</strong> “Untuk Tahap 1 saya setuju dijalankan supaya dapur tidak salah catat dan antrean lebih cepat bergerak. Tapi saya minta dicatat secara resmi bahwa selama belum ada pemesanan jarak jauh, antrean fisik di depan kasir untuk pemesanan awal belum sepenuhnya teratasi.”</li>
+<li><strong>Olsen (Fasilitator):</strong> “Catatan keberatan spesifik dari Ari sangat masuk akal dan akan kita tuliskan secara eksplisit di dokumen kesepakatan sebagai bahan evaluasi dua minggu lagi, bukan kita hapus. Mari kita kunci pembagian tugas dan jadwalnya.”</li>
+</ul>
+<hr>
+</section>
+<section id="agreement-specific-dissent-ambang-evaluasi" class="level2">
+<h2 class="anchored" data-anchor-id="agreement-specific-dissent-ambang-evaluasi">Agreement, Specific Dissent &amp; Ambang Evaluasi</h2>
+<section id="formula-kesepakatan-presisi-6-elemen" class="level3">
+<h3 class="anchored" data-anchor-id="formula-kesepakatan-presisi-6-elemen">Formula Kesepakatan Presisi (6 Elemen)</h3>
+<ol type="1">
+<li><strong>Instalasi Fisik &amp; Keamanan Kabel:</strong>
+<ul>
+<li><strong>Siapa:</strong> Olsen Danilson (Tim Teknis).</li>
+<li><strong>Melakukan Apa:</strong> Memasang braket layar TV antrean dengan pelindung kabel (<em>cable duct</em>) standar dan mengonfigurasi jaringan lokal <em>offline-first</em>.</li>
+<li><strong>Kapan:</strong> Senin, 2 November 2026, pukul 09.30–10.30 WIB.</li>
+<li><strong>Dengan Syarat:</strong> Izin titik stopkontak dan inspeksi fisik dari Pak Budi (Sarpras).</li>
+<li><strong>Ukuran Selesai:</strong> Kabel tertutup rapi 100%, tidak terhubung ke Wi-Fi administrasi kampus, dan lolos cek fisik Pak Budi.</li>
+<li><strong>Tindak Lanjut &amp; Risiko:</strong> Jika ada kabel melintang di lantai, pemasangan ditunda hingga jalur atas terpasang.</li>
+</ul></li>
+<li><strong>Operasional Harian Tahap 1:</strong>
+<ul>
+<li><strong>Siapa:</strong> Mbak Maya (Kasir) dan Pak Hendra (Pemilik Stan).</li>
+<li><strong>Melakukan Apa:</strong> Mengoperasikan draf kasir 1-klik untuk seluruh transaksi makan siang (11.00–14.00 WIB) dengan buku nota kertas tetap siaga di meja kasir.</li>
+<li><strong>Kapan:</strong> Berlaku mulai Selasa, 3 November 2026 selama 14 hari kalender.</li>
+<li><strong>Dengan Syarat:</strong> Tanpa biaya sewa perangkat dan pembayaran tetap diterima langsung di stan.</li>
+<li><strong>Ukuran Selesai:</strong> Tingkat kesalahan nota ke dapur <span class="math inline">\(&lt;1\%\)</span> dan waktu transaksi rata-rata <span class="math inline">\(&lt;5\)</span> detik.</li>
+<li><strong>Tindak Lanjut &amp; Risiko:</strong> Jika sistem melambat <span class="math inline">\(&gt;3\)</span> detik, Mbak Maya langsung beralih ke nota kertas tanpa menunggu teknisi.</li>
+</ul></li>
+<li><strong>Evaluasi &amp; Ambang Lanjut Tahap 2:</strong>
+<ul>
+<li><strong>Siapa:</strong> Olsen, Pak Hendra, Mbak Maya, Pak Budi, dan Ari.</li>
+<li><strong>Melakukan Apa:</strong> Rapat peninjauan data 2 minggu dan pembahasan kelayakan Tahap 2.</li>
+<li><strong>Kapan:</strong> Selasa, 17 November 2026, pukul 14.30 WIB.</li>
+<li><strong>Ukuran Selesai:</strong> Minimal 300 transaksi tercatat lancar dengan kepuasan kasir &amp; pemilik stan.</li>
+</ul></li>
+</ol>
+</section>
+<section id="catatan-ketidaksetujuan-spesifik-specific-dissent" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-ketidaksetujuan-spesifik-specific-dissent">Catatan Ketidaksetujuan Spesifik (<em>Specific Dissent</em>)</h3>
+<ul>
+<li><strong>Pihak Penyampai:</strong> Ari (Perwakilan Mahasiswa Pelanggan).</li>
+<li><strong>Isi Dissent:</strong> Menyetujui pelaksanaan Tahap 1, namun mencatat bahwa ketiadaan fitur pemesanan jarak jauh (<em>pre-order</em>) membuat mahasiswa yang datang pada puncak jam 12.15 WIB masih harus mengantre secara fisik di meja kasir untuk melakukan pemesanan awal. Poin ini wajib ditinjau ulang pada evaluasi 17 November 2026.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="relationship-review-verbatim-peer-feedback-ai-statement" class="level2">
+<h2 class="anchored" data-anchor-id="relationship-review-verbatim-peer-feedback-ai-statement">Relationship Review, Verbatim Peer Feedback &amp; AI Statement</h2>
+<section id="evaluasi-jalur-ganda-dual-track-evaluation" class="level3">
+<h3 class="anchored" data-anchor-id="evaluasi-jalur-ganda-dual-track-evaluation">Evaluasi Jalur Ganda (<em>Dual-Track Evaluation</em>)</h3>
+<ul>
+<li><strong>Jalur Tugas (<em>Task Track</em>):</strong> Seluruh empat pemangku kepentingan menyepakati Tahap 1 dengan pembagian peran, syarat keselamatan, dan ukuran selesai yang terukur tanpa bahasa menggantung.</li>
+<li><strong>Jalur Relasi (<em>Relationship Track</em>):</strong> Fasilitator berhasil mencegah <em>Ilusi Keheningan</em> dengan melindungi suara Mbak Maya (pihak berdaya rendah) serta menghormati martabat Ari dengan mencatat <em>specific dissent</em> secara terbuka tanpa tekanan konsensus semu.</li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="transkrip-umpan-balik-pengamat-verbatim-peer-feedback" class="level3">
+<h3 class="anchored" data-anchor-id="transkrip-umpan-balik-pengamat-verbatim-peer-feedback">Transkrip Umpan Balik Pengamat (<em>Verbatim Peer Feedback</em>)</h3>
+<blockquote class="blockquote">
+<p><strong>Umpan Balik Pengamat (Rian - NIM 18225042):</strong> “Momen terbaik dalam simulasi negosiasi empat pihak ini adalah ketika Olsen menyadari Mbak Maya diam saja saat Pak Hendra, Pak Budi, dan Ari berdebat soal fitur. Alih-alih menganggap diamnya kasir sebagai tanda setuju, Olsen menghentikan perdebatan dan secara khusus meminta pandangan Mbak Maya. Langkah ini membongkar ketakutan soal input ganda yang sebelumnya tidak terlihat. Selain itu, keputusan mencatat keberatan spesifik dari Ari mengenai fitur <em>pre-order</em> membuat seluruh pihak merasa didengar secara adil tanpa dipaksa sepakat secara semu.”</p>
+</blockquote>
+</section>
+<section id="catatan-deklarasi-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-deklarasi-penggunaan-ai">Catatan Deklarasi Penggunaan AI</h3>
+<p>Peranti AI digunakan secara general sebatas untuk membantu menyusun struktur matriks pemangku kepentingan, merapikan tata bahasa, serta memformat penyajian Markdown agar sesuai dengan templat portofolio. Seluruh dinamika negosiasi, pemetaan wewenang, transkrip dialog empat pihak, catatan <em>specific dissent</em>, dan kesepakatan operasional yang dilaporkan merupakan hasil simulasi dan analisis mandiri tanpa rekayasa AI.</p>
+<hr>
+</section>
 </section>
 <section id="self-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<h2 class="anchored" data-anchor-id="self-assessment">Self-Assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
-<th>Evidence singkat</th>
+<th>Dimensi Penilaian</th>
+<th style="text-align: right;">Skor</th>
+<th>Evidence Singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Memetakan 4 pemangku kepentingan nyata beserta posisi, kepentingan, kendala wewenang, nilai tidak ditawar, dan proteksi terhadap pihak berdaya rendah (Mbak Maya).</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">3</td>
+<td>Mengelola perbedaan state TAIDA (<em>Attention</em>, <em>Interest</em>, <em>Desire</em>) menuju kesepakatan Tahap 1 yang realistis.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">3</td>
+<td>Menggunakan teknik <em>reframing</em>, penggalian kepentingan tersembunyi, <em>brainstorming</em> opsi sebelum menilai, dan deklarasi AI yang jujur.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Membaca <em>Ilusi Keheningan</em> Mbak Maya serta kendala likuiditas Pak Hendra dan keamanan kabel Pak Budi untuk memecah solusi menjadi 2 tahap.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">4</td>
+<td>Menyusun kesepakatan presisi 6 elemen, mencatat <em>specific dissent</em> Ari secara utuh, dan menjaga keseimbangan Jalur Tugas &amp; Jalur Relasi.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total Skor: 18 / 20 — Lanjut</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>

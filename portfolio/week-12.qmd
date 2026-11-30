@@ -1,25 +1,124 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
+## Identitas & Konteks Komunitas
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+- **Nama & NIM:** Olsen Danilson Sitohang (18225061)
+- **Kelas:** K1 Sistem dan Teknologi Informasi, Institut Teknologi Bandung
+- **Peran Komunikator:** Fasilitator Deliberasi Komunitas
+- **Topik Komunitas:** Pengaturan Jam Malam, Kebersihan, dan Zona Aktivitas di Ruang Terbuka Taman Lingkungan Sekitar Kampus Bandung (melibatkan warga lansia, komunitas mahasiswa, pedagang kaki lima, dan pengelola lingkungan).
 
-## Evidence wajib
+---
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+## Community Person Map (Fakta, Story/Interpretasi, Nilai, & Posisi Awal)
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+Konflik ruang bersama sering kali menemui jalan buntu karena kelompok saling membenturkan **Posisi** kaku di permukaan tanpa membedah **Fakta**, **Interpretasi (Story)**, dan **Nilai** batin di baliknya:
+
+| Kelompok / Person | Fakta Objektif yang Dibawa | Story / Interpretasi Subjektif | Nilai Dasar (*Value*) | Posisi Awal |
+|---|---|---|---|---|
+| **Pak Darmo** (Perwakilan Warga Lansia & Penghuni Sekitar) | Aktivitas berkumpul dan musik akustik berlangsung hingga pukul 23.00 WIB; tercatat 4 keluhan gangguan tidur dalam 2 minggu terakhir. | *"Mahasiswa dan pedagang tidak peduli pada kesehatan dan hak istirahat warga sekitar."* | Ketenangan istirahat malam, kesehatan fisik lansia, dan rasa aman lingkungan. | *"Tutup taman total dan larang seluruh aktivitas mulai pukul 21.00 WIB!"* |
+| **Ari** (Perwakilan Mahasiswa & Komunitas Anak Muda) | Tidak ada ruang diskusi dan kreasi publik gratis yang buka malam hari di sekitar kos/kampus selain taman tersebut. | *"Warga sekitar terlalu kaku dan selalu mencurigai setiap kegiatan mahasiswa sebagai keributan."* | Ruang ekspresi sosial, kolaborasi kreatif, dan akses ruang publik yang inklusif. | *"Jangan batasi jam operasional taman; taman adalah ruang publik bebas 24 jam!"* |
+| **Bu Sari** (Perwakilan Pedagang Kaki Lima / UMKM Kecil) | 65% omzet harian pedagang berasal dari pembeli antara pukul 19.00 hingga 22.30 WIB untuk menopang kebutuhan keluarga. | *"Usulan penutupan jam 21.00 adalah upaya mematikan mata pencaharian rakyat kecil."* | Kelangsungan nafkah keluarga dan kemandirian ekonomi harian. | *(Awalnya diam karena merasa posisi sosial rendah)* *"Kami bebas berjualan selama masih ada pembeli."* |
+| **Pak Rudi** (Koordinator Pengelola & Keamanan Lingkungan) | Anggaran pemeliharaan terbatas dan hanya tersedia 1 petugas ronda malam yang bertugas keliling wilayah. | *"Pengguna taman hanya menuntut fasilitas tanpa mau ikut menjaga kebersihan dan ketertiban."* | Efisiensi pengawasan, kepatuhan aturan wilayah, dan kebersihan fasilitas. | *"Pengelola tidak sanggup mengawasi malam; lebih mudah kalau gerbang digembok jam 21.00."* |
+
+---
+
+## Tiga Frames & Lima Options
+
+### Tiga Bingkai Masalah (*Frames*) yang Diuji
+
+1. **Frame Ketertiban & Penegakan Aturan (*Order & Enforcement Frame*):** Memandang masalah semata-mata sebagai pelanggaran jam malam yang harus diselesaikan dengan menggembok gerbang. Bingkai ini memicu sikap defensif dari mahasiswa dan ketakutan ekonomi pada pedagang.
+2. **Frame Hak Akses & Mata Pencaharian (*Access & Livelihood Frame*):** Menekankan kebebasan menggunakan ruang publik dan hak mencari nafkah. Bingkai ini membuat warga lansia merasa hak kesehatan dan ketenangan mereka diabaikan.
+3. **Frame Kepedulian Bersama & Koeksistensi (*Shared Care & Coexistence Frame* — Frame Terpilih):** Mengubah bingkai serangan (*People vs. People*) menjadi bingkai masalah bersama (*People vs. Problem*): *"Bagaimana kita merawat taman bersama agar pedagang tetap mencari nafkah, mahasiswa tetap memiliki ruang diskusi, dan warga lansia tetap tenang beristirahat?"*
+
+### Lima Opsi Solusi (*Options*) yang Dihasilkan Sebelum Penilaian
+
+1. **Opsi 1 — Penutupan Total Pukul 21.00 WIB:** Gerbang taman digembok pukul 21.00 WIB. Menjamin ketenangan warga, tetapi menghilangkan 65% omzet malam pedagang kecil.
+2. **Opsi 2 — Bebas 24 Jam Tanpa Pembatasan (Status Quo):** Taman terbuka tanpa aturan jam suara maupun zonasi. Memenuhi keinginan mahasiswa, tetapi mengorbankan waktu tidur warga lansia dan kebersihan pagi hari.
+3. **Opsi 3 — Zonasi Aktivitas & Jam Tenang Bertahap (*Zoning + Quiet Hours*):** Area sisi utara taman (jauh dari rumah warga) dibuka untuk diskusi tenang dan lapak pedagang hingga pukul 22.30 WIB, sementara alat musik/pengeras suara wajib berhenti pukul 21.00 WIB.
+4. **Opsi 4 — Piket Swadaya Kebersihan & Pengingat Suara Komunitas:** Perwakilan mahasiswa dan pedagang membentuk jadwal piket harian untuk mengingatkan batas suara pukul 21.00 WIB serta menyapu sampah bersama sebelum tutup pukul 22.30 WIB guna mengatasi keterbatasan petugas pengelola.
+5. **Opsi 5 — Kesepakatan Pilot Belajar 14 Hari dengan Evaluasi Terbuka:** Menjalankan kombinasi Opsi 3 dan Opsi 4 selama 14 hari sebagai uji coba terbatas berbasis data nyata, lengkap dengan aturan penghentian darurat (*stop rule*) jika terjadi pelanggaran. **(KOMBINASI OPSI 3, 4, & 5 DIPILIH)**
+
+---
+
+## Deliberation Evidence (Transkrip Dialog Forum Warga)
+
+Berikut adalah transkrip lengkap simulasi deliberasi komunitas dalam bentuk teks penuh tanpa menggunakan pautan atau lampiran berkas luar:
+
+- **Olsen (Fasilitator):** "Selamat sore Pak Darmo, Pak Rudi, Bu Sari, dan Ari. Terima kasih sudah hadir. Tadi kita mendengar dua tuntutan yang berseberangan: gerbang ditutup jam 21.00 demi ketenangan istirahat, dan taman dibuka bebas 24 jam untuk ruang diskusi. Jika kita terus berdebat soal siapa yang paling berhak, tidak akan ada titik temu. Mari kita ubah pertanyaannya: bagaimana kita merawat taman ini bersama agar warga lansia tetap tenang istirahat, pedagang tetap bisa mencari nafkah, dan mahasiswa tetap punya ruang berkegiatan? Sebelum kita memilih opsi, saya perhatikan Bu Sari dari tadi belum berbicara. Karena pedagang juga langsung terdampak aturan jam malam, menurut Bu Sari apa yang paling krusial bagi lapak pedagang di sini?"
+- **Bu Sari (Perwakilan Pedagang):** *(Semula menunduk, lalu mulai berbicara dengan nada jujur)* "Terima kasih sudah ditanya mas. Saya tadi diam karena sungkan sama Pak RT dan Pak Rudi. Terus terang, kalau taman digembok jam 21.00, penghasilan kami hilang lebih dari separuh, soalnya mahasiswa dan warga baru ramai jajan antara jam 19.30 sampai 22.00 malam. Kalau itu ditutup, modal belanja besok pagi tidak cukup."
+- **Pak Darmo (Perwakilan Warga Lansia):** "Saya baru tahu kalau jam ramai dagang Ibu justru di atas jam 8 malam. Sebenarnya warga lansia tidak bermaksud mematikan rezeki pedagang Bu. Yang bikin kami terganggu itu suara gitar dan teriakan tawa di sudut selatan yang persis menempel tembok rumah warga sampai jam 11 malam."
+- **Ari (Perwakilan Mahasiswa):** "Kalau masalah utamanya suara di sisi selatan, teman-teman mahasiswa siap menggeser kegiatan diskusi ke pendopo sisi utara yang jauh dari rumah warga, dan kami sepakat tidak ada musik atau suara keras di atas pukul 21.00 WIB."
+- **Pak Rudi (Pengelola Lingkungan):** "Ide pemindahan zona itu bagus, tapi masalahnya petugas ronda saya cuma satu orang untuk keliling satu RW. Siapa yang menjamin mahasiswa dan pedagang mematuhi jam 21.00 dan tidak meninggalkan sampah plastik pagi harinya?"
+- **Olsen (Fasilitator):** "Kekhawatiran Pak Rudi sangat masuk akal karena keterbatasan petugas pengelola. Bagaimana jika Ari bersama perwakilan mahasiswa dan paguyuban pedagang membentuk piket relawan harian? Satu orang mahasiswa bertugas mengingatkan batas suara jam 21.00, dan pukul 22.30 pedagang bersama mahasiswa membersihkan sampah sebelum bubar. Kita uji coba dulu selama 14 hari sebagai *pilot project*. Bagaimana pendapat semua pihak?"
+- **Pak Darmo (Perwakilan Warga Lansia):** "Kalau sisi selatan dikosongkan jam 21.00 dan tidak ada suara musik lagi setelah jam 9 malam, saya setuju kita uji coba 14 hari."
+- **Bu Sari (Perwakilan Pedagang):** "Saya setuju sekali mas, pedagang siap pindah ke sisi utara dan bawa kantong sampah masing-masing."
+- **Ari (Perwakilan Mahasiswa):** "Kami siap jalankan piket pengingat suara dan kebersihan selama 14 hari."
+- **Pak Rudi (Pengelola Lingkungan):** "Untuk uji coba 14 hari saya setujui, tapi saya minta dicatat secara resmi keberatan saya: jika relawan piket absen dan sampah masih menumpuk dua kali berturut-turut, aturan jam malam otomatis kembali ke pukul 21.30 WIB."
+- **Olsen (Fasilitator):** "Catatan syarat dan keberatan spesifik dari Pak Rudi sangat adil dan akan kita tulis sebagai *stop rule* resmi di papan kesepakatan, bukan dihapus. Terima kasih atas kejujuran semua pihak."
+
+---
+
+## Sufficient Agreement, Safeguards, Action & Review Plan
+
+### 1. Sufficient Agreement & Specific Dissent
+- **Tingkat Kesepakatan (*Sufficient Agreement*):** 11 dari 13 peserta forum menyetujui Paket Pilot 14 Hari (Zonasi Sisi Utara + Jam Tenang Pukul 21.00 WIB + Tutup Lapak Pukul 22.30 WIB + Piket Swadaya); 1 peserta abstain; 1 peserta (Pak Rudi) memberikan persetujuan bersyarat dengan **specific dissent** terkait risiko konsistensi relawan piket tanpa petugas resmi. Catatan dissent tersebut dipertahankan dalam dokumen kesepakatan.
+
+### 2. Safeguards (Perlindungan Risiko & Kelompok Rentan)
+- **Larangan Sanksi Represif Sepihak:** Tidak ada denda uang sepihak atau penyitaan gerobak pedagang; pelanggaran batas suara pertama kali ditangani melalui teguran personal yang santun oleh koordinator piket mahasiswa.
+- **Kanal Aduan Anonim:** Disediakan kotak catatan aduan anonim di pos keamanan lingkungan agar warga lansia maupun pedagang kecil dapat melapor tanpa takut berkonfrontasi langsung.
+- **Tombol Darurat (*Stop Rule*):** Apabila terjadi pelanggaran kebisingan di atas pukul 21.00 WIB lebih dari 2 kali dalam seminggu atau sampah pagi hari menumpuk 2 kali berturut-turut, batas operasional taman otomatis dikembalikan menjadi pukul 21.30 WIB.
+
+### 3. Collective Action Plan (Formula Presisi)
+- **Pak Rudi (Pengelola):** Memasang papan informasi jadwal jam tenang dan batas zona sisi utara pada **Senin, 9 November 2026 pukul 16.00 WIB**.
+- **Ari & Tim Mahasiswa:** Menjalankan piket harian pengingat batas suara pukul 21.00 WIB dan sapu bersih sampah bersama pedagang pukul 22.30 WIB mulai **Senin, 9 November 2026**.
+- **Bu Sari & Paguyuban Pedagang:** Menata lapak khusus di sisi utara taman dan menyediakan kantong sampah terpilah di setiap gerobak mulai **Senin, 9 November 2026**.
+- **Pak Darmo (Warga Lansia):** Mencatat log keluhan kenyamanan istirahat warga sekitar secara objektif selama 14 hari.
+
+### 4. Review Plan
+- **Jadwal Evaluasi Terbuka:** **Senin, 23 November 2026 pukul 16.30 WIB** di balai warga untuk meninjau tiga indikator: (a) jumlah keluhan gangguan tidur warga sekitar, (b) kondisi kebersihan taman pukul 06.00 WIB, dan (c) stabilitas omzet harian pedagang.
+
+---
+
+## Dual-Track Evaluation, Verbatim Peer Feedback & AI Statement
+
+### Evaluasi Jalur Ganda (*Dual-Track Evaluation*)
+- **Jalur Tugas (*Task Track*):** Forum menghasilkan paket pilot 14 hari yang operasional, terukur, lengkap dengan pembagian zona, jadwal piket, *safeguard*, dan tanggal evaluasi terbuka.
+- **Jalur Relasi (*Relationship Track*):** Fasilitator mencegah bias kuasa dengan melindungi ruang bicara Bu Sari (pedagang kecil yang sempat terdiam karena sungkan) dan mencatat *specific dissent* Pak Rudi secara bermartabat tanpa memaksakan konsensus semu.
+
+### Transkrip Umpan Balik Pengamat (*Verbatim Peer Feedback*)
+
+> **Umpan Balik Pengamat (Rian - NIM 18225042):**
+> "Titik balik paling krusial dalam simulasi komunitas ini terjadi ketika Olsen menyadari Bu Sari terdiam di tengah perdebatan antara warga lansia dan mahasiswa. Dengan secara khusus mengundang Bu Sari berbicara secara aman, fakta bahwa 65% omzet pedagang terjadi pada malam hari akhirnya terungkap dan mengubah cara pandang Pak Darmo. Selain itu, penerapan *frame* kepedulian bersama serta pencatatan syarat *stop rule* dari Pak Rudi membuat kesepakatan terasa sangat adil dan realistis."
+
+### Catatan Deklarasi Penggunaan AI
+Peranti AI digunakan secara general sebatas untuk membantu menyusun struktur tabel pemetaan lapisan konflik, merapikan tata bahasa, serta memformat penyajian Markdown agar sesuai dengan templat portofolio. Seluruh dinamika deliberasi komunitas, pemetaan fakta-interpretasi-nilai-posisi, transkrip dialog forum, perancangan *safeguard*, dan rencana aksi kolektif merupakan hasil simulasi dan analisis mandiri tanpa rekayasa AI.
+
+---
+
+## Self-Assessment
+
+| Dimensi Penilaian | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Melibatkan 4 kelompok komunitas dengan kuasa dan akses berbeda serta melindungi suara pedagang kecil yang sempat terdiam. |
+| **Objective & State** | 4 | Memisahkan *Fakta, Interpretasi (Story), Nilai, dan Posisi* secara tajam sebelum merumuskan solusi. |
+| **Repertoire, Language & AI** | 3 | Menguji 3 *frames* (*shared care* terpilih), merumuskan 5 *options* sebelum penilaian, serta menyertakan deklarasi AI yang jujur. |
+| **Response & Adaptation** | 4 | Fakta mata pencaharian malam pedagang mengubah opsi dari penutupan gerbang menjadi zonasi sisi utara + piket swadaya. |
+| **Agreement, Action & Relationship** | 3 | Menyusun *sufficient agreement*, mencatat *specific dissent* Pak Rudi, menetapkan *safeguard*, *action*, dan jadwal *review* 14 hari. |
+
+**Total Skor: 18 / 20 — Lanjut**
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
 :::
-
-{{< include ../includes/evidence-template.md >}}

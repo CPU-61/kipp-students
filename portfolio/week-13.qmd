@@ -1,25 +1,136 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
+## Identitas & Kompetensi Target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+- **Nama & NIM:** Olsen Danilson Sitohang (18225061)
+- **Kelas:** K1 Sistem dan Teknologi Informasi, Institut Teknologi Bandung
+- **Peran Publik (*Public Character*):** Mahasiswa Kontributor Solusi & Pengembang Uji Coba (*Student Contributor*), **bukan** juru bicara resmi pengelola kantin maupun institusi ITB.
+- **Kompetensi Target:** Mengomunikasikan makna inti (*core meaning*) dari uji coba sistem kasir 1-klik dan papan antrean TV *offline-first* kepada publik kantin secara sederhana, akurat, bebas distorsi, dan bertanggung jawab tanpa mengejar sensasi atau *clickbait*.
 
-## Evidence wajib
+---
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+## Public Character, Target, Objective & TAIDA Map
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+### Pemetaan Tiga Tingkat Publik
+
+1. **Publik Umum (Mahasiswa & Pengunjung Kantin):** Membutuhkan informasi cepat dan mudah dipahami mengenai cara membaca nomor antrean di layar TV serta batasan bahwa sistem hanya berlaku di satu stan uji coba.
+2. **Peran Khusus / Konteks (Pemilik Stan Lain & Pengelola Sarpras Kantin):** Membutuhkan kejelasan mekanisme kerja tanpa internet (*offline-first*), bukti efisiensi waktu transaksi, serta kepastian keamanan kabel dan tata tertib ruang makan.
+3. **Pribadi Individual (Pembeli yang Bertanya Langsung di Meja Stan):** Membutuhkan jawaban empatik dan jujur saat mengalami kebingungan urutan antrean atau menanyakan fitur pemesanan daring.
+
+### Objective & TAIDA Map
+
+- **Objective Publik:** Membantu pengunjung kantin memahami cara kerja papan antrean TV lokal selama masa uji coba (3–17 November 2026) dan mencegah salah paham bahwa sistem sudah melayani pemesanan jarak jauh dari ponsel.
+- **TAIDA Map:**
+  - **Target:** Pengunjung jam makan siang kantin kampus ITB (pukul 11.30–13.30 WIB).
+  - **Attention:** Menyadari kepadatan antrean fisik dan kebiasaan menanyakan status pesanan ke meja kasir.
+  - **Interest:** Memahami bahwa nomor pesanan kini tampil otomatis di layar TV atas stan tanpa perlu berkerumun.
+  - **Desire:** Merasakan ketenangan menunggu giliran makan tanpa takut tertukar pesanan atau terlambat kuliah jam 13.00 WIB.
+  - **Action:** Mengambil nomor pesanan dari kasir, memantau status (*Dimasak* $\rightarrow$ *Siap Diambil*) pada layar TV, dan memberikan umpan balik singkat secara sukarela.
+
+---
+
+## Arsitektur Bahasa Publik Berlapis & Public Artifact
+
+### Penerjemahan Makna Inti Tanpa Distorsi
+
+- **Jargon Teknis Asli:** Arsitektur *point-of-sale* 1-klik *offline-first* berbasis *local SQLite caching* dan sinkronisasi *WebSocket* pada jaringan LAN mandiri dengan latensi $<1,5$ detik.
+- **Makna Inti (*Core Meaning*):** Kasir mencatat pesanan lewat tombol cepat (rata-rata 2,1 detik) dan nomor antrean langsung muncul di layar TV tanpa bergantung pada sinyal internet kampus, tetapi sistem ini masih uji coba terbatas di satu stan dan belum mendukung pemesanan dari ponsel.
+
+### Public Artifact (Teks Utuh Poster Informasi Meja & Utas Edukasi Komunitas)
+
+Artefak publik dipasang dalam bentuk poster informasi berukuran A3 di samping layar TV antrean stan serta dibagikan pada kanal informasi komunitas mahasiswa dengan struktur 5 lapis (*Judul, Ringkasan, Penjelasan, Bukti, Rincian Teknis*):
+
+> **[Panel 1 — Judul Tanpa Clickbait]**  
+> **Uji Coba Layar Antrean TV Lokal di Stan Pak Hendra (3–17 November 2026)**
+>
+> **[Panel 2 — Ringkasan & Cara Kerja]**  
+> Mulai 3 November 2026, pencatatan pesanan di Stan Pak Hendra menggunakan layar kasir cepat yang terhubung langsung ke TV antrean. Setelah memesan dan membayar di kasir, Anda cukup memantau nomor antrean dari meja makan hingga status berubah menjadi **Siap Diambil**—tanpa perlu bolak-balik bertanya ke kasir.
+>
+> **[Panel 3 — Bukti Uji Coba & Batasan Jujur]**  
+> - **Dasar Data:** Pada uji coba awal 20 transaksi jam sibuk, waktu catat kasir turun dari 85 detik menjadi rata-rata 2,1 detik dengan 0 kesalahan nota ke dapur.  
+> - **Batasan Sistem:** Layar ini berjalan menggunakan jaringan lokal mandiri tanpa internet, sehingga **belum melayani pemesanan atau pembayaran dari ponsel**. Konfirmasi akhir tetap berada di meja kasir, dan buku nota kertas tetap disiagakan sebagai cadangan.
+>
+> **[Panel 4 — Rincian & Saluran Umpan Balik]**  
+> Proyek ini merupakan inisiatif uji coba mahasiswa STI ITB (Olsen Danilson Sitohang, NIM 18225061) atas izin pemilik stan dan Koordinator Sarpras Kantin. Sampaikan saran atau kendala melalui kotak catatan kertas di samping kasir (tanpa perlu mencantumkan nama).
+
+### Sumber Evidence yang Dicantumkan
+1. Log waktu transaksi dan tingkat kesalahan nota pada uji coba terbatas 29 Oktober 2026 (20 transaksi jam sibuk: rata-rata 2,1 detik/transaksi; 0 kesalahan nota dapur).
+2. Kesepakatan tertulis tahap 1 antara pemilik stan (Pak Hendra), staf kasir (Mbak Maya), Koordinator Sarpras (Pak Budi), dan perwakilan mahasiswa (Ari).
+3. Catatan umpan balik anonim pengunjung kantin selama minggu pertama operasional harian.
+
+---
+
+## Context-Collapse & Reputation Check
+
+Mengingat foto atau tangkapan layar poster publik dapat disebarkan keluar dari area kantin (misalnya ke grup angkatan, media sosial kampus, atau dibaca oleh pimpinan fakultas/pengelola kantin lain), dilakukan pemeriksaan keruntuhan konteks (*context-collapse check*) sebelum publikasi:
+
+1. **Pencegahan Klaim Otoritas Palsu:** Menghapus frasa draf awal *"Sistem Antrean Resmi Kantin ITB"* dan menggantinya dengan *"Uji Coba Layar Antrean TV Lokal di Stan Pak Hendra — Inisiatif Mahasiswa STI ITB atas Izin Pemilik Stan & Sarpras"* agar tidak disalahartikan sebagai kebijakan permanen seluruh kampus.
+2. **Menjaga Martabat Sistem Lama:** Menghapus kalimat *"Mengatasi kasir manual yang lambat dan sering salah"* karena berpotensi terbaca sebagai serangan personal terhadap staf kasir (Mbak Maya) maupun stan tetangga. Kalimat diubah menjadi fokus pada perbaikan alur pencatatan saat jam puncak.
+3. **Perlindungan Privasi:** Tidak menampilkan foto wajah pembeli, kasir, maupun data transaksi individual dalam artefak publik.
+
+---
+
+## Transkrip Dialog Utama (Uji Publik, Respons & Akuntabilitas Koreksi)
+
+Berikut adalah transkrip lengkap interaksi langsung dengan pengunjung kantin dan pengamat sejawat saat artefak publik diuji di lapangan dalam bentuk teks utuh:
+
+- **Nadia (Mahasiswa Pengunjung Kantin):** *(Melihat poster dan layar TV di stan)* "Permisi kak, ini berarti kalau aku lagi di kelas jam 11.50, aku bisa scan atau buka web buat pesan ayam geprek duluan, terus tinggal ambil pas statusnya *Siap Diambil* di TV?"
+- **Olsen (Communicator):** "Terima kasih pertanyaannya. Belum bisa kak—untuk uji coba sampai 17 November ini, pemesanan dan pembayaran tetap harus dilakukan langsung di meja kasir. Layar TV ini baru menampilkan urutan nomor setelah pesanan dicatat kasir."
+- **Nadia (Mahasiswa Pengunjung Kantin):** "Oh gitu, soalnya di tulisan Panel 2 tadi tertulis *'Anda cukup memantau nomor antrean dari meja makan hingga status berubah menjadi Siap Diambil'*, kirain daftar antreannya juga bisa dari HP."
+- **Olsen (Communicator):** *(Mencatat masukan sebagai temuan ambiguitas komunikasi)* "Masukan yang sangat tajam. Kalimat di Panel 2 memang masih bisa menimbulkan salah tafsir seolah pengambilan nomor bisa dilakukan jarak jauh. Hari ini juga saya akan merevisi kalimat tersebut menjadi *'Setelah memesan dan membayar langsung di meja kasir, Anda cukup memantau nomor antrean di layar TV'* serta menambahkan label **'Pemesanan Hanya di Kasir (Belum Tersedia Online)'** di bagian atas poster."
+- **Pak Hendra (Pemilik Stan):** "Iya dek, bagus ditambahin tulisan itu biar pembeli nggak kecele nanya link pesan online ke Mbak Maya pas lagi ramai."
+- **Rian (Pengamat Sejawat - NIM 18225042):** "Tadi saya lihat dua mahasiswa lain juga sempat menanyakan hal serupa sebelum membaca Panel 3 sampai habis. Memindahkan informasi batasan *'Pemesanan Hanya di Kasir'* ke bagian atas poster bakal jauh lebih jujur dan mencegah ekspektasi berlebih."
+- **Olsen (Communicator):** "Setuju. Setelah revisi poster ditempel sore ini, saya juga akan mencantumkan catatan koreksi di pojok bawah poster agar pengunjung tahu pembaruan dilakukan berdasarkan masukan langsung pengguna kantin."
+
+---
+
+## Response, Correction Log & Dual-Track Evaluation
+
+### Log Respons & Akuntabilitas Koreksi (*Visible Correction*)
+- **Temuan Keliru / Ambigu:** Kalimat pada Panel 2 draf awal menimbulkan kesan bagi 3 pengunjung bahwa nomor antrean dapat diambil secara daring sebelum tiba di kantin.
+- **Tindakan Koreksi Terlihat:**
+  1. Memperbarui teks Panel 2 menjadi eksplisit: *"Setelah memesan dan membayar langsung di meja kasir..."* dan menambahkan penanda visual **"Pemesanan Hanya di Kasir (Offline-First)"** tepat di bawah judul utama.
+  2. Menambahkan baris catatan koreksi bertanggal di bagian bawah poster: *"Koreksi 5 November 2026: Memperjelas bahwa sistem belum mendukung pemesanan daring berdasarkan masukan pengunjung kantin."*
+- **Indikator Respons Terukur (Minggu Pertama):** Terkumpul 19 lembar umpan balik anonim di kotak saran (16 menyatakan layar TV mempermudah pemantauan pesanan; 3 mengusulkan tampilan estimasi waktu tunggu) serta 0 pertanyaan salah paham terkait pemesanan daring setelah poster direvisi.
+
+### Evaluasi Jalur Ganda (*Dual-Track Evaluation*)
+- **Jalur Tugas (*Task Track*):** Makna inti sistem *offline-first* tersampaikan secara jernih tanpa jargon teknis yang membingungkan pengunjung maupun distorsi klaim berlebihan.
+- **Jalur Relasi (*Relationship Track*):** Koreksi dilakukan secara terbuka tanpa bersikap defensif, menjaga martabat staf kasir, dan menghormati batas wewenang pengelola kampus.
+
+### Transkrip Umpan Balik Pengamat (*Verbatim Peer Feedback*)
+
+> **Umpan Balik Pengamat (Rian - NIM 18225042):**
+> "Olsen berhasil menerjemahkan konsep teknis *offline-first* dan *local caching* ke dalam bahasa sehari-hari yang langsung dipahami pengunjung kantin tanpa terdengar menggurui. Hal yang paling menonjol adalah responsnya ketika seorang mahasiswi salah mengira layar TV terhubung dengan pemesanan daring. Alih-alih menyalahkan pembaca karena kurang teliti membaca Panel 3, Olsen mengakui ambiguitas susunan kalimatnya, langsung memindahkan batasan layanan ke bagian atas poster, dan mencantumkan catatan koreksi secara transparan."
+
+### Catatan Deklarasi Penggunaan AI
+Peranti AI digunakan secara general sebatas untuk membantu memeriksa potensi klaim absolut pada draf teks poster, menyusun draf awal teks alternatif aksesibilitas (*alt-text*), serta merapikan struktur Markdown agar sesuai dengan templat portofolio. Seluruh perancangan artefak publik, verifikasi sumber bukti, pelaksanaan uji publik di kantin, transkrip dialog, dan tindakan koreksi di lapangan merupakan pekerjaan mandiri tanpa rekayasa AI.
+
+---
+
+## Self-Assessment
+
+| Dimensi Penilaian | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Peran *student contributor* dinyatakan tegas (bukan juru bicara resmi kampus) dan menyapa tiga tingkat publik secara proporsional. |
+| **Objective & State** | 3 | *Objective* publik dan peta TAIDA dirumuskan jelas dengan mengakui batas bahwa sistem masih berupa pilot terbatas. |
+| **Repertoire, Language & AI** | 4 | Menerapkan bahasa publik berlapis 5 level, detoks jargon tanpa distorsi makna inti, pencantuman sumber bukti, serta pemeriksaan klaim AI. |
+| **Response & Adaptation** | 4 | Pertanyaan pengunjung mengenai pemesanan daring langsung direspons dengan revisi teks poster dan pencatatan *correction log* terbuka. |
+| **Agreement, Action & Relationship** | 3 | Melakukan *context-collapse check* untuk menjaga reputasi kasir, pemilik stan, dan pengelola kampus serta menyediakan kanal umpan balik anonim. |
+
+**Total Skor: 18 / 20 — Lanjut**
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
 :::
-
-{{< include ../includes/evidence-template.md >}}

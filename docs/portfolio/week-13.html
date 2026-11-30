@@ -79,6 +79,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -270,14 +299,28 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
-  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <li><a href="#identitas-kompetensi-target" id="toc-identitas-kompetensi-target" class="nav-link active" data-scroll-target="#identitas-kompetensi-target">Identitas &amp; Kompetensi Target</a></li>
+  <li><a href="#public-character-target-objective-taida-map" id="toc-public-character-target-objective-taida-map" class="nav-link" data-scroll-target="#public-character-target-objective-taida-map">Public Character, Target, Objective &amp; TAIDA Map</a>
+  <ul class="collapse">
+  <li><a href="#pemetaan-tiga-tingkat-publik" id="toc-pemetaan-tiga-tingkat-publik" class="nav-link" data-scroll-target="#pemetaan-tiga-tingkat-publik">Pemetaan Tiga Tingkat Publik</a></li>
+  <li><a href="#objective-taida-map" id="toc-objective-taida-map" class="nav-link" data-scroll-target="#objective-taida-map">Objective &amp; TAIDA Map</a></li>
+  </ul></li>
+  <li><a href="#arsitektur-bahasa-publik-berlapis-public-artifact" id="toc-arsitektur-bahasa-publik-berlapis-public-artifact" class="nav-link" data-scroll-target="#arsitektur-bahasa-publik-berlapis-public-artifact">Arsitektur Bahasa Publik Berlapis &amp; Public Artifact</a>
+  <ul class="collapse">
+  <li><a href="#penerjemahan-makna-inti-tanpa-distorsi" id="toc-penerjemahan-makna-inti-tanpa-distorsi" class="nav-link" data-scroll-target="#penerjemahan-makna-inti-tanpa-distorsi">Penerjemahan Makna Inti Tanpa Distorsi</a></li>
+  <li><a href="#public-artifact-teks-utuh-poster-informasi-meja-utas-edukasi-komunitas" id="toc-public-artifact-teks-utuh-poster-informasi-meja-utas-edukasi-komunitas" class="nav-link" data-scroll-target="#public-artifact-teks-utuh-poster-informasi-meja-utas-edukasi-komunitas">Public Artifact (Teks Utuh Poster Informasi Meja &amp; Utas Edukasi Komunitas)</a></li>
+  <li><a href="#sumber-evidence-yang-dicantumkan" id="toc-sumber-evidence-yang-dicantumkan" class="nav-link" data-scroll-target="#sumber-evidence-yang-dicantumkan">Sumber Evidence yang Dicantumkan</a></li>
+  </ul></li>
+  <li><a href="#context-collapse-reputation-check" id="toc-context-collapse-reputation-check" class="nav-link" data-scroll-target="#context-collapse-reputation-check">Context-Collapse &amp; Reputation Check</a></li>
+  <li><a href="#transkrip-dialog-utama-uji-publik-respons-akuntabilitas-koreksi" id="toc-transkrip-dialog-utama-uji-publik-respons-akuntabilitas-koreksi" class="nav-link" data-scroll-target="#transkrip-dialog-utama-uji-publik-respons-akuntabilitas-koreksi">Transkrip Dialog Utama (Uji Publik, Respons &amp; Akuntabilitas Koreksi)</a></li>
+  <li><a href="#response-correction-log-dual-track-evaluation" id="toc-response-correction-log-dual-track-evaluation" class="nav-link" data-scroll-target="#response-correction-log-dual-track-evaluation">Response, Correction Log &amp; Dual-Track Evaluation</a>
+  <ul class="collapse">
+  <li><a href="#log-respons-akuntabilitas-koreksi-visible-correction" id="toc-log-respons-akuntabilitas-koreksi-visible-correction" class="nav-link" data-scroll-target="#log-respons-akuntabilitas-koreksi-visible-correction">Log Respons &amp; Akuntabilitas Koreksi (<em>Visible Correction</em>)</a></li>
+  <li><a href="#evaluasi-jalur-ganda-dual-track-evaluation" id="toc-evaluasi-jalur-ganda-dual-track-evaluation" class="nav-link" data-scroll-target="#evaluasi-jalur-ganda-dual-track-evaluation">Evaluasi Jalur Ganda (<em>Dual-Track Evaluation</em>)</a></li>
+  <li><a href="#transkrip-umpan-balik-pengamat-verbatim-peer-feedback" id="toc-transkrip-umpan-balik-pengamat-verbatim-peer-feedback" class="nav-link" data-scroll-target="#transkrip-umpan-balik-pengamat-verbatim-peer-feedback">Transkrip Umpan Balik Pengamat (<em>Verbatim Peer Feedback</em>)</a></li>
+  <li><a href="#catatan-deklarasi-penggunaan-ai" id="toc-catatan-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#catatan-deklarasi-penggunaan-ai">Catatan Deklarasi Penggunaan AI</a></li>
+  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-Assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
   </ul></li>
@@ -315,136 +358,177 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="kompetensi-target" class="level2">
-<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.</p>
-</section>
-<section id="evidence-wajib" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
+<section id="identitas-kompetensi-target" class="level2">
+<h2 class="anchored" data-anchor-id="identitas-kompetensi-target">Identitas &amp; Kompetensi Target</h2>
 <ul>
-<li>Public character, target, objective, dan TAIDA map.</li>
-<li>Public artifact serta sumber evidence.</li>
-<li>Context-collapse/reputation check, response, dan correction bila diperlukan.</li>
+<li><strong>Nama &amp; NIM:</strong> Olsen Danilson Sitohang (18225061)</li>
+<li><strong>Kelas:</strong> K1 Sistem dan Teknologi Informasi, Institut Teknologi Bandung</li>
+<li><strong>Peran Publik (<em>Public Character</em>):</strong> Mahasiswa Kontributor Solusi &amp; Pengembang Uji Coba (<em>Student Contributor</em>), <strong>bukan</strong> juru bicara resmi pengelola kantin maupun institusi ITB.</li>
+<li><strong>Kompetensi Target:</strong> Mengomunikasikan makna inti (<em>core meaning</em>) dari uji coba sistem kasir 1-klik dan papan antrean TV <em>offline-first</em> kepada publik kantin secara sederhana, akurat, bebas distorsi, dan bertanggung jawab tanpa mengejar sensasi atau <em>clickbait</em>.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-13.html">Buka contoh fiktif Minggu 13</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
+<hr>
 </section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<section id="public-character-target-objective-taida-map" class="level2">
+<h2 class="anchored" data-anchor-id="public-character-target-objective-taida-map">Public Character, Target, Objective &amp; TAIDA Map</h2>
+<section id="pemetaan-tiga-tingkat-publik" class="level3">
+<h3 class="anchored" data-anchor-id="pemetaan-tiga-tingkat-publik">Pemetaan Tiga Tingkat Publik</h3>
+<ol type="1">
+<li><strong>Publik Umum (Mahasiswa &amp; Pengunjung Kantin):</strong> Membutuhkan informasi cepat dan mudah dipahami mengenai cara membaca nomor antrean di layar TV serta batasan bahwa sistem hanya berlaku di satu stan uji coba.</li>
+<li><strong>Peran Khusus / Konteks (Pemilik Stan Lain &amp; Pengelola Sarpras Kantin):</strong> Membutuhkan kejelasan mekanisme kerja tanpa internet (<em>offline-first</em>), bukti efisiensi waktu transaksi, serta kepastian keamanan kabel dan tata tertib ruang makan.</li>
+<li><strong>Pribadi Individual (Pembeli yang Bertanya Langsung di Meja Stan):</strong> Membutuhkan jawaban empatik dan jujur saat mengalami kebingungan urutan antrean atau menanyakan fitur pemesanan daring.</li>
+</ol>
 </section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
-</section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="objective-taida-map" class="level3">
+<h3 class="anchored" data-anchor-id="objective-taida-map">Objective &amp; TAIDA Map</h3>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Objective Publik:</strong> Membantu pengunjung kantin memahami cara kerja papan antrean TV lokal selama masa uji coba (3–17 November 2026) dan mencegah salah paham bahwa sistem sudah melayani pemesanan jarak jauh dari ponsel.</li>
+<li><strong>TAIDA Map:</strong>
+<ul>
+<li><strong>Target:</strong> Pengunjung jam makan siang kantin kampus ITB (pukul 11.30–13.30 WIB).</li>
+<li><strong>Attention:</strong> Menyadari kepadatan antrean fisik dan kebiasaan menanyakan status pesanan ke meja kasir.</li>
+<li><strong>Interest:</strong> Memahami bahwa nomor pesanan kini tampil otomatis di layar TV atas stan tanpa perlu berkerumun.</li>
+<li><strong>Desire:</strong> Merasakan ketenangan menunggu giliran makan tanpa takut tertukar pesanan atau terlambat kuliah jam 13.00 WIB.</li>
+<li><strong>Action:</strong> Mengambil nomor pesanan dari kasir, memantau status (<em>Dimasak</em> <span class="math inline">\(\rightarrow\)</span> <em>Siap Diambil</em>) pada layar TV, dan memberikan umpan balik singkat secara sukarela.</li>
+</ul></li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="arsitektur-bahasa-publik-berlapis-public-artifact" class="level2">
+<h2 class="anchored" data-anchor-id="arsitektur-bahasa-publik-berlapis-public-artifact">Arsitektur Bahasa Publik Berlapis &amp; Public Artifact</h2>
+<section id="penerjemahan-makna-inti-tanpa-distorsi" class="level3">
+<h3 class="anchored" data-anchor-id="penerjemahan-makna-inti-tanpa-distorsi">Penerjemahan Makna Inti Tanpa Distorsi</h3>
+<ul>
+<li><strong>Jargon Teknis Asli:</strong> Arsitektur <em>point-of-sale</em> 1-klik <em>offline-first</em> berbasis <em>local SQLite caching</em> dan sinkronisasi <em>WebSocket</em> pada jaringan LAN mandiri dengan latensi <span class="math inline">\(&lt;1,5\)</span> detik.</li>
+<li><strong>Makna Inti (<em>Core Meaning</em>):</strong> Kasir mencatat pesanan lewat tombol cepat (rata-rata 2,1 detik) dan nomor antrean langsung muncul di layar TV tanpa bergantung pada sinyal internet kampus, tetapi sistem ini masih uji coba terbatas di satu stan dan belum mendukung pemesanan dari ponsel.</li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="public-artifact-teks-utuh-poster-informasi-meja-utas-edukasi-komunitas" class="level3">
+<h3 class="anchored" data-anchor-id="public-artifact-teks-utuh-poster-informasi-meja-utas-edukasi-komunitas">Public Artifact (Teks Utuh Poster Informasi Meja &amp; Utas Edukasi Komunitas)</h3>
+<p>Artefak publik dipasang dalam bentuk poster informasi berukuran A3 di samping layar TV antrean stan serta dibagikan pada kanal informasi komunitas mahasiswa dengan struktur 5 lapis (<em>Judul, Ringkasan, Penjelasan, Bukti, Rincian Teknis</em>):</p>
+<blockquote class="blockquote">
+<p><strong>[Panel 1 — Judul Tanpa Clickbait]</strong><br>
+<strong>Uji Coba Layar Antrean TV Lokal di Stan Pak Hendra (3–17 November 2026)</strong></p>
+<p><strong>[Panel 2 — Ringkasan &amp; Cara Kerja]</strong><br>
+Mulai 3 November 2026, pencatatan pesanan di Stan Pak Hendra menggunakan layar kasir cepat yang terhubung langsung ke TV antrean. Setelah memesan dan membayar di kasir, Anda cukup memantau nomor antrean dari meja makan hingga status berubah menjadi <strong>Siap Diambil</strong>—tanpa perlu bolak-balik bertanya ke kasir.</p>
+<p><strong>[Panel 3 — Bukti Uji Coba &amp; Batasan Jujur]</strong><br>
+- <strong>Dasar Data:</strong> Pada uji coba awal 20 transaksi jam sibuk, waktu catat kasir turun dari 85 detik menjadi rata-rata 2,1 detik dengan 0 kesalahan nota ke dapur.<br>
+- <strong>Batasan Sistem:</strong> Layar ini berjalan menggunakan jaringan lokal mandiri tanpa internet, sehingga <strong>belum melayani pemesanan atau pembayaran dari ponsel</strong>. Konfirmasi akhir tetap berada di meja kasir, dan buku nota kertas tetap disiagakan sebagai cadangan.</p>
+<p><strong>[Panel 4 — Rincian &amp; Saluran Umpan Balik]</strong><br>
+Proyek ini merupakan inisiatif uji coba mahasiswa STI ITB (Olsen Danilson Sitohang, NIM 18225061) atas izin pemilik stan dan Koordinator Sarpras Kantin. Sampaikan saran atau kendala melalui kotak catatan kertas di samping kasir (tanpa perlu mencantumkan nama).</p>
+</blockquote>
+</section>
+<section id="sumber-evidence-yang-dicantumkan" class="level3">
+<h3 class="anchored" data-anchor-id="sumber-evidence-yang-dicantumkan">Sumber Evidence yang Dicantumkan</h3>
+<ol type="1">
+<li>Log waktu transaksi dan tingkat kesalahan nota pada uji coba terbatas 29 Oktober 2026 (20 transaksi jam sibuk: rata-rata 2,1 detik/transaksi; 0 kesalahan nota dapur).</li>
+<li>Kesepakatan tertulis tahap 1 antara pemilik stan (Pak Hendra), staf kasir (Mbak Maya), Koordinator Sarpras (Pak Budi), dan perwakilan mahasiswa (Ari).</li>
+<li>Catatan umpan balik anonim pengunjung kantin selama minggu pertama operasional harian.</li>
+</ol>
+<hr>
+</section>
+</section>
+<section id="context-collapse-reputation-check" class="level2">
+<h2 class="anchored" data-anchor-id="context-collapse-reputation-check">Context-Collapse &amp; Reputation Check</h2>
+<p>Mengingat foto atau tangkapan layar poster publik dapat disebarkan keluar dari area kantin (misalnya ke grup angkatan, media sosial kampus, atau dibaca oleh pimpinan fakultas/pengelola kantin lain), dilakukan pemeriksaan keruntuhan konteks (<em>context-collapse check</em>) sebelum publikasi:</p>
+<ol type="1">
+<li><strong>Pencegahan Klaim Otoritas Palsu:</strong> Menghapus frasa draf awal <em>“Sistem Antrean Resmi Kantin ITB”</em> dan menggantinya dengan <em>“Uji Coba Layar Antrean TV Lokal di Stan Pak Hendra — Inisiatif Mahasiswa STI ITB atas Izin Pemilik Stan &amp; Sarpras”</em> agar tidak disalahartikan sebagai kebijakan permanen seluruh kampus.</li>
+<li><strong>Menjaga Martabat Sistem Lama:</strong> Menghapus kalimat <em>“Mengatasi kasir manual yang lambat dan sering salah”</em> karena berpotensi terbaca sebagai serangan personal terhadap staf kasir (Mbak Maya) maupun stan tetangga. Kalimat diubah menjadi fokus pada perbaikan alur pencatatan saat jam puncak.</li>
+<li><strong>Perlindungan Privasi:</strong> Tidak menampilkan foto wajah pembeli, kasir, maupun data transaksi individual dalam artefak publik.</li>
+</ol>
+<hr>
+</section>
+<section id="transkrip-dialog-utama-uji-publik-respons-akuntabilitas-koreksi" class="level2">
+<h2 class="anchored" data-anchor-id="transkrip-dialog-utama-uji-publik-respons-akuntabilitas-koreksi">Transkrip Dialog Utama (Uji Publik, Respons &amp; Akuntabilitas Koreksi)</h2>
+<p>Berikut adalah transkrip lengkap interaksi langsung dengan pengunjung kantin dan pengamat sejawat saat artefak publik diuji di lapangan dalam bentuk teks utuh:</p>
+<ul>
+<li><strong>Nadia (Mahasiswa Pengunjung Kantin):</strong> <em>(Melihat poster dan layar TV di stan)</em> “Permisi kak, ini berarti kalau aku lagi di kelas jam 11.50, aku bisa scan atau buka web buat pesan ayam geprek duluan, terus tinggal ambil pas statusnya <em>Siap Diambil</em> di TV?”</li>
+<li><strong>Olsen (Communicator):</strong> “Terima kasih pertanyaannya. Belum bisa kak—untuk uji coba sampai 17 November ini, pemesanan dan pembayaran tetap harus dilakukan langsung di meja kasir. Layar TV ini baru menampilkan urutan nomor setelah pesanan dicatat kasir.”</li>
+<li><strong>Nadia (Mahasiswa Pengunjung Kantin):</strong> “Oh gitu, soalnya di tulisan Panel 2 tadi tertulis <em>‘Anda cukup memantau nomor antrean dari meja makan hingga status berubah menjadi Siap Diambil’</em>, kirain daftar antreannya juga bisa dari HP.”</li>
+<li><strong>Olsen (Communicator):</strong> <em>(Mencatat masukan sebagai temuan ambiguitas komunikasi)</em> “Masukan yang sangat tajam. Kalimat di Panel 2 memang masih bisa menimbulkan salah tafsir seolah pengambilan nomor bisa dilakukan jarak jauh. Hari ini juga saya akan merevisi kalimat tersebut menjadi <em>‘Setelah memesan dan membayar langsung di meja kasir, Anda cukup memantau nomor antrean di layar TV’</em> serta menambahkan label <strong>‘Pemesanan Hanya di Kasir (Belum Tersedia Online)’</strong> di bagian atas poster.”</li>
+<li><strong>Pak Hendra (Pemilik Stan):</strong> “Iya dek, bagus ditambahin tulisan itu biar pembeli nggak kecele nanya link pesan online ke Mbak Maya pas lagi ramai.”</li>
+<li><strong>Rian (Pengamat Sejawat - NIM 18225042):</strong> “Tadi saya lihat dua mahasiswa lain juga sempat menanyakan hal serupa sebelum membaca Panel 3 sampai habis. Memindahkan informasi batasan <em>‘Pemesanan Hanya di Kasir’</em> ke bagian atas poster bakal jauh lebih jujur dan mencegah ekspektasi berlebih.”</li>
+<li><strong>Olsen (Communicator):</strong> “Setuju. Setelah revisi poster ditempel sore ini, saya juga akan mencantumkan catatan koreksi di pojok bawah poster agar pengunjung tahu pembaruan dilakukan berdasarkan masukan langsung pengguna kantin.”</li>
+</ul>
+<hr>
+</section>
+<section id="response-correction-log-dual-track-evaluation" class="level2">
+<h2 class="anchored" data-anchor-id="response-correction-log-dual-track-evaluation">Response, Correction Log &amp; Dual-Track Evaluation</h2>
+<section id="log-respons-akuntabilitas-koreksi-visible-correction" class="level3">
+<h3 class="anchored" data-anchor-id="log-respons-akuntabilitas-koreksi-visible-correction">Log Respons &amp; Akuntabilitas Koreksi (<em>Visible Correction</em>)</h3>
+<ul>
+<li><strong>Temuan Keliru / Ambigu:</strong> Kalimat pada Panel 2 draf awal menimbulkan kesan bagi 3 pengunjung bahwa nomor antrean dapat diambil secara daring sebelum tiba di kantin.</li>
+<li><strong>Tindakan Koreksi Terlihat:</strong>
+<ol type="1">
+<li>Memperbarui teks Panel 2 menjadi eksplisit: <em>“Setelah memesan dan membayar langsung di meja kasir…”</em> dan menambahkan penanda visual <strong>“Pemesanan Hanya di Kasir (Offline-First)”</strong> tepat di bawah judul utama.</li>
+<li>Menambahkan baris catatan koreksi bertanggal di bagian bawah poster: <em>“Koreksi 5 November 2026: Memperjelas bahwa sistem belum mendukung pemesanan daring berdasarkan masukan pengunjung kantin.”</em></li>
+</ol></li>
+<li><strong>Indikator Respons Terukur (Minggu Pertama):</strong> Terkumpul 19 lembar umpan balik anonim di kotak saran (16 menyatakan layar TV mempermudah pemantauan pesanan; 3 mengusulkan tampilan estimasi waktu tunggu) serta 0 pertanyaan salah paham terkait pemesanan daring setelah poster direvisi.</li>
+</ul>
+</section>
+<section id="evaluasi-jalur-ganda-dual-track-evaluation" class="level3">
+<h3 class="anchored" data-anchor-id="evaluasi-jalur-ganda-dual-track-evaluation">Evaluasi Jalur Ganda (<em>Dual-Track Evaluation</em>)</h3>
+<ul>
+<li><strong>Jalur Tugas (<em>Task Track</em>):</strong> Makna inti sistem <em>offline-first</em> tersampaikan secara jernih tanpa jargon teknis yang membingungkan pengunjung maupun distorsi klaim berlebihan.</li>
+<li><strong>Jalur Relasi (<em>Relationship Track</em>):</strong> Koreksi dilakukan secara terbuka tanpa bersikap defensif, menjaga martabat staf kasir, dan menghormati batas wewenang pengelola kampus.</li>
+</ul>
+</section>
+<section id="transkrip-umpan-balik-pengamat-verbatim-peer-feedback" class="level3">
+<h3 class="anchored" data-anchor-id="transkrip-umpan-balik-pengamat-verbatim-peer-feedback">Transkrip Umpan Balik Pengamat (<em>Verbatim Peer Feedback</em>)</h3>
+<blockquote class="blockquote">
+<p><strong>Umpan Balik Pengamat (Rian - NIM 18225042):</strong> “Olsen berhasil menerjemahkan konsep teknis <em>offline-first</em> dan <em>local caching</em> ke dalam bahasa sehari-hari yang langsung dipahami pengunjung kantin tanpa terdengar menggurui. Hal yang paling menonjol adalah responsnya ketika seorang mahasiswi salah mengira layar TV terhubung dengan pemesanan daring. Alih-alih menyalahkan pembaca karena kurang teliti membaca Panel 3, Olsen mengakui ambiguitas susunan kalimatnya, langsung memindahkan batasan layanan ke bagian atas poster, dan mencantumkan catatan koreksi secara transparan.”</p>
+</blockquote>
+</section>
+<section id="catatan-deklarasi-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-deklarasi-penggunaan-ai">Catatan Deklarasi Penggunaan AI</h3>
+<p>Peranti AI digunakan secara general sebatas untuk membantu memeriksa potensi klaim absolut pada draf teks poster, menyusun draf awal teks alternatif aksesibilitas (<em>alt-text</em>), serta merapikan struktur Markdown agar sesuai dengan templat portofolio. Seluruh perancangan artefak publik, verifikasi sumber bukti, pelaksanaan uji publik di kantin, transkrip dialog, dan tindakan koreksi di lapangan merupakan pekerjaan mandiri tanpa rekayasa AI.</p>
+<hr>
+</section>
 </section>
 <section id="self-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<h2 class="anchored" data-anchor-id="self-assessment">Self-Assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
-<th>Evidence singkat</th>
+<th>Dimensi Penilaian</th>
+<th style="text-align: right;">Skor</th>
+<th>Evidence Singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Peran <em>student contributor</em> dinyatakan tegas (bukan juru bicara resmi kampus) dan menyapa tiga tingkat publik secara proporsional.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">3</td>
+<td><em>Objective</em> publik dan peta TAIDA dirumuskan jelas dengan mengakui batas bahwa sistem masih berupa pilot terbatas.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">4</td>
+<td>Menerapkan bahasa publik berlapis 5 level, detoks jargon tanpa distorsi makna inti, pencantuman sumber bukti, serta pemeriksaan klaim AI.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Pertanyaan pengunjung mengenai pemesanan daring langsung direspons dengan revisi teks poster dan pencatatan <em>correction log</em> terbuka.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">3</td>
+<td>Melakukan <em>context-collapse check</em> untuk menjaga reputasi kasir, pemilik stan, dan pengelola kampus serta menyediakan kanal umpan balik anonim.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total Skor: 18 / 20 — Lanjut</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>

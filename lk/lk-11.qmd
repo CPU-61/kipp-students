@@ -3,125 +3,83 @@ title: "Lembar Kerja Bab 11"
 ---
 
 # Lembar Kerja Praktis: Peta Pemangku Kepentingan & Deliberasi Banyak Pihak
-*Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI*
+*Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI*  
 *Topik: Bab 11 — Negosiasi Banyak Pihak: Mencari Kesepakatan yang Dapat Diterima (Kuliah 11)*
 
 ---
 
 ## 👥 Identitas Simulasi & Kelompok
-* **Nama Projek/Skenario Kasus:** [Contoh: Modernisasi Sistem Layanan Kantin Kampus]
-* **Nama Kelompok / Kelas:** ________________________ / __________
+
+* **Nama Projek/Skenario Kasus:** Operasionalisasi Harian Draf Kasir 1-Klik & Papan Antrean TV Dinamis di Kantin Kampus ITB
+* **Nama Kelompok / Kelas:** Kelompok 4 / Kelas K1 Sistem dan Teknologi Informasi
 * **Anggota Kelompok & Peran yang Dimainkan:**
-  1. ________________________ (Peran: Fasilitator / Moderator Meja Bundar)
-  2. ________________________ (Peran: Pemangku Kepentingan A - ________________________)
-  3. ________________________ (Peran: Pemangku Kepentingan B - ________________________)
-  4. ________________________ (Peran: Pemangku Kepentingan C - ________________________)
-  5. ________________________ (Peran: Pemangku Kepentingan D - ________________________)
-  6. ________________________ (Peran: Pemangku Kepentingan E - ________________________)
+  1. **Olsen Danilson Sitohang (18225061)** (Peran: Fasilitator / Moderator Meja Bundar & Pengembang Sistem)
+  2. **Ari (18225010)** (Peran: Pemangku Kepentingan A — Perwakilan Mahasiswa Pelanggan)
+  3. **Pak Hendra / Diperankan Rian (18225042)** (Peran: Pemangku Kepentingan B — Pemilik Stan Kantin Utama)
+  4. **Olsen / Teknis** (Peran: Pemangku Kepentingan C — Tim Teknis Sistem Lokal)
+  5. **Pak Budi / Diperankan Kevin (18225088)** (Peran: Pemangku Kepentingan D — Koordinator Sarpras & Pengelola Kantin ITB)
+  6. **Mbak Maya / Diperankan Nadya (18225024)** (Peran: Pemangku Kepentingan E — Staf Kasir Stan Kantin)
 
 ---
 
 ## 🎯 Esensi Pembelajaran Bab 11
-Di dunia kerja nyata, keputusan besar tidak pernah terjadi dalam ruang hampa satu-lawan-satu. Anda akan berhadapan dengan **jaring pemangku kepentingan (stakeholders)** yang memiliki posisi, batasan wewenang, kendala, dan nilai batin yang saling bertabrakan. 
 
-Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliberasi**—sebuah proses komunikasi kolaboratif untuk mencari tindakan bersama secara jujur, bertanggung jawab, dan bermartabat, alih-alih melakukan debat kusir demi mencari siapa yang menang atau kalah.
+Di dunia kerja nyata, keputusan besar tidak pernah terjadi dalam ruang hampa satu-lawan-satu. Anda akan berhadapan dengan **jaring pemangku kepentingan (*stakeholders*)** yang memiliki posisi, batasan wewenang, kendala, dan nilai batin yang saling bertabrakan.
+
+Lembar kerja ini melatih kemampuan memimpin **Deliberasi**—sebuah proses komunikasi kolaboratif untuk mencari tindakan bersama secara jujur, bertanggung jawab, dan bermartabat, alih-alih melakukan debat kusir demi mencari siapa yang menang atau kalah.
 
 ---
 
 ## 📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)
-*Petunjuk: Sebelum memulai simulasi negosiasi lisan, setiap anggota kelompok yang memegang peran wajib mengisi kolom barisnya secara mandiri berdasarkan skenario peran masing-masing. Fasilitator bertugas memandu pengisian agar data awal terpetakan secara objektif.*
 
 ### **Matriks Peta Pemangku Kepentingan**
 
-| Pemangku Kepentingan | 🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan) | 🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata) | ⚠️ KENDALA & BATASAN (Wewenang, Anggaran, Waktu, Aturan) | 💎 NILAI (Mengapa masa depan ini berharga bagi perannya?) | 📈 Keadaan TAIDA Awal (T / A / I / D / A)* |
+| Pemangku Kepentingan | 🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan) | 🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata) | ⚠️ KENDALA & BATASAN (Wewenang, Anggaran, Waktu, Aturan) | 💎 NILAI (Mengapa masa depan ini berharga bagi perannya?) | 📈 Keadaan TAIDA Awal (T / A / I / D / A) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **A: Pengguna** *(Contoh: Mahasiswa)* | "Semua pemesanan harus digital, cepat, dan ada diskon promo lewat aplikasi." | Kecepatan antrean pada jam makan siang; kepastian mendapatkan porsi makanan. | Uang saku harian terbatas; kuota internet tidak stabil di area kantin bawah. | Kepastian waktu agar tidak terlambat masuk kuliah berikutnya. | **Interest (I)** *(Sangat tertarik solusi digital tapi belum berkomitmen)* |
-| **B: Pelaksana** *(Contoh: Pemilik Warung)* | "Tetap pakai sistem tunai biasa. Jangan pakai sistem baru yang bikin pusing." | Beban kerja harian tetap terkendali; tidak kehilangan pelanggan karena gaptek. | Harus memasak sekaligus melayani kasir; modal harian harus cair tunai hari itu juga. | Ketenangan kerja dan kelangsungan pendapatan harian warung. | **Attention (A)** *(Sadar antrean adalah masalah, tapi skeptis pada solusi digital)* |
-| **C: Tim Teknis** *(Contoh: Developer Sistem)* | "Aplikasi harus rilis penuh minggu depan dengan database terpusat." | Sistem berjalan andal, tanpa bug, dan arsitektur data aman terkendali. | Waktu pengembangan sangat mepet; keterbatasan server lokal kampus. | Reputasi profesional dan keandalan sistem yang mereka rancang. | **Desire (D)** *(Sangat ingin sistem segera dipakai penuh)* |
-| **D: Pengelola** *(Contoh: Manajemen Kampus)* | "Sistem baru wajib memotong biaya sewa kantin 5% sebagai retribusi." | Laporan keuangan kantin transparan dan akuntabel; ketertiban area kampus terjaga. | Terikat aturan birokrasi kampus; harus menjaga stabilitas sosial kantin. | Transparansi tata kelola dan reputasi kampus yang modern. | **Attention (A)** *(Sadar perlunya efisiensi, tapi hati-hati pada gejolak sosial)* |
-| **E: Pihak Terdampak** *(Contoh: Kasir Manual)* | "Batalkan sistem otomatisasi pemesanan." | Keamanan pekerjaan; rasa dihargai oleh lingkungan tempat bekerja selama bertahun-tahun. | Kurang memiliki keahlian teknis komputerisasi; usia produktif terbatas. | Jaminan mata pencaharian untuk menghidupi keluarga. | **Target (T)** *(Defensif; merasa terancam dan tidak dilibatkan sejak awal)* |
-
-*\*Keterangan Keadaan TAIDA Awal:*
-* **Target (T):** Belum tahu atau menolak berkomunikasi.
-* **Attention (A):** Sadar ada masalah tetapi belum tentu tertarik dengan solusi Anda.
-* **Interest (I):** Tertarik dengan gagasan solusi, tetapi belum melihat hubungan nyata dengan bebannya.
-* **Desire (D):** Sangat menginginkan masa depan yang ditawarkan, tetapi masih khawatir akan risiko/biaya.
-* **Action (A):** Sudah siap berkomitmen mengambil tindakan nyata bersama.
+| **A: Pengguna** *(Ari — Mahasiswa)* | "Mahasiswa harus bisa pesan dan bayar QRIS langsung dari HP sebelum ke kantin supaya tidak antre sama sekali." | Kecepatan antrean pada jam makan siang (12.00–13.00 WIB); kepastian urutan porsi. | Waktu istirahat kuliah hanya 50 menit; kuota internet di area kantin bawah sering tidak stabil. | Kepastian waktu makan agar tidak terlambat masuk kuliah jam 13.00. | **Desire (D)** *(Sangat menginginkan sistem cepat, menuntut fitur penuh)* |
+| **B: Pelaksana** *(Pak Hendra — Pemilik Stan)* | "Saya mau pakai sistem ini harian, asal 100% gratis dan tidak ada potongan komisi transaksi." | Margin keuntungan tipis terjaga; uang penjualan cair tunai sore hari untuk belanja bahan pasar subuh. | Modal investasi terbatas; arus kas harian harus berputar cepat setiap pukul 16.00 WIB. | Kemandirian usaha dan kelangsungan pendapatan harian stan. | **Desire (D)** *(Ingin lanjut setelah pilot, tetapi sensitif terhadap biaya & likuiditas)* |
+| **C: Tim Teknis** *(Olsen — Pengembang)* | "Sistem dijalankan lokal *offline-first* dulu selama 2 minggu tanpa integrasi pembayaran daring." | Sistem berjalan andal tanpa *bug*, arsitektur lokal ringan, dan pemeliharaan terukur. | Beban kuliah 24 SKS membatasi waktu pendampingan penuh waktu di lapangan. | Keandalan rekayasa sistem dan kredibilitas komitmen teknis. | **Action (A)** *(Siap mengeksekusi instalasi terukur)* |
+| **D: Pengelola** *(Pak Budi — Koordinator Sarpras)* | "Layar TV antrean di area publik wajib memenuhi standar kabel listrik kampus dan terhubung ke portal resmi." | Keselamatan instalasi listrik di area makan umum, kerapian ruang, dan kepatuhan tata kelola. | Terikat aturan keselamatan fasilitas kampus dan kebijakan keamanan jaringan internal ITB. | Keselamatan publik dan ketertiban administrasi kampus. | **Attention (A)** *(Sadar masalah antrean, tetapi hati-hati pada instalasi mandiri)* |
+| **E: Pihak Terdampak** *(Mbak Maya — Kasir Manual)* | *(Awalnya diam)* "Jangan tambah pekerjaan input laporan ganda dan jangan buang buku nota kertas." | Beban kerja terkendali saat jam puncak, tidak gugup salah pencet, dan posisi kerja tetap aman. | Daya struktural rendah; menanggung beban mental terbesar jika aplikasi macet saat ramai. | Martabat pekerjaan dan ketenangan batin saat melayani pembeli. | **Interest (I) — Reserved** *(Menyukai tombol 1-klik, tetapi segan bicara di depan atasan)* |
 
 ---
 
 ## 📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)
-*Petunjuk: Fasilitator memimpin diskusi meja bundar selama 10 menit pertama. Fasilitator dilarang langsung menawarkan solusi kompromi. Fokus utama adalah menggunakan teknik mendengarkan tiga tingkat (Kata, Makna, Pribadi) untuk membedakan Posisi dari Kepentingan yang sebenarnya.*
 
-### **Daftar Pertanyaan Penyelidikan Fasilitator (Saran Repertoar):**
-1. *"Jika posisi atau tuntutan Anda [X] tidak sepenuhnya terpenuhi hari ini, perubahan buruk apa yang paling Anda khawatirkan akan terjadi pada pekerjaan/kehidupan Anda?"*
-2. *"Di balik tuntutan Anda untuk mempertahankan/mengubah sistem ini, apa kebutuhan terdalam yang ingin Anda amankan?"*
-3. *"Adakah kekhawatiran mengenai risiko, biaya, atau usaha ekstra yang belum sempat Anda suarakan kepada kami?"*
+### **Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator)**
 
-### **Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):**
-* **Temuan pada Pemilik Warung:** Keberatan mereka bukan pada digitalisasinya, melainkan ketakutan jika uang hasil penjualan ditahan sistem selama berminggu-minggu, padahal mereka butuh modal tunai setiap pagi untuk membeli bahan masakan segar di pasar.
-* **Temuan pada Kasir Manual:** Ketakutan batin terdalam mereka adalah di-PHK (kehilangan pekerjaan) akibat digantikan oleh mesin otomatis, bukan karena mereka menolak teknologi.
-* **Temuan lainnya:** __________________________________________________________________________________________
-  __________________________________________________________________________________________
+* **Temuan pada Pemilik Stan (Pak Hendra):** Keberatan beliau terhadap pembayaran online terintegrasi bukan karena menolak modernisasi, melainkan karena pencairan dana *payment gateway* yang tertunda 1–2 hari kerja akan memutus modal tunai harian untuk belanja bahan segar di pasar pada subuh hari berikutnya.
+* **Temuan pada Kasir Manual (Mbak Maya):** Keheningan Mbak Maya di awal rapat bukan tanda persetujuan (*Ilusi Keheningan*), melainkan rasa sungkan berbicara di hadapan pemilik stan dan koordinator kampus (*Ilusi Kekuasaan*). Setelah difasilitasi, terungkap ketakutan beliau akan beban input ganda (ke tablet dan ke laporan kampus) serta rasa panik jika tablet *hang* tanpa cadangan kertas.
+* **Temuan pada Koordinator Sarpras (Pak Budi):** Tuntutan portal resmi sebenarnya berakar pada kekhawatiran keamanan jaringan Wi-Fi administrasi kampus serta risiko kabel listrik yang melintang di lantai area makan umum.
 
 ---
 
 ## 📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)
-*Petunjuk: Di tahap ini, seluruh anggota kelompok dilarang keras mengkritik, memotong, atau menilai kelayakan ide yang masuk. Tuliskan sebanyak mungkin alternatif solusi kreatif yang mampu mempertemukan kepentingan-kepentingan yang tampaknya bertolak belakang di atas.*
 
 ### **Kotak Pasir Ide (Ideation Sandbox)**
-* **Ide Alternatif 1 (Menjembatani Pemilik Warung & Mahasiswa):** 
-  Sistem pembayaran digital dikonfigurasi agar melakukan transfer otomatis (*auto-settlement*) langsung ke rekening pemilik warung setiap pukul 17.00 WIB, sehingga mereka tetap memiliki modal tunai untuk pasar esok pagi.
-* **Ide Alternatif 2 (Menjembatani Kasir Manual & Otomatisasi):**
-  Kasir manual tidak diberhentikan, melainkan dialihfungsikan menjadi *Duta Layanan Kantin* yang bertugas memandu mahasiswa senior atau tamu yang belum terbiasa menggunakan aplikasi mandiri, sekaligus mengelola titik bantuan fisik (*helpdesk*).
-* **Ide Alternatif 3 (Menjembatani Developer & Keterbatasan Server):**
-  Rilis sistem dilakukan secara bertahap (*phased roll-out*). Minggu pertama diuji coba hanya pada 2 warung makan terbesar, sembari tim teknis menstabilkan server sebelum diterapkan ke seluruh kantin kampus.
-* **Ide Alternatif 4 (Tulis Ide Orisinal Kelompok Anda):**
-  __________________________________________________________________________________________
-  __________________________________________________________________________________________
+
+* **Ide Alternatif 1 (Menjembatani Pemilik Stan & Mahasiswa):**  
+  Pembayaran tetap dilakukan langsung di meja kasir (tunai atau QRIS statis milik stan yang masuk langsung ke rekening pemilik hari itu juga), sementara kecepatan layanan dikejar melalui input kasir 1-klik dan layar TV antrean dinamis.
+* **Ide Alternatif 2 (Menjembatani Kasir Manual & Keamanan Operasional):**  
+  Menghapus seluruh kewajiban pencatatan ganda, menambahkan fitur rekap porsi otomatis pukul 16.00 WIB, dan menetapkan aturan resmi bahwa buku nota kertas tetap ditaruh di samping tablet sebagai *backup* sah.
+* **Ide Alternatif 3 (Menjembatani Pengelola Sarpras & Tim Teknis):**  
+  Sistem berjalan 100% *offline-first* melalui router lokal mandiri (tanpa menyentuh Wi-Fi internal kampus) dan pemasangan kabel TV wajib menggunakan pelindung kabel (*cable duct*) standar Sarpras.
+* **Ide Alternatif 4 (Menjembatani Tuntutan Mahasiswa & Kesiapan Infrastruktur — *Phased Roll-Out*):**  
+  Membagi implementasi menjadi **Tahap 1** (2 minggu operasional kasir 1-klik & layar TV) dan **Tahap 2** (penayangan status antrean *read-only* di kanal informasi mahasiswa setelah evaluasi 2 minggu), sambil mencatat keberatan spesifik perwakilan mahasiswa secara resmi.
 
 ---
 
 ## 📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama
-*Petunjuk: Setelah mengevaluasi kelayakan ide di Bagian 3, rumuskan kesepakatan tindakan nyata yang disetujui bersama oleh semua pihak. Ingat, kesepakatan tidak menuntut kesamaan pikiran, melainkan kesepakatan tindakan terkoordinasi yang adil dan dapat dipertanggungjawabkan.*
 
 ### **Matriks Komitmen Tindakan Nyata**
 
 | SIAPA (Penanggung Jawab Utama) | MELAKUKAN APA (Tindakan Spesifik & Jelas) | KAPAN (Tenggat Waktu Konkret) | PRASYARAT & SYARAT (Sumber daya/kondisi yang harus ada) | UKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pihak A (Mahasiswa)** | Melakukan kampanye sosialisasi penggunaan aplikasi mandiri di kalangan mahasiswa. | Minggu ke-12 s.d. Minggu ke-13 | Disediakan materi infografis siap sebar oleh tim teknis. | 80% mahasiswa aktif mengetahui tata cara memesan lewat aplikasi. |
-| **Pihak B (Pemilik Warung)** | Memasang QR-Code pembayaran di meja saji dan mengikuti pelatihan operasional 1 jam. | Hari Jumat, Minggu ke-12 | Didampingi oleh asisten mahasiswa saat transaksi pertama. | Berhasil melayani 5 transaksi digital berturut-turut tanpa kendala. |
-| **Pihak C (Tim Teknis)** | Mengonfigurasi modul transfer harian otomatis (*auto-disbursement*) pukul 17.00 WIB. | Hari Rabu, Minggu ke-12 | Rekening bank seluruh pemilik warung telah terverifikasi. | Transfer uji coba senilai Rp10.000 sukses mendarat di rekening semua warung. |
-| **Pihak D (Manajemen)** | Menerbitkan surat keputusan pengalihan peran kasir manual menjadi Duta Layanan Kantin. | Hari Senin, Minggu ke-12 | Draf peran baru telah disetujui oleh perwakilan staf kantin. | Dokumen keputusan ditandatangani oleh Rektorat/Dekanat. |
-| **Pihak E (Staf/Kasir)** | Mengikuti pelatihan kepanduan sistem dan mengelola meja bantuan fisik (*helpdesk*). | Hari Sabtu, Minggu ke-12 | Disediakan modul panduan bergambar yang sederhana oleh tim teknis. | Kasir siap bertugas di pos bantuan fisik sejak hari pertama peluncuran. |
+| **Pihak A (Ari — Mahasiswa)** | Mensosialisasikan alur pemantauan nomor antrean pada layar TV kepada mahasiswa pengunjung kantin. | Minggu ke-12 (Selasa, 3 Nov 2026) | Layar TV antrean terpasang dan menyala dengan nomor antrean jelas. | Mahasiswa pelanggan memantau nomor pesanan di layar TV tanpa menyela meja kasir. |
+| **Pihak B (Pak Hendra — Pemilik Stan)** | Memberikan izin penempatan perangkat harian di meja kasir tanpa biaya sewa dan meninjau rekap porsi harian. | Mulai Selasa, 3 Nov 2026 selama 14 hari | Pembayaran tetap diterima langsung di stan dan tidak ada biaya langganan awal. | Rekap otomatis pukul 16.00 WIB cocok dengan uang kas laci selama 14 hari berturut-turut. |
+| **Pihak C (Olsen — Tim Teknis)** | Memasang braket layar TV dengan pelindung kabel (*cable duct*) dan mengaktifkan jaringan lokal *offline-first*. | Senin, 2 Nov 2026, Pukul 09.30–10.30 WIB | Izin titik stopkontak dan inspeksi fisik dari Pak Budi (Sarpras). | Kabel tertutup rapi 100%, tidak memakai Wi-Fi kampus, dan lolos uji 10 transaksi simulasi. |
+| **Pihak D (Pak Budi — Sarpras)** | Melakukan pemeriksaan keselamatan kabel dan menerbitkan izin uji coba operasional Tahap 1 selama 2 minggu. | Senin, 2 Nov 2026, Pukul 10.30 WIB | Instalasi kabel sesuai standar keselamatan ruang publik Sarpras. | Berita acara izin operasional Tahap 1 ditandatangani dan diserahkan ke pemilik stan. |
+| **Pihak E (Mbak Maya — Kasir)** | Mengoperasikan draf kasir 1-klik saat jam sibuk dengan tetap menyiagakan buku nota kertas di samping tablet. | Mulai Selasa, 3 Nov 2026 (11.00–14.00 WIB) | Tanpa tugas pencatatan ganda dan tersedia tombol *Batal 1-Ketuk*. | Kesalahan nota ke dapur $<1\%$ dan tidak ada transaksi terhenti selama 14 hari. |
 
----
-
-## 📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)
-*Petunjuk: Negosiasi yang bertanggung jawab dan ksatria diukur melalui dua jalur yang seimbang. Setiap anggota kelompok memberikan penilaian mandiri (Skala 1 - 5) setelah simulasi berakhir.*
-
-### **1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)**
-*   **Skor Kelompok (1 s.d. 5):** _____ / 5
-*   *Bukti Nyata:* Apakah kesepakatan yang tertulis di Bagian 4 benar-benar operasional, realistis, dan menyelesaikan masalah nyata di lapangan secara objektif? Jelaskan buktinya:
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
-
-### **2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)**
-*   **Skor Kelompok (1 s.d. 5):** _____ / 5
-*   *Bukti Nyata:* Apakah ada pihak yang merasa terancam, terpaksa, atau dibungkam suaranya selama perundingan? Bagaimana fasilitator memastikan pihak yang paling sunyi tetap memiliki ruang aman untuk menyuarakan pendapat? Jelaskan buktinya:
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
-
----
-
-## 🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)
-*(Diisi secara mandiri oleh Fasilitator Kelompok setelah simulasi selesai)*
-> *"Komunikasi profesional yang bertanggung jawab adalah komunikasi lingkar tertutup yang menghargai kebebasan memilih orang lain tanpa manipulasi. Refleksikan bagaimana Anda membaca kejutan di lapangan, menangkap makna nonverbal dari pihak-pihak yang defensif, serta bagaimana Anda mengelola ego kelompok agar tidak terjebak dalam perangkap debat kusir."*
->
-> **Tuliskan refleksi Anda di bawah ini:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+* **Catatan Ketidaksetujuan Spesifik (*Specific Dissent*):**  
+  Ari (Perwakilan Mahasiswa) menyetujui pelaksanaan Tahap 1, namun mencatat secara resmi bahwa ketiadaan fitur pemesanan jarak jauh (*pre-order*) membuat mahasiswa yang datang pukul 12

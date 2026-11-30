@@ -18,112 +18,98 @@ Lembar kerja ini dirancang untuk melatih peran Anda sebagai **Fasilitator** atau
 ---
 
 ## IDENTITAS KELOMPOK
-*   **Kasus/Isu Komunitas:** __________________________________________________
-*   **Nama Anggota Kelompok (Peran):**
-    1.  ___________________________________ (Fasilitator)
-    2.  ___________________________________ (Peran Pemangku Kepentingan A: ______________)
-    3.  ___________________________________ (Peran Pemangku Kepentingan B: ______________)
-    4.  ___________________________________ (Peran Pemangku Kepentingan C: ______________)
-    5.  ___________________________________ (Peran Pemangku Kepentingan D: ______________)
+
+* **Kasus/Isu Komunitas:** Pengaturan Jam Malam, Kebersihan, dan Zona Aktivitas di Taman Lingkungan Sekitar Kampus Bandung
+* **Nama Anggota Kelompok (Peran):**
+  1. **Olsen Danilson Sitohang (18225061)** (Fasilitator Deliberasi Komunitas)
+  2. **Pak Darmo / Diperankan Rian (18225042)** (Peran Pemangku Kepentingan A: Perwakilan Warga Lansia & Penghuni Sekitar)
+  3. **Ari (18225010)** (Peran Pemangku Kepentingan B: Perwakilan Mahasiswa & Komunitas Anak Muda)
+  4. **Bu Sari / Diperankan Nadya (18225024)** (Peran Pemangku Kepentingan C: Perwakilan Pedagang Kaki Lima / UMKM Kecil)
+  5. **Pak Rudi / Diperankan Kevin (18225088)** (Peran Pemangku Kepentingan D: Koordinator Pengelola & Keamanan Lingkungan)
 
 ---
 
 ## FASE 1: MEMBEDAKAN LAPISAN PERBEDAAN (FAKTA, INTERPRETASI, NILAI)
-Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing pemangku kepentingan secara objektif. Ingat, konflik sering kali terjadi bukan karena perbedaan fakta, melainkan karena perbedaan interpretasi dan nilai-nilai hidup yang dijunjung tinggi.
+
+Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing pemangku kepentingan secara objektif. Konflik sering kali terjadi bukan karena perbedaan fakta, melainkan karena perbedaan interpretasi dan nilai-nilai hidup yang dijunjung tinggi.
 
 | Pemangku Kepentingan | Posisi Kaku (Tuntutan Eksplisit) | Fakta Objektif (Apa yang benar-benar terjadi/terlihat) | Interpretasi Subjektif (Apa narasi/asumsi batin mereka) | Nilai Hidup / Kebutuhan Dasar (Mengapa hal ini penting bagi mereka) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pihak A:**<br>*(Contoh: Warga Lansia)* | *"Taman harus ditutup total setelah jam 9 malam!"* | Taman menjadi tempat berkumpul anak muda hingga pukul 11 malam. | *"Anak muda zaman sekarang tidak punya sopan santun dan merusak ketertiban."* | Ketenangan istirahat, kesehatan fisik, rasa aman di hari tua. |
-| **Pihak B:**<br>*(Contoh: Remaja/Anak Muda)* | *"Jangan batasi jam taman, kami butuh ruang berkumpul!"* | Tidak ada ruang publik alternatif selain taman tersebut yang gratis. | *"Orang tua terlalu kaku dan selalu mencurigai aktivitas anak muda."* | Ruang ekspresi diri, koneksi sosial, kebebasan berekreasi. |
-| **Pihak C:**<br>*(Contoh: Pedagang Kecil)* | *"Kami bebas berjualan kapan saja di area dalam taman."* | Pendapatan harian dari pengunjung taman menyokong kebutuhan pokok keluarga. | *"Jika dilarang, mereka ingin mematikan mata pencaharian rakyat kecil."* | Kelangsungan hidup ekonomi keluarga, kemandirian finansial. |
-| **Pihak D:**<br>*(Contoh: Pengelola Taman)* | *"Kami tidak bertanggung jawab atas ketertiban malam hari."* | Anggaran pemeliharaan terbatas, tidak ada petugas keamanan malam. | *"Warga terlalu banyak menuntut tanpa mau berkontribusi menjaga taman."* | Efisiensi operasional, kepatuhan aturan, keterbatasan sumber daya. |
+| **Pihak A:**<br>**Pak Darmo** (Warga Lansia) | *"Tutup taman total dan larang seluruh aktivitas mulai pukul 21.00 WIB!"* | Aktivitas berkumpul dan musik akustik berlangsung hingga pukul 23.00 WIB; tercatat 4 keluhan gangguan tidur dalam 2 minggu terakhir. | *"Mahasiswa dan pedagang tidak peduli pada kesehatan dan hak istirahat warga sekitar."* | Ketenangan istirahat malam, kesehatan fisik lansia, dan rasa aman lingkungan. |
+| **Pihak B:**<br>**Ari** (Mahasiswa / Anak Muda) | *"Jangan batasi jam operasional taman; taman adalah ruang publik bebas 24 jam!"* | Tidak ada ruang diskusi dan kreasi publik gratis yang buka malam hari di sekitar kos/kampus selain taman tersebut. | *"Warga sekitar terlalu kaku dan selalu mencurigai setiap kegiatan mahasiswa sebagai keributan."* | Ruang ekspresi sosial, kolaborasi kreatif, dan akses ruang publik yang inklusif. |
+| **Pihak C:**<br>**Bu Sari** (Pedagang Kecil) | *(Awalnya diam)* *"Kami bebas berjualan selama masih ada pembeli di taman."* | 65% omzet harian pedagang berasal dari pembeli antara pukul 19.00 hingga 22.30 WIB untuk menopang kebutuhan keluarga. | *"Usulan penutupan jam 21.00 adalah upaya mematikan mata pencaharian rakyat kecil."* | Kelangsungan nafkah keluarga dan kemandirian ekonomi harian. |
+| **Pihak D:**<br>**Pak Rudi** (Pengelola Lingkungan) | *"Pengelola tidak sanggup mengawasi malam; lebih mudah kalau gerbang digembok jam 21.00."* | Anggaran pemeliharaan terbatas dan hanya tersedia 1 petugas ronda malam yang bertugas keliling wilayah. | *"Pengguna taman hanya menuntut fasilitas tanpa mau ikut menjaga kebersihan dan ketertiban."* | Efisiensi pengawasan, kepatuhan aturan wilayah, dan kebersihan fasilitas. |
 
 ---
 
 ## FASE 2: DETOKS BINGKAI MASALAH (REFRAMING)
-"Bingkai Serangan" (*Attack Frame*) biasanya berpusat pada menyalahkan orang lain atau memaksakan satu posisi sepihak. Tugas Anda sebagai komunikator adalah melakukan **Reframing** untuk mengubahnya menjadi "Bingkai Masalah Bersama" (*Collaborative Frame*) yang netral dan dapat dipecahkan bersama tanpa mengorbankan martabat pihak mana pun.
 
 ### **Latihan Reframing Mandiri:**
-1.  **Bingkai Serangan Awal:** *"Pedagang kaki lima liar itu mengotori lingkungan taman dan membuat lansia tidak nyaman!"*
-    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa menjaga kebersihan dan ketenangan lingkungan taman untuk warga, sekaligus memastikan pedagang memiliki ruang yang layak untuk mencari nafkah?"*
-2.  **Bingkai Serangan Awal:** *"Anak-anak muda berisik itu merusak fasilitas taman dan mengganggu jam tidur malam!"*
-    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa menyediakan ruang ekspresi malam yang aman bagi anak muda, tanpa mengorbankan hak istirahat dan ketenangan malam warga sekitar?"*
+1. **Bingkai Serangan Awal:** *"Pedagang kaki lima liar itu mengotori lingkungan taman dan membuat lansia tidak nyaman!"*
+   * **Reframing Kolaboratif:** *"Bagaimana kita bisa menjaga kebersihan dan ketenangan lingkungan taman untuk warga, sekaligus memastikan pedagang memiliki ruang yang layak untuk mencari nafkah?"*
+2. **Bingkai Serangan Awal:** *"Anak-anak muda berisik itu merusak fasilitas taman dan mengganggu jam tidur malam!"*
+   * **Reframing Kolaboratif:** *"Bagaimana kita bisa menyediakan ruang ekspresi malam yang aman bagi anak muda, tanpa mengorbankan hak istirahat dan ketenangan malam warga sekitar?"*
 
 ### **Draf Bingkai Masalah Bersama Kelompok Anda:**
-Sempurnakan kalimat masalah bersama yang akan didebatkan dalam sesi deliberasi kelompok Anda:
-> *"Bagaimana kita bisa..."*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> *"Bagaimana kita bisa merawat taman lingkungan ini bersama melalui pembagian zona, batas jam tenang, dan tanggung jawab kebersihan kolektif agar pedagang kecil tetap dapat mencari nafkah, mahasiswa tetap memiliki ruang diskusi yang aman, dan warga lansia tetap mendapatkan ketenangan istirahat malam hari?"*
 
 ---
 
 ## FASE 3: PANDUAN DELIBERASI FASILITATOR (MENGELOLA PROSES SECARA ETIS)
-Fasilitator memiliki tanggung jawab mutlak untuk menjaga keadilan proses komunikasi. Gunakan panduan taktis berikut selama memandu deliberasi 20 menit:
-
-1.  **Ingat Aturan Emas:** Kehadiran fisik tidak sama dengan partisipasi, dan keheningan seseorang sama sekali bukan tanda persetujuan.
-2.  **Intervensi Suara Sunyi:** Jika ada pihak yang mendominasi dan pihak lain terdiam, ajukan pertanyaan penyelidikan yang aman:
-    *   *“Pak/Ibu [Nama Pihak yang Diam], kami ingin mendengar pandangan Anda dari sudut pandang peran Anda. Apa yang paling Anda khawatirkan jika opsi ini dijalankan?”*
-3.  **Parafrasa Netral:** Ketika perdebatan mulai memanas, terjemahkan kalimat emosional menjadi kebutuhan dasar:
-    *   *“Saya mendengar bahwa yang Anda butuhkan sebenarnya adalah rasa aman terhadap pendapatan keluarga Anda, benarkah demikian?”*
 
 ### **Catatan Observasi Jalannya Deliberasi (Diisi oleh Fasilitator):**
-*   *Siapa pemangku kepentingan yang paling dominan di awal?* ___________________________________
-*   *Siapa pemangku kepentingan yang paling pasif/diam?* _______________________________________
-*   *Bagaimana cara Anda memunculkan suara yang sunyi tersebut?*
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+* **Siapa pemangku kepentingan yang paling dominan di awal?**  
+  Ari (perwakilan mahasiswa) dan Pak Darmo (perwakilan warga lansia) paling vokal mendominasi perdebatan awal mengenai jam buka taman.
+* **Siapa pemangku kepentingan yang paling pasif/diam?**  
+  Bu Sari (perwakilan pedagang kecil) terdiam dan menunduk selama 6 menit pertama diskusi karena merasa posisi sosial dan strukturalnya lebih rendah dibandingkan Ketua RT dan pengelola wilayah.
+* **Bagaimana cara Anda memunculkan suara yang sunyi tersebut?**  
+  Fasilitator menghentikan adu argumen antara mahasiswa dan warga lansia, memvalidasi bahwa keheningan bukan tanda persetujuan, lalu mengundang Bu Sari secara langsung dengan pertanyaan aman: *"Bu Sari, karena pedagang juga langsung terdampak aturan jam malam, dari sudut pandang pedagang apa yang paling krusial bagi keberlangsungan lapak Ibu?"*
 
 ---
 
 ## FASE 4: MERANCANG KESEPAKATAN PILOT (PILOT AGREEMENT) UNTUK BELAJAR
-Ketika para pemangku kepentingan memiliki kekhawatiran dan prediksi risiko yang bertolak belakang, jangan paksa mereka menyetujui kebijakan permanen yang menakutkan. Rancanglah sebuah **Pilot Project**—sebuah kesepakatan jangka pendek yang terukur sebagai wadah untuk belajar bersama di lapangan.
 
 ### **Formulir Desain Kesepakatan Pilot Komunitas:**
 
-1.  **Nama Program Uji Coba (Pilot):**
-    __________________________________________________________________________________________
-2.  **Durasi Eksperimen (Maksimal 2-4 minggu):**
-    *   Tanggal Mulai: _______________ s/d Tanggal Selesai: _______________
-3.  **Tindakan Nyata dan Pembagian Tanggung Jawab (Formula Presisi):**
-    *   **Siapa** melakukan **Apa**, **Kapan**, dan apa **Definisi Selesai**-nya?
-    
+1. **Nama Program Uji Coba (Pilot):**  
+   Pilot Zonasi Sisi Utara, Jam Tenang Pukul 21.00 WIB, dan Piket Swadaya Taman Lingkungan
+2. **Durasi Eksperimen (14 Hari Kalender):**  
+   * Tanggal Mulai: **Senin, 9 November 2026** s/d Tanggal Selesai: **Senin, 23 November 2026**
+3. **Tindakan Nyata dan Pembagian Tanggung Jawab (Formula Presisi):**
+
 | Peran/Pihak | Tindakan Nyata yang Disepakati | Tenggat Waktu | Definisi Selesai & Indikator Keberhasilan |
 | :--- | :--- | :--- | :--- |
-| **Pihak A:** | | | |
-| **Pihak B:** | | | |
-| **Pihak C:** | | | |
-| **Pihak D:** | | | |
+| **Pihak A:**<br>**Pak Darmo** (Warga Lansia) | Mencatat log harian keluhan kenyamanan tidur warga sekitar dan menyampaikannya tanpa konfrontasi fisik. | Harian (9–23 Nov 2026) | Tersedia catatan objektif jumlah gangguan suara setelah pukul 21.00 WIB selama 14 hari. |
+| **Pihak B:**<br>**Ari** (Mahasiswa) | Menggeser diskusi ke pendopo sisi utara, menghentikan musik/suara keras pukul 21.00 WIB, dan menjalankan piket pengingat suara serta kebersihan. | Harian pukul 21.00 & 22.30 WIB (9–23 Nov 2026) | 0 aktivitas musik setelah pukul 21.00 WIB dan area pendopo utara bebas sampah sebelum pukul 22.45 WIB. |
+| **Pihak C:**<br>**Bu Sari** (Pedagang Kecil) | Memindahkan area berjualan ke zona sisi utara taman, menyediakan kantong sampah terpilah, dan menutup lapak pukul 22.30 WIB. | Mulai Senin, 9 Nov 2026 pukul 17.00 WIB | Seluruh gerobak berada di sisi utara, tidak ada sampah plastik tertinggal, dan omzet malam tetap terjaga. |
+| **Pihak D:**<br>**Pak Rudi** (Pengelola) | Memasang papan informasi pembagian zona dan jadwal jam tenang, serta menyediakan kotak aduan anonim di pos keamanan. | Senin, 9 Nov 2026 pukul 16.00 WIB | Papan informasi terpasang jelas di dua pintu masuk taman dan kotak aduan anonim siap digunakan. |
 
-4.  **Perlindungan Risiko (Batas Toleransi Dampak Buruk):**
-    *   *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*
-        ______________________________________________________________________________________
-    *   *Apa tindakan darurat (tombol darurat) jika batas toleransi risiko tersebut terlewati di tengah jalan?*
-        ______________________________________________________________________________________
-5.  **Jadwal Evaluasi Bersama (Kapan semua pihak akan duduk kembali untuk meninjau data hasil uji coba?):**
-    *   Hari/Tanggal: _______________________ Waktu & Tempat: _______________________
+4. **Perlindungan Risiko (Batas Toleransi Dampak Buruk):**
+   * *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*  
+     Relawan piket mahasiswa/pedagang absen menjalankan tugas sehingga kebisingan di atas pukul 21.00 WIB kembali terulang atau sampah menumpuk pada pagi hari.
+   * *Apa tindakan darurat (tombol darurat / stop rule) jika batas toleransi risiko tersebut terlewati di tengah jalan?*  
+     Teguran pertama dilakukan secara personal dan santun oleh koordinator piket tanpa denda uang atau penyitaan gerobak. Namun, jika pelanggaran suara setelah pukul 21.00 WIB atau penumpukan sampah pagi hari terjadi lebih dari 2 kali dalam seminggu, batas operasional taman otomatis dikembalikan ke pukul 21.30 WIB.
+5. **Jadwal Evaluasi Bersama:**  
+   * Hari/Tanggal: **Senin, 23 November 2026** | Waktu & Tempat: **Pukul 16.30 WIB di Balai Warga Lingkungan**
 
 ---
 
 ## FASE 5: EVALUASI JALUR GANDA (DUAL-TRACK EVALUATION)
-Keberhasilan pengelolaan komunitas diukur dari dua jalur secara seimbang. Isilah lembar evaluasi refleksi batin ini setelah sesi kesepakatan pilot selesai dirumuskan:
 
-### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (1 - 5)**
-Apakah kesepakatan pilot yang dirancang realistis, terukur, adil, dan mampu mengatasi akar masalah bersama?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (5 / 5)**
+* **[X] Skor: 5 / 5**
+* *Justifikasi Bukti:* Kesepakatan pilot 14 hari berhasil memadukan zonasi sisi utara, batas jam tenang pukul 21.00 WIB, penutupan lapak pukul 22.30 WIB, dan piket kebersihan swadaya dengan *stop rule* yang objektif sehingga seluruh akar masalah teratasi secara praktis.
 
-### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (1 - 5)**
-Apakah selama proses negosiasi, rasa hormat, kenyamanan emosional, kebebasan memilih, dan martabat batin masing-masing pihak tetap terjaga dengan utuh? Apakah mereka siap bekerja sama kembali di masa depan?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (5 / 5)**
+* **[X] Skor: 5 / 5**
+* *Justifikasi Bukti:* Fasilitator berhasil melindungi martabat dan suara Bu Sari (pedagang kecil) dari dominasi forum serta mencatat syarat keberatan spesifik (*specific dissent*) Pak Rudi secara terbuka tanpa paksaan konsensus semu, sehingga seluruh pihak siap bekerja sama pada tahap evaluasi.
 
 ---
 
 ### **Pernyataan Penggunaan AI secara Bertanggung Jawab (AI Transparency Statement)**
-*Petunjuk: Jika Anda menggunakan bantuan AI (seperti chatbot) dalam menyusun kalimat reframing, menganalisis peran, atau menyusun draf kesepakatan ini, deklarasikan secara jujur di bawah ini.*
 
-*   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **[Ya / Tidak]**
-*   *Jika Ya, apa peran AI dalam membantu kelompok Anda? (Contoh: Menyarankan alternatif kalimat reframing kolaboratif)*
-    __________________________________________________________________________________________
-*   *Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?*
-    __________________________________________________________________________________________
+* **Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?** **Ya**
+* **Jika Ya, apa peran AI dalam membantu kelompok Anda?**  
+  Peranti AI digunakan sebatas untuk membantu menyusun struktur matriks pemetaan 4 lapisan konflik sosial, merapikan kalimat *reframing* kolaboratif, serta memformat tata letak tabel Markdown agar sesuai dengan templat lembar kerja.
+* **Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?**  
+  AI sempat menyarankan penerapan denda uang otomatis dan pemotretan pelanggar sebagai sanksi ketertiban. Saran tersebut kami tolak sepenuhnya karena berisiko mempermalukan warga/pedagang kecil di ruang publik dan merusak modal sosial komunitas; kami menggantinya dengan mekanisme teguran personal santun dan kotak aduan anonim.

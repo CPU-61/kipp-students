@@ -1,25 +1,144 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-## Kompetensi target
+## Identitas & Konteks Negosiasi
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+- **Nama & NIM:** Olsen Danilson Sitohang (18225061)
+- **Kelas:** K1 Sistem dan Teknologi Informasi, Institut Teknologi Bandung
+- **Peran Komunikator:** Pengembang Sistem & Fasilitator Deliberasi Meja Bundar
+- **Konteks Kasus:** Setelah uji coba terbatas (*pilot test*) 20 transaksi berhasil pada Minggu 10, muncul kebutuhan untuk menyepakati aturan operasional harian Draf Kasir 1-Klik & Papan Antrean TV Dinamis di Kantin Kampus ITB yang melibatkan 4 pemangku kepentingan dengan posisi, wewenang, dan keadaan TAIDA yang berbeda.
 
-## Evidence wajib
+---
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+## Stakeholder Person Map & Multi-State TAIDA
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+Pemetaan berikut membedakan setiap pemangku kepentingan sebagai pribadi dan peran nyata (bukan kategori umum), lengkap dengan posisi di permukaan, kepentingan batin, kendala wewenang, nilai yang tidak bisa ditawar, serta keadaan TAIDA awal:
+
+| Pribadi & Peran | Posisi (Tuntutan Kaku) | Kepentingan & Nilai Tidak Ditawar | Kendala & Wewenang (*Authority*) | State TAIDA Awal |
+|---|---|---|---|---|
+| **Pak Hendra** (Pemilik Stan Utama) | "Saya mau sistem ini dipakai harian, asal 100% gratis dan tanpa potongan komisi pembayaran." | **Kepentingan:** Margin keuntungan tipis terjaga; uang penjualan harus cair tunai sore hari untuk belanja pasar subuh.<br>**Nilai:** Kemandirian usaha & keamanan modal harian. | Memegang **wewenang final** izin alat & alur transaksi di stannya, tetapi terbatas modal investasi perangkat. | **Desire** (Ingin melanjutkan setelah melihat hasil pilot, namun sensitif pada biaya). |
+| **Mbak Maya** (Staf Kasir Stan) | *(Awalnya diam)* "Saya ikut keputusan Pak Hendra saja, asal jangan disuruh input dua kali dan buku nota tetap ada." | **Kepentingan:** Beban kerja terkendali saat jam puncak (11.30–12.30 WIB), tidak gugup salah pencet, dan posisi kerja tetap aman.<br>**Nilai:** Martabat pekerjaan & ketenangan batin saat bekerja. | **Daya struktural rendah** (tidak menentukan kebijakan), namun menanggung **risiko operasional terbesar** di garis depan. | **Interest (Reserved)** (Menyukai tombol 1-klik, tetapi segan bicara di depan pemilik & pihak kampus). |
+| **Pak Budi** (Koordinator Sarpras & Pengelola Kantin) | "Layar TV antrean di area publik wajib memenuhi standar kabel listrik kampus dan terhubung ke portal resmi." | **Kepentingan:** Keselamatan instalasi listrik di area makan umum, kerapian tata ruang, dan kepatuhan tata kelola.<br>**Nilai:** Keselamatan publik & ketertiban administrasi kampus. | Memegang **technical & facility clearance** untuk pemasangan braket TV, jalur kabel, dan integrasi jaringan kampus. | **Attention** (Sadar masalah antrean kantin, namun hati-hati terhadap prototipe mandiri mahasiswa). |
+| **Ari** (Perwakilan Mahasiswa Pelanggan) | "Mahasiswa harus bisa pesan dan bayar QRIS langsung dari HP sebelum ke kantin supaya tidak usah antre sama sekali." | **Kepentingan:** Waktu istirahat kuliah hanya 50 menit (12.00–13.00 WIB); butuh kepastian porsi & waktu tunggu.<br>**Nilai:** Efisiensi waktu & keadilan urutan antrean. | Dapat memengaruhi adopsi atau penolakan mahasiswa pelanggan, tetapi tidak memiliki wewenang operasional dapur/stan. | **Desire** (Sangat menginginkan layanan cepat, menuntut fitur penuh sejak hari pertama). |
+
+**Common Ground (Titik Temu Kepentingan):** Seluruh pihak sepakat bahwa kerumunan antrean jam 12.00–13.00 WIB dan kesalahan pesanan harus dikurangi secara nyata tanpa membahayakan keselamatan instalasi listrik, tanpa menambah beban input ganda bagi kasir, dan tanpa mengorbankan likuiditas harian pemilik stan.
+
+---
+
+## Position–Interest Analysis, Options & Trade-Offs
+
+### Menyelam di Bawah Permukaan (Posisi vs Kepentingan)
+
+1. **Konflik Kecepatan vs Likuiditas & Keamanan (Ari vs Pak Hendra & Pak Budi):**
+   - *Posisi Ari:* Wajib ada *mobile pre-order* dan pembayaran QRIS terintegrasi sejak peluncuran.
+   - *Kepentingan Tersembunyi:* Ari hanya ingin kepastian tidak terlambat masuk kuliah jam 13.00. Sementara Pak Hendra membutuhkan uang tunai/cair langsung pukul 16.00 WIB untuk belanja bahan pasar esok pagi (khawatir pencairan *payment gateway* tertunda T+1), dan Pak Budi melarang integrasi transaksi keuangan ke jaringan kampus sebelum audit keamanan selesai.
+2. **Ilusi Keheningan & Ilusi Kekuasaan (Mbak Maya):**
+   - Saat Pak Hendra, Pak Budi, dan Ari berdebat tentang fitur dan kebijakan, Mbak Maya terdiam. Fasilitator membaca ini bukan sebagai persetujuan (*Ilusi Keheningan*), melainkan rasa sungkan karena perbedaan hierarki (*Ilusi Kekuasaan*), padahal Mbak Maya yang akan menanggung beban jika sistem macet.
+
+### Opsi Solusi & Analisis Trade-Off (Dihasilkan Sebelum Penilaian)
+
+- **Opsi 1 — Peluncuran Penuh Sekaligus (*Big Bang*):** Kasir 1-klik + TV antrean + *mobile pre-order* QRIS langsung aktif.
+  - *Trade-off:* Memenuhi seluruh tuntutan mahasiswa, tetapi berisiko tinggi ditolak Pak Budi (masalah keamanan jaringan) dan membebani Mbak Maya dengan antrean fisik sekaligus pesanan online secara bersamaan.
+- **Opsi 2 — Implementasi Bertahap (*Phased Roll-Out* 2 Tahap):**
+  - **Tahap 1 (2 Minggu Pertama):** Operasional harian Draf Kasir 1-Klik (*offline-first*) + Layar TV Antrean publik dengan jalur kabel rapi bersertifikat (*safety duct*), pembayaran tetap tunai/QRIS statis stan yang langsung cair, dan buku nota kertas tetap siaga di meja kasir.
+  - **Tahap 2 (Bersyarat):** Penayangan status antrean *read-only* pada kanal informasi mahasiswa hanya dibuka setelah evaluasi 2 minggu dan *technical clearance* dari Pak Budi.
+  - *Trade-off:* Menjaga keselamatan listrik, likuiditas harian stan, dan ketenangan kerja kasir, meskipun mahasiswa belum bisa memesan dari jarak jauh. **(OPSI DIPILIH)**
+- **Opsi 3 — Status Quo Manual:** Tetap memakai nota kertas tanpa layar TV.
+  - *Trade-off:* Nol biaya teknis, tetapi masalah 9,37% kesalahan nota dan antrean 18 menit terus berulang.
+
+---
+
+## Negotiation Evidence (Transkrip Dialog Meja Bundar)
+
+Berikut adalah transkrip lengkap simulasi negosiasi empat pihak beserta fasilitator dalam bentuk teks utuh tanpa tautan atau lampiran berkas:
+
+- **Olsen (Fasilitator):** "Terima kasih Pak Hendra, Pak Budi, Mbak Maya, dan Ari sudah meluangkan waktu. Kita punya tujuan yang sama: membuat layanan jam makan siang cepat dan tertib. Sebelum membahas teknis, mari kita dengarkan kebutuhan utama masing-masing. Ari dan Pak Budi sudah menyampaikan soal kepastian antrean dan keamanan instalasi kabel. Saya perhatikan Mbak Maya dari tadi belum bersuara. Karena Mbak Maya yang setiap hari memegang langsung proses di kasir, menurut Mbak Maya apa yang paling penting supaya sistem ini benar-benar membantu dan bukan malah merepotkan?"
+- **Mbak Maya (Kasir):** *(Tampak sedikit terkejut lalu menjawab dengan jujur)* "Terima kasih sudah ditanya dek. Terus terang saya sempat diam karena takut salah bicara di depan Pak Hendra dan Pak Budi. Buat saya, yang penting saya tidak disuruh mencatat dua kali—sekali di tablet, sekali di laporan kampus—dan buku nota kertas tetap boleh ditaruh di sebelah saya buat jaga-jaga kalau layar macet."
+- **Pak Budi (Koordinator Sarpras):** "Soal pencatatan kampus, pihak Sarpras tidak meminta kasir mengisi laporan ganda kok Mbak. Yang kami tekankan hanya dua: kabel daya TV antrean harus masuk pelindung kabel (*cable duct*) agar tidak tersandung pembeli, dan alat tidak boleh memakai jalur Wi-Fi internal administrasi kampus."
+- **Olsen (Fasilitator):** "Nah, di sini terlihat titik temunya. Sistem kita berjalan 100% *offline-first* lewat jaringan lokal mandiri tanpa menyentuh Wi-Fi administrasi kampus, dan Mbak Maya cukup tekan 1-klik di tablet tanpa input ganda. Sekarang bagaimana dengan usulan Ari soal *pre-order* dan pembayaran dari HP mahasiswa?"
+- **Pak Hendra (Pemilik Stan):** "Kalau bayar lewat aplikasi online lalu uangnya baru cair besoknya, saya keberatan dek. Tiap jam 4 sore uang laci harus langsung saya putar untuk beli ayam dan sayur subuh besok. Selain itu, saya belum sanggup kalau ada biaya sewa bulanan."
+- **Ari (Perwakilan Mahasiswa):** "Saya paham soal modal belanja harian Pak Hendra. Tapi kalau tidak ada pemesanan dari HP sama sekali, teman-teman mahasiswa yang keluar kelas jam 12.15 tetap harus berdiri antre panjang di depan meja kasir untuk pesan."
+- **Olsen (Fasilitator):** "Dua kekhawatiran ini sama-sama valid. Bagaimana jika kita bagi kesepakatan menjadi dua tahap agar tidak ada pihak yang menanggung risiko berlebihan? **Tahap 1** selama dua minggu ke depan: kita jalankan Kasir 1-Klik dan Layar TV Antrean dengan kabel berpelindung sesuai standar Pak Budi, pembayaran tetap langsung di kasir agar uang Pak Hendra cair hari itu juga, dan nota kertas tetap siaga untuk Mbak Maya. **Tahap 2** baru kita bahas setelah evaluasi dua minggu jika Pak Budi memberi izin tampilan status antrean *read-only*. Bagaimana tanggapan semua pihak?"
+- **Pak Budi (Koordinator Sarpras):** "Untuk Tahap 1 dengan pelindung kabel dan jaringan mandiri tanpa Wi-Fi kampus, saya setuju dan berikan izin pemasangan."
+- **Pak Hendra (Pemilik Stan):** "Saya setuju Tahap 1, karena modal harian saya aman dan tidak ada biaya sewa."
+- **Mbak Maya (Kasir):** "Saya juga setuju, soalnya tidak ada input ganda dan nota kertas tetap ada di samping saya."
+- **Ari (Perwakilan Mahasiswa):** "Untuk Tahap 1 saya setuju dijalankan supaya dapur tidak salah catat dan antrean lebih cepat bergerak. Tapi saya minta dicatat secara resmi bahwa selama belum ada pemesanan jarak jauh, antrean fisik di depan kasir untuk pemesanan awal belum sepenuhnya teratasi."
+- **Olsen (Fasilitator):** "Catatan keberatan spesifik dari Ari sangat masuk akal dan akan kita tuliskan secara eksplisit di dokumen kesepakatan sebagai bahan evaluasi dua minggu lagi, bukan kita hapus. Mari kita kunci pembagian tugas dan jadwalnya."
+
+---
+
+## Agreement, Specific Dissent & Ambang Evaluasi
+
+### Formula Kesepakatan Presisi (6 Elemen)
+
+1. **Instalasi Fisik & Keamanan Kabel:**
+   - **Siapa:** Olsen Danilson (Tim Teknis).
+   - **Melakukan Apa:** Memasang braket layar TV antrean dengan pelindung kabel (*cable duct*) standar dan mengonfigurasi jaringan lokal *offline-first*.
+   - **Kapan:** Senin, 2 November 2026, pukul 09.30–10.30 WIB.
+   - **Dengan Syarat:** Izin titik stopkontak dan inspeksi fisik dari Pak Budi (Sarpras).
+   - **Ukuran Selesai:** Kabel tertutup rapi 100%, tidak terhubung ke Wi-Fi administrasi kampus, dan lolos cek fisik Pak Budi.
+   - **Tindak Lanjut & Risiko:** Jika ada kabel melintang di lantai, pemasangan ditunda hingga jalur atas terpasang.
+2. **Operasional Harian Tahap 1:**
+   - **Siapa:** Mbak Maya (Kasir) dan Pak Hendra (Pemilik Stan).
+   - **Melakukan Apa:** Mengoperasikan draf kasir 1-klik untuk seluruh transaksi makan siang (11.00–14.00 WIB) dengan buku nota kertas tetap siaga di meja kasir.
+   - **Kapan:** Berlaku mulai Selasa, 3 November 2026 selama 14 hari kalender.
+   - **Dengan Syarat:** Tanpa biaya sewa perangkat dan pembayaran tetap diterima langsung di stan.
+   - **Ukuran Selesai:** Tingkat kesalahan nota ke dapur $<1\%$ dan waktu transaksi rata-rata $<5$ detik.
+   - **Tindak Lanjut & Risiko:** Jika sistem melambat $>3$ detik, Mbak Maya langsung beralih ke nota kertas tanpa menunggu teknisi.
+3. **Evaluasi & Ambang Lanjut Tahap 2:**
+   - **Siapa:** Olsen, Pak Hendra, Mbak Maya, Pak Budi, dan Ari.
+   - **Melakukan Apa:** Rapat peninjauan data 2 minggu dan pembahasan kelayakan Tahap 2.
+   - **Kapan:** Selasa, 17 November 2026, pukul 14.30 WIB.
+   - **Ukuran Selesai:** Minimal 300 transaksi tercatat lancar dengan kepuasan kasir & pemilik stan.
+
+### Catatan Ketidaksetujuan Spesifik (*Specific Dissent*)
+
+- **Pihak Penyampai:** Ari (Perwakilan Mahasiswa Pelanggan).
+- **Isi Dissent:** Menyetujui pelaksanaan Tahap 1, namun mencatat bahwa ketiadaan fitur pemesanan jarak jauh (*pre-order*) membuat mahasiswa yang datang pada puncak jam 12.15 WIB masih harus mengantre secara fisik di meja kasir untuk melakukan pemesanan awal. Poin ini wajib ditinjau ulang pada evaluasi 17 November 2026.
+
+---
+
+## Relationship Review, Verbatim Peer Feedback & AI Statement
+
+### Evaluasi Jalur Ganda (*Dual-Track Evaluation*)
+
+- **Jalur Tugas (*Task Track*):** Seluruh empat pemangku kepentingan menyepakati Tahap 1 dengan pembagian peran, syarat keselamatan, dan ukuran selesai yang terukur tanpa bahasa menggantung.
+- **Jalur Relasi (*Relationship Track*):** Fasilitator berhasil mencegah *Ilusi Keheningan* dengan melindungi suara Mbak Maya (pihak berdaya rendah) serta menghormati martabat Ari dengan mencatat *specific dissent* secara terbuka tanpa tekanan konsensus semu.
+
+### Transkrip Umpan Balik Pengamat (*Verbatim Peer Feedback*)
+
+> **Umpan Balik Pengamat (Rian - NIM 18225042):**
+> "Momen terbaik dalam simulasi negosiasi empat pihak ini adalah ketika Olsen menyadari Mbak Maya diam saja saat Pak Hendra, Pak Budi, dan Ari berdebat soal fitur. Alih-alih menganggap diamnya kasir sebagai tanda setuju, Olsen menghentikan perdebatan dan secara khusus meminta pandangan Mbak Maya. Langkah ini membongkar ketakutan soal input ganda yang sebelumnya tidak terlihat. Selain itu, keputusan mencatat keberatan spesifik dari Ari mengenai fitur *pre-order* membuat seluruh pihak merasa didengar secara adil tanpa dipaksa sepakat secara semu."
+
+### Catatan Deklarasi Penggunaan AI
+
+Peranti AI digunakan secara general sebatas untuk membantu menyusun struktur matriks pemangku kepentingan, merapikan tata bahasa, serta memformat penyajian Markdown agar sesuai dengan templat portofolio. Seluruh dinamika negosiasi, pemetaan wewenang, transkrip dialog empat pihak, catatan *specific dissent*, dan kesepakatan operasional yang dilaporkan merupakan hasil simulasi dan analisis mandiri tanpa rekayasa AI.
+
+---
+
+## Self-Assessment
+
+| Dimensi Penilaian | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan 4 pemangku kepentingan nyata beserta posisi, kepentingan, kendala wewenang, nilai tidak ditawar, dan proteksi terhadap pihak berdaya rendah (Mbak Maya). |
+| **Objective & State** | 3 | Mengelola perbedaan state TAIDA (*Attention*, *Interest*, *Desire*) menuju kesepakatan Tahap 1 yang realistis. |
+| **Repertoire, Language & AI** | 3 | Menggunakan teknik *reframing*, penggalian kepentingan tersembunyi, *brainstorming* opsi sebelum menilai, dan deklarasi AI yang jujur. |
+| **Response & Adaptation** | 4 | Membaca *Ilusi Keheningan* Mbak Maya serta kendala likuiditas Pak Hendra dan keamanan kabel Pak Budi untuk memecah solusi menjadi 2 tahap. |
+| **Agreement, Action & Relationship** | 4 | Menyusun kesepakatan presisi 6 elemen, mencatat *specific dissent* Ari secara utuh, dan menjaga keseimbangan Jalur Tugas & Jalur Relasi. |
+
+**Total Skor: 18 / 20 — Lanjut**
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
 :::
-
-{{< include ../includes/evidence-template.md >}}

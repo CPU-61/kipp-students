@@ -2,94 +2,94 @@
 title: "Lembar Kerja Bab 14"
 ---
 
-
 # Lembar Kerja Praktis: Spesifikasi Kopilot dan Manajemen Risiko AI
 
 Lembar kerja ini dirancang untuk memastikan bahwa integrasi Kecerdasan Buatan (AI) dalam komunikasi tetap menempatkan martabat manusia sebagai pusat. Sebagai arsitek komunikasi, Anda bertanggung jawab menjaga keaslian suara dan memelihara relasi, sementara AI berperan sebagai pendamping teknis. Gunakan instrumen ini sebagai arsitektur etis sebelum Anda memproses pesan apa pun melalui AI.
 
-* * *
+---
 
-## 1\. Identitas Pengguna dan Konteks Komunikasi
+## 1. Identitas Pengguna dan Konteks Komunikasi
 
-Sebelum melibatkan AI, Anda harus memetakan tiga lapis keberadaan manusia (Source 1.7) untuk memastikan komunikasi tidak tereduksi menjadi sekadar data teknis.
+Sebelum melibatkan AI, Anda harus memetakan tiga lapis keberadaan manusia untuk memastikan komunikasi tidak tereduksi menjadi sekadar data teknis.
 
--   **Nama Pengguna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
--   **Nama Pribadi (Target):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
--   **Domain Komunikasi (Source 1.9):** (Pilih salah satu)
-    -   \[ \] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
-    -   \[ \] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
-    -   \[ \] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
-    -   \[ \] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
-    -   \[ \] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
--   **Analisis Tiga Lapis Komunikasi:**
-    -   **Pribadi (Dignity & History):** Siapa target Anda sebagai manusia yang bernilai? Apa sejarah relasi atau janji sebelumnya (Source 3.5) yang harus tetap dihormati?
-    -   **Kepribadian (Trends):** Apa kecenderungan target (misal: analitis, ekspresif, atau reflektif) yang perlu Anda pertimbangkan dalam nada pesan?
-    -   **Peran Naratif Anda:** Tentukan peran Anda dalam situasi ini (misal: sebagai pemimpin tim yang tegas namun adil, atau sahabat yang mendengarkan tanpa menghakimi). _Tanggung jawab peran ini tidak dapat didelegasikan kepada AI._
+- **Nama Pengguna:** Olsen Danilson Sitohang (NIM 18225061 — Kelas K1 STI ITB)
+- **Nama Pribadi (Target):** Pak Hendra (Pemilik Stan Kantin ITB), Mbak Maya (Staf Kasir Utama), dan Pengunjung Kantin Kampus ITB
+- **Domain Komunikasi:** (Pilih salah satu)
+  - [ ] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
+  - [ ] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
+  - [X] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+  - [ ] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
+  - [ ] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
+- **Analisis Tiga Lapis Komunikasi:**
+  - **Pribadi (Dignity & History):** Pak Hendra dan Mbak Maya adalah mitra lapangan yang mempercayakan stan mereka sebagai lokasi uji coba Draf Kasir 1-Klik & Papan Antrean TV Lokal (3–17 November 2026) berdasarkan kesepakatan bahwa tidak ada biaya investasi awal, tidak ada pencatatan ganda, dan buku nota manual tetap menjadi cadangan sah. Sejarah kepercayaan dan martabat kerja mereka wajib dihormati dalam setiap komunikasi.
+  - **Kepribadian (Trends):** Pak Hendra bersifat pragmatis, berhati-hati terhadap arus kas harian, dan menghargai kejelasan jam operasional; Mbak Maya teliti dalam melayani antrean namun berhati-hati agar tidak terlihat gagap di depan pembeli; sedangkan pengunjung kantin cenderung analitis dan menginginkan kepastian waktu layanan.
+  - **Peran Naratif Anda:** Pengembang Solusi & Koordinator Uji Coba (*Student Contributor*) yang bertanggung jawab penuh atas akurasi informasi teknis, kejujuran batasan sistem, dan pemeliharaan relasi kerja. *Tanggung jawab peran ini tidak dapat didelegasikan kepada AI.*
 
-* * *
+---
 
-## 2\. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI
+## 2. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI
 
-Gunakan matriks ini untuk menentukan batas kewenangan AI. Matriks ini merupakan sintesis dari standar etika dalam Lampiran E.4 dan E.5.
+Gunakan matriks ini untuk menentukan batas kewenangan AI.
 
-| Warna/Tingkat Risiko | Kriteria/Konteks Situasi | Tindakan Eskalasi/Mitigasi |
-| --- | --- | --- |
-| Hijau (Risiko Rendah) | Tugas teknis, perbaikan tata bahasa, pengolahan format, atau simulasi ide awal yang bersifat administratif. | AI dapat digunakan secara luas. Wajib melakukan pemeriksaan mandiri terhadap hasil keluaran sebelum digunakan. |
-| Kuning (Risiko Sedang) | Komunikasi yang melibatkan interpretasi nilai, data sensitif, atau penyusunan draf pesan penting dalam domain profesional. | Wajib melakukan tinjauan manusia yang ketat terhadap bias, asumsi tersembunyi, dan ketepatan nada (Source E.6). |
-| Merah (Risiko Tinggi) | Permintaan maaf, konflik personal, keputusan nilai/etis, penilaian karakter manusia, atau situasi dengan risiko relasi yang tinggi. | DILARANG menggunakan AI dalam pengambilan keputusan atau penyusunan pesan. Komunikasi harus dilakukan secara manual dan autentik oleh manusia (Source E.4). |
+| Warna/Tingkat Risiko | Kriteria/Konteks Situasi | Tindakan Eskalasi/Mitigasi | Penerapan Nyata pada Proyek Uji Coba Kantin ITB |
+| --- | --- | --- | --- |
+| **Hijau (Risiko Rendah)** | Tugas teknis, perbaikan tata bahasa, pengolahan format, atau pengelompokan pola awal yang bersifat administratif. | AI dapat digunakan secara luas. Wajib melakukan pemeriksaan mandiri terhadap hasil keluaran sebelum digunakan. | Mengelompokkan 19 catatan masukan pengunjung kantin (yang sudah dianonimkan) ke dalam 3 kategori pertanyaan utama. |
+| **Kuning (Risiko Sedang)** | Komunikasi yang melibatkan interpretasi nilai, data operasional, atau penyusunan draf pesan penting dalam domain profesional. | Wajib melakukan tinjauan manusia yang ketat terhadap bias, asumsi tersembunyi, dan ketepatan nada. | Menyusun draf awal lembar Tanya-Jawab (FAQ) minggu kedua uji coba; wajib diaudit halusinasinya oleh Olsen dan diverifikasi jam operasionalnya oleh Pak Hendra. |
+| **Merah (Risiko Tinggi)** | Permintaan maaf, konflik personal, keputusan nilai/etis, penilaian karakter manusia, atau situasi dengan risiko relasi yang tinggi. | **DILARANG** menggunakan AI dalam pengambilan keputusan atau penyusunan pesan. Komunikasi harus dilakukan secara manual dan autentik oleh manusia. | Menangani komplain pembeli yang pesanannya tertukar, meminta maaf saat sistem sempat *lag*, serta mengevaluasi beban kerja bersama Mbak Maya dan Pak Hendra. |
 
-* * *
+---
 
-## 3\. Instrumen II: Format Spesifikasi Kopilot Komunikasi
+## 3. Instrumen II: Format Spesifikasi Kopilot Komunikasi
 
 Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi.
 
--   **Memori Relasi & Shared History:** Sebutkan poin-poin penting dari sejarah relasi atau janji sebelumnya (Source 14.12) yang tidak diketahui AI namun harus tetap tercermin dalam pesan.
--   **Tujuan Transisi (TAIDA):** Perubahan keadaan apa yang diinginkan?
-    -   **Target:** Siapa person spesifik yang dihadapi?
-    -   **Attention:** Apakah masalah/peluang ini sudah dibuat relevan bagi mereka?
-    -   **Interest:** Apakah solusi yang ditawarkan sudah tampak layak/feasibel?
-    -   **Desire:** Apakah mereka sudah melihat manfaat atau nilai nyata bagi mereka?
-    -   **Action:** Apakah sudah ada kesepakatan langkah nyata yang jelas?
--   **Peran AI (Pilih satu - Source 14.7):**
-    -   \[ \] Cermin (Refleksi diri) | \[ \] Pelatih (Latihan respons) | \[ \] Penerjemah (Alih ragam bahasa)
-    -   \[ \] Kopilot (Penyusun draf) | \[ \] Mediator (Pencari titik temu) | \[ \] Agen Terdelegasi (Tugas terbatas)
--   **Data Minimum:** Informasi apa yang diberikan ke AI? _(Peringatan: Dilarang memasukkan data pribadi atau rahasia tanpa dasar sah sesuai Source E.7)._
--   **Kewenangan Keterlibatan AI:**
-    -   \[ \] Hanya membantu struktur/kerangka berpikir.
-    -   \[ \] Memperluas kosakata/repertoar bahasa.
-    -   \[ \] Menyusun draf sintesis pesan secara utuh.
--   **Larangan (Prohibitions):** AI dilarang menggunakan nada agresif, dilarang membuat janji palsu, dan dilarang memberikan penilaian karakter. _Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Anda (Source 14.14)._
--   **Mitigasi Risiko:** Langkah spesifik untuk memverifikasi halusinasi data atau bias AI.
--   **Tinjauan Manusia:** Mekanisme validasi akhir (misal: pembacaan ulang dengan empati) sebelum pesan dikirim.
+- **Memori Relasi & Shared History:**
+  1. Uji coba ini merupakan proyek belajar terbatas selama 14 hari (3–17 November 2026) di satu stan, bukan kebijakan permanen seluruh kantin kampus.
+  2. Buku nota manual di meja kasir adalah bagian resmi dari protokol keamanan kerja Mbak Maya, bukan tanda kegagalan sistem.
+  3. Keterbatasan bahwa sistem berjalan *offline-first* (belum mendukung pemesanan dari HP dan belum memiliki estimasi menit tunggu) telah disepakati bersama sebagai batas risiko terhitung.
+- **Tujuan Transisi (TAIDA):**
+  - **Target:** Pengunjung kantin dan mitra stan yang membaca pembaruan informasi minggu kedua uji coba.
+  - **Attention:** Menunjukkan bahwa masukan pengunjung di kotak saran minggu pertama telah dibaca dan ditindaklanjuti.
+  - **Interest:** Menyajikan penjelasan cara kerja layar TV antrean secara sederhana beserta bukti efisiensi waktu catat (rata-rata 2,1 detik, 0% salah nota dapur).
+  - **Desire:** Membangun rasa percaya melalui transparansi batasan sistem tanpa janji palsu.
+  - **Action:** Mengarahkan pembeli untuk memesan langsung di meja kasir, memantau layar TV, dan menyampaikan kendala langsung kepada petugas stan.
+- **Peran AI (Pilih satu):**
+  - [ ] Cermin (Refleksi diri) | [ ] Pelatih (Latihan respons) | [ ] Penerjemah (Alih ragam bahasa)
+  - [X] Kopilot (Penyusun draf) | [ ] Mediator (Pencari titik temu) | [ ] Agen Terdelegasi (Tugas terbatas)
+- **Data Minimum:**  
+  *Diizinkan:* Ringkasan anonim 19 catatan masukan pengunjung, angka agregat uji coba (20 transaksi awal, 2,1 detik/transaksi, 0% salah nota), dan durasi uji coba.  
+  *Dilarang:* Nama lengkap mitra stan/kasir, nomor kontak, data penjualan/omzet harian stan, serta foto atau identitas pengunjung.
+- **Kewenangan Keterlibatan AI:**
+  - [X] Hanya membantu struktur/kerangka berpikir.
+  - [X] Memperluas kosakata/repertoar bahasa.
+  - [ ] Menyusun draf sintesis pesan secara utuh.
+- **Larangan (Prohibitions):** AI dilarang mengarang fitur yang belum tersedia (seperti estimasi waktu masak otomatis), dilarang mengklaim sistem sebagai layanan resmi seluruh kampus, dilarang merendahkan cara kerja kasir manual, dan dilarang digunakan sebagai chatbot balasan otomatis kepada pembeli. *Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Anda.*
+- **Mitigasi Risiko:** Membandingkan setiap kalimat keluaran AI baris demi baris dengan log data uji coba lapangan dan daftar spesifikasi fitur aktif; menghapus seluruh klaim absolut (*"dijamin bebas antre"*).
+- **Tinjauan Manusia:** Pembacaan ulang oleh Olsen untuk menghapus bias nada, dilanjutkan verifikasi langsung bersama Pak Hendra dan Mbak Maya di meja stan sebelum poster FAQ dicetak dan ditempel.
 
-* * *
+---
 
-## 4\. Panduan Operasional: Prompt Berpusat pada Manusia
+## 4. Panduan Operasional: Prompt Berpusat pada Manusia
 
-Berdasarkan prinsip Bab 14.15 dan 2.12, terapkan panduan berikut saat berinteraksi dengan AI:
+Penerapan prinsip *Human-Centered Prompting* (memuat **Pagar Pengaman**, **Konteks Relasi**, dan **Batas Tindakan**):
 
--   **Gunakan AI sebagai cermin reflektif (Source 2.12), bukan sebagai hakim karakter.** Jangan meminta AI menentukan identitas atau "siapa sebenarnya" seseorang.
--   **Gunakan AI untuk memperluas repertoar, bukan menggantikan suara autentik.** AI membantu Anda menemukan alternatif pilihan bahasa, namun Anda yang memilih mana yang paling mewakili martabat Anda.
--   **Fokus pada Penciptaan Nilai.** Instruksikan AI untuk mencari solusi yang menguntungkan kedua pihak, bukan strategi untuk memenangkan argumen secara sepihak.
--   **Jangan mendelegasikan empati.** AI bisa mensimulasikan kata-kata empati, namun kehadiran batiniah hanya bisa diberikan oleh Anda sebagai manusia.
+> **Prompt yang Digunakan:**  
+> *"Saya adalah mahasiswa pengembang uji coba sistem kasir 1-klik dan papan antrean TV lokal di satu stan kantin kampus. Bantu saya mengelompokkan ringkasan 19 catatan masukan anonim berikut menjadi 3 poin Tanya-Jawab (FAQ) singkat dalam bahasa Indonesia yang ramah dan mudah dipahami pengunjung kantin. Gunakan hanya fakta yang saya berikan: uji coba 3–17 November 2026 di satu stan, waktu catat kasir rata-rata 2,1 detik dengan 0% salah nota dapur, sistem lokal tanpa internet sehingga belum bisa pesan dari HP dan belum ada estimasi menit tunggu, serta buku nota kertas tetap siaga sebagai cadangan. Jangan mengarang fitur baru, jangan mengklaim sebagai aturan resmi seluruh kampus, dan jangan merendahkan kerja kasir manual. Tandai detail operasional yang perlu saya konfirmasi langsung ke pemilik stan sebelum dipublikasikan."*
 
-* * *
+- **Catatan Pengendalian Manusia:** Pada keluaran AI, mesin tetap menyisipkan halusinasi *"estimasi sisa waktu masak dalam hitungan menit"* serta menulis jam mulai layanan pukul 10.00 WIB. Kedua kekeliruan tersebut dihapus dan dikoreksi menjadi pukul 10.30 WIB setelah diverifikasi langsung bersama Pak Hendra.
 
-## 5\. Daftar Periksa Etika (The Final Gate)
+---
 
-Gunakan daftar ini sebagai verifikasi akhir sebelum tombol "Kirim" ditekan.
+## 5. Daftar Periksa Etika (The Final Gate)
 
--   \[ \] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
--   \[ \] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
--   \[ \] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
--   \[ \] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
--   \[ \] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
+- [X] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? *(Ya, seluruh isi FAQ diverifikasi dan dipertanggungjawabkan langsung oleh Olsen bersama pemilik stan).*
+- [X] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada? *(Ya, 4 kekeliruan/halusinasi AI telah disunting sebelum dicetak).*
+- [X] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori? *(Ya, menghapus frasa AI yang merendahkan staf kasir manual dan menjaga kejujuran informasi bagi pembeli).*
+- [X] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)? *(Ya, penanganan komplain pembeli dan evaluasi kerja kasir dilakukan 100% tatap muka tanpa AI).*
+- [X] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI? *(Ya, seluruh catatan masukan pengunjung telah dianonimkan dan data finansial stan tidak dimasukkan ke dalam AI).*
 
-* * *
+---
 
-## 6\. Pernyataan Transparansi (Sesuai Lampiran E.7)
+## 6. Pernyataan Transparansi (Sesuai Lampiran E.7)
 
-Jika konteks profesional atau akademik menuntut transparansi, gunakan format standar berikut:
-
-_"Draf pesan ini disusun dengan bantuan AI sebagai \[Sebutkan Peran AI, misal: pelatih/penerjemah\], namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada \[Nama Pengguna\]."_
+*"Draf pesan ini disusun dengan bantuan AI sebagai Kopilot pengelompok tema masukan anonim dan penyusun struktur draf awal FAQ, namun verifikasi fakta teknis, penyuntingan bias, keputusan akhir, dan tanggung jawab relasional sepenuhnya berada pada Olsen Danilson Sitohang."*

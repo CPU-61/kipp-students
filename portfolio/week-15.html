@@ -79,6 +79,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -270,14 +299,33 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
-  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <li><a href="#identitas-konteks-kinerja-capstone" id="toc-identitas-konteks-kinerja-capstone" class="nav-link active" data-scroll-target="#identitas-konteks-kinerja-capstone">Identitas &amp; Konteks Kinerja Capstone</a></li>
+  <li><a href="#person-character-multi-state-taida-map-performance-plan" id="toc-person-character-multi-state-taida-map-performance-plan" class="nav-link" data-scroll-target="#person-character-multi-state-taida-map-performance-plan">Person, Character, Multi-State TAIDA Map &amp; Performance Plan</a>
+  <ul class="collapse">
+  <li><a href="#pemetaan-pribadi-peran-characters-nilai-keadaan-taida-awal" id="toc-pemetaan-pribadi-peran-characters-nilai-keadaan-taida-awal" class="nav-link" data-scroll-target="#pemetaan-pribadi-peran-characters-nilai-keadaan-taida-awal">Pemetaan Pribadi, Peran (<em>Characters</em>), Nilai &amp; Keadaan TAIDA Awal</a></li>
+  <li><a href="#rencana-kinerja-terpadu-4-fase-durasi-12-menit" id="toc-rencana-kinerja-terpadu-4-fase-durasi-12-menit" class="nav-link" data-scroll-target="#rencana-kinerja-terpadu-4-fase-durasi-12-menit">Rencana Kinerja Terpadu 4 Fase (Durasi 12 Menit)</a></li>
+  </ul></li>
+  <li><a href="#rekaman-transkrip-dialog-capstone-decisive-adaptation" id="toc-rekaman-transkrip-dialog-capstone-decisive-adaptation" class="nav-link" data-scroll-target="#rekaman-transkrip-dialog-capstone-decisive-adaptation">Rekaman Transkrip Dialog Capstone &amp; Decisive Adaptation</a>
+  <ul class="collapse">
+  <li><a href="#data-ringkas-pilot-14-hari-317-november-2026-yang-diuji-bersama" id="toc-data-ringkas-pilot-14-hari-317-november-2026-yang-diuji-bersama" class="nav-link" data-scroll-target="#data-ringkas-pilot-14-hari-317-november-2026-yang-diuji-bersama">Data Ringkas Pilot 14 Hari (3–17 November 2026) yang Diuji Bersama</a></li>
+  <li><a href="#transkrip-lengkap-dialog-evaluasi-teks-utuh" id="toc-transkrip-lengkap-dialog-evaluasi-teks-utuh" class="nav-link" data-scroll-target="#transkrip-lengkap-dialog-evaluasi-teks-utuh">Transkrip Lengkap Dialog Evaluasi (Teks Utuh)</a></li>
+  </ul></li>
+  <li><a href="#outcome-agreement-specific-dissent-relationship-review" id="toc-outcome-agreement-specific-dissent-relationship-review" class="nav-link" data-scroll-target="#outcome-agreement-specific-dissent-relationship-review">Outcome: Agreement, Specific Dissent &amp; Relationship Review</a>
+  <ul class="collapse">
+  <li><a href="#kesepakatan-presisi-formula-6-elemen-transisi-1-bulan" id="toc-kesepakatan-presisi-formula-6-elemen-transisi-1-bulan" class="nav-link" data-scroll-target="#kesepakatan-presisi-formula-6-elemen-transisi-1-bulan">1. Kesepakatan Presisi (Formula 6 Elemen — Transisi 1 Bulan)</a></li>
+  <li><a href="#specific-disagreement-dissent-yang-dipertahankan" id="toc-specific-disagreement-dissent-yang-dipertahankan" class="nav-link" data-scroll-target="#specific-disagreement-dissent-yang-dipertahankan">2. Specific Disagreement (<em>Dissent</em> yang Dipertahankan)</a></li>
+  <li><a href="#relationship-outcome" id="toc-relationship-outcome" class="nav-link" data-scroll-target="#relationship-outcome">3. Relationship Outcome</a></li>
+  </ul></li>
+  <li><a href="#observer-feedback-replay-ai-critique" id="toc-observer-feedback-replay-ai-critique" class="nav-link" data-scroll-target="#observer-feedback-replay-ai-critique">Observer Feedback, Replay &amp; AI Critique</a>
+  <ul class="collapse">
+  <li><a href="#umpan-balik-pengamat-sejawat-versi-replay" id="toc-umpan-balik-pengamat-sejawat-versi-replay" class="nav-link" data-scroll-target="#umpan-balik-pengamat-sejawat-versi-replay">Umpan Balik Pengamat Sejawat &amp; Versi Replay</a></li>
+  <li><a href="#kritik-ai-ai-critique-batas-penggunaan" id="toc-kritik-ai-ai-critique-batas-penggunaan" class="nav-link" data-scroll-target="#kritik-ai-ai-critique-batas-penggunaan">Kritik AI (<em>AI Critique</em>) &amp; Batas Penggunaan</a></li>
+  </ul></li>
+  <li><a href="#refleksi-akhir-capstone-menjadi-komunikator-yang-utuh" id="toc-refleksi-akhir-capstone-menjadi-komunikator-yang-utuh" class="nav-link" data-scroll-target="#refleksi-akhir-capstone-menjadi-komunikator-yang-utuh">Refleksi Akhir Capstone: Menjadi Komunikator yang Utuh</a>
+  <ul class="collapse">
+  <li><a href="#catatan-deklarasi-penggunaan-ai" id="toc-catatan-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#catatan-deklarasi-penggunaan-ai">Catatan Deklarasi Penggunaan AI</a></li>
+  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-Assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
   </ul></li>
@@ -315,137 +363,208 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="kompetensi-target" class="level2">
-<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.</p>
-</section>
-<section id="evidence-wajib" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
-<p>Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai <a href="../lk/lk-UAS/index.html">UAS</a> dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.</p>
+<section id="identitas-konteks-kinerja-capstone" class="level2">
+<h2 class="anchored" data-anchor-id="identitas-konteks-kinerja-capstone">Identitas &amp; Konteks Kinerja Capstone</h2>
 <ul>
-<li>Person/character/state map dan performance plan.</li>
-<li>Rekaman/transcript, observer feedback, serta decisive adaptation.</li>
-<li>Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.</li>
+<li><strong>Nama &amp; NIM:</strong> Olsen Danilson Sitohang (18225061)</li>
+<li><strong>Kelas:</strong> K1 Sistem dan Teknologi Informasi, Institut Teknologi Bandung</li>
+<li><strong>Medan &amp; Domain Terpadu:</strong> Rapat Evaluasi Akhir Pilot 14 Hari &amp; Keputusan Transisi Kepemilikan Sistem Draf Kasir 1-Klik &amp; Papan Antrean TV Lokal di Stan Pak Hendra, Kantin Kampus ITB (Selasa, 17 November 2026) — memadukan domain <strong>Diri</strong>, <strong>Relasi Kerja</strong>, <strong>Profesional</strong>, <strong>Komunitas</strong>, dan <strong>Publik</strong>.</li>
+<li><strong>Peran Naratif Komunikator:</strong> Fasilitator Evaluasi &amp; Mahasiswa Pengembang (<em>Student Contributor</em>), <strong>bukan</strong> pemilik sistem permanen maupun penentu kebijakan fasilitas kampus.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-15.html">Buka contoh fiktif Minggu 15</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
+<hr>
 </section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
-</section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
-</section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<section id="person-character-multi-state-taida-map-performance-plan" class="level2">
+<h2 class="anchored" data-anchor-id="person-character-multi-state-taida-map-performance-plan">Person, Character, Multi-State TAIDA Map &amp; Performance Plan</h2>
+<section id="pemetaan-pribadi-peran-characters-nilai-keadaan-taida-awal" class="level3">
+<h3 class="anchored" data-anchor-id="pemetaan-pribadi-peran-characters-nilai-keadaan-taida-awal">Pemetaan Pribadi, Peran (<em>Characters</em>), Nilai &amp; Keadaan TAIDA Awal</h3>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
+<th>Pribadi &amp; Peran</th>
+<th>Kecenderungan &amp; Nilai Dasar</th>
+<th>Kekhawatiran / Informasi Tersembunyi</th>
+<th>Wewenang (<em>Authority</em>)</th>
+<th>State TAIDA Awal</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Pak Hendra</strong> (Pemilik Stan Kantin Utama)</td>
+<td>Pragmatis, menjaga arus kas harian, menghargai transparansi rekap porsi sore hari.</td>
+<td>Tablet uji coba adalah milik pinjaman Olsen; ia tidak sanggup membeli tablet baru Rp2 juta sekaligus, tetapi khawatir ketergantungan pada perangkat pinjaman mahasiswa.</td>
+<td><strong>Final Approval</strong> atas kelanjutan alat dan alur transaksi di stannya.</td>
+<td><strong>Desire (Reserved)</strong> (Puas dengan hasil pilot, tetapi ragu melanjutkan karena isu kepemilikan perangkat).</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Mbak Maya</strong> (Staf Kasir Utama)</td>
+<td>Teliti, menjaga ketenangan ritme kerja, segan menyela diskusi kebijakan formal.</td>
+<td>Pada hari ke-9 baterai tablet sempat turun di bawah 15% saat Olsen sedang kuliah; ia butuh prosedur pemulihan mandiri yang sederhana.</td>
+<td>Pelaksana garis depan yang menanggung risiko operasional harian.</td>
+<td><strong>Action (Cautious)</strong> (Sudah mahir memakai tombol 1-klik, membutuhkan jaminan otonomi teknis).</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Pak Budi</strong> (Koordinator Sarpras &amp; Pengelola Kantin)</td>
+<td>Taat prosedur keselamatan ruang publik dan tata kelola fasilitas kampus.</td>
+<td>Menolak perluasan langsung ke stan lain sebelum ada kejelasan penanggung jawab pemeliharaan perangkat (<em>asset ownership</em>).</td>
+<td><strong>Technical &amp; Facility Clearance</strong> untuk area makan umum kantin.</td>
+<td><strong>Interest</strong> (Menyetujui kerapian kabel &amp; jaringan lokal Tahap 1, membatasi skala ekspansi).</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Ari</strong> (Perwakilan Mahasiswa Pelanggan)</td>
+<td>Analitis, berorientasi pada efisiensi waktu istirahat kuliah 50 menit.</td>
+<td>Mencatat <em>specific dissent</em> sejak Minggu 11 bahwa pemesanan jarak jauh (<em>pre-order</em>) dari ponsel belum terakomodasi pada jam puncak 12.15 WIB.</td>
+<td>Memengaruhi penerimaan komunitas pengguna, tanpa wewenang dapur/stan.</td>
+<td><strong>Interest / Dissent</strong> (Menghargai kecepatan layanan, tetap menagih evaluasi fitur jarak jauh).</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="rencana-kinerja-terpadu-4-fase-durasi-12-menit" class="level3">
+<h3 class="anchored" data-anchor-id="rencana-kinerja-terpadu-4-fase-durasi-12-menit">Rencana Kinerja Terpadu 4 Fase (Durasi 12 Menit)</h3>
+<ol type="1">
+<li><strong>Fase 1 — Membuka &amp; Mengenali (Menit 0–3):</strong> Meminta izin memulai forum, menegaskan peran <em>student contributor</em>, dan memaparkan ringkasan data pilot 14 hari secara proporsional tanpa klaim berlebihan.</li>
+<li><strong>Fase 2 — Mendengarkan &amp; Menemukan (Menit 3–6):</strong> Menguji interpretasi data bersama keempat pihak untuk menggali keberatan tersembunyi (<em>hidden info</em>) di balik angka performa.</li>
+<li><strong>Fase 3 — Mengomunikasikan &amp; Menegosiasikan (Menit 6–9):</strong> Melakukan adaptasi solusi berdasarkan temuan lapangan dan mengembangkan opsi transisi kepemilikan yang adil.</li>
+<li><strong>Fase 4 — Menyepakati Langkah (Menit 9–12):</strong> Mengunci komitmen operasional 6 elemen (<em>Siapa, Melakukan Apa, Kapan, Dengan Syarat, Ukuran Selesai, Tindak Lanjut</em>), mencatat <em>specific dissent</em> secara utuh, dan melakukan serah terima peran secara bermartabat.</li>
+</ol>
+<hr>
+</section>
+</section>
+<section id="rekaman-transkrip-dialog-capstone-decisive-adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="rekaman-transkrip-dialog-capstone-decisive-adaptation">Rekaman Transkrip Dialog Capstone &amp; Decisive Adaptation</h2>
+<section id="data-ringkas-pilot-14-hari-317-november-2026-yang-diuji-bersama" class="level3">
+<h3 class="anchored" data-anchor-id="data-ringkas-pilot-14-hari-317-november-2026-yang-diuji-bersama">Data Ringkas Pilot 14 Hari (3–17 November 2026) yang Diuji Bersama</h3>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Volume &amp; Kecepatan:</strong> 342 transaksi makan siang tercatat; waktu rata-rata pencatatan kasir turun dari 85 detik (manual) menjadi 2,3 detik (1-klik); tingkat kesalahan nota ke dapur 0%.</li>
+<li><strong>Insiden &amp; Batas Sampel:</strong> Terjadi 1 kali penurunan daya baterai tablet hingga di bawah 15% pada hari ke-9 pukul 12.10 WIB; Mbak Maya langsung beralih ke buku nota cadangan dalam 3 detik tanpa transaksi terhenti. Data hanya berasal dari 1 stan tanpa kelompok pembanding (<em>control group</em>).</li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="transkrip-lengkap-dialog-evaluasi-teks-utuh" class="level3">
+<h3 class="anchored" data-anchor-id="transkrip-lengkap-dialog-evaluasi-teks-utuh">Transkrip Lengkap Dialog Evaluasi (Teks Utuh)</h3>
+<ul>
+<li><strong>Olsen (Fasilitator &amp; Pengembang — Fase 1):</strong> “Selamat sore Pak Hendra, Mbak Maya, Pak Budi, dan Ari. Terima kasih sudah meluangkan waktu di hari terakhir uji coba 14 hari ini. Sebagai mahasiswa pengembang, saya hadir bukan untuk memaksakan sistem ini menjadi aturan permanen, melainkan untuk mengevaluasi data nyata bersama. Selama dua minggu, tercatat 342 transaksi dengan rata-rata waktu catat 2,3 detik dan nol kesalahan nota ke dapur, namun sempat ada satu insiden baterai tablet melemah di hari ke-9 yang tertangani oleh buku nota cadangan. Sebelum kita bicara langkah berikutnya, saya ingin menguji pembacaan data ini dari sudut pandang Bapak, Mbak Maya, Pak Budi, dan Ari. Apakah angka ini sudah mencerminkan kenyataan di lapangan?”</li>
+<li><strong>Mbak Maya (Kasir — Fase 2):</strong> “Dari sisi saya di kasir, tombol 1-klik dan rekap porsi sore memang jauh lebih ringan daripada nulis kertas terus-terusan, dek. Cuma jujur, pas hari ke-9 tabletnya bunyi peringatan baterai lemah jam 12 siang, saya sempat panik karena kamu lagi kuliah di kampus. Untung buku nota kertas ada di sebelah saya, jadi langsung saya pakai.”</li>
+<li><strong>Pak Hendra (Pemilik Stan — Fase 2):</strong> <em>(Terdiam sejenak, lalu mengungkapkan keberatan utama)</em> “Nah, itu juga yang bikin saya ragu dari kemarin dek. Terus terang, sistem ini sangat membantu rekap penjualan ayam saya setiap sore. Tapi tablet yang dipakai sekarang kan punya kamu. Kalau bulan depan kamu sibuk ujian atau semester depan tabletnya kamu tarik pulang, saya belum sanggup keluar uang dua juta sekaligus buat beli tablet baru. Kalau balik ke nota manual lagi, kasihan Mbak Maya sudah terbiasa cepat.”</li>
+<li><strong>Pak Budi (Koordinator Sarpras — Fase 2):</strong> “Saya sependapat dengan Pak Hendra. Dari sisi Sarpras, instalasi pelindung kabel dan jaringan lokal mandiri sudah aman dan tertib. Namun kami belum bisa memberi izin perluasan ke stan lain sebelum jelas siapa pemilik perangkat dan siapa yang merawatnya kalau terjadi kendala teknis harian.”</li>
+<li><strong>Ari (Perwakilan Mahasiswa — Fase 2):</strong> “Dari sisi pembeli, layar TV sangat membantu mengurangi kerumunan di depan kasir. Tapi sesuai catatan keberatan saya dua minggu lalu, pada puncak jam 12.15 antrean pemesanan awal tetap panjang karena belum bisa pesan dari HP.”</li>
+<li><strong>Olsen (Fasilitator — Decisive Adaptation &amp; Fase 3):</strong> <em>(Menghentikan slide usulan replikasi ke stan lain dan mengubah arah solusi)</em> “Terima kasih atas kejujuran semuanya. Respons tadi membuka dua masalah kepemilikan (<em>ownership</em>) yang tidak terlihat dari angka 342 transaksi: pertama, ketergantungan pada perangkat pinjaman mahasiswa; kedua, ketergantungan pemulihan teknis pada kehadiran saya. Karena itu, saya menarik usulan perluasan ke stan lain dan tidak akan membiarkan stan bergantung pada tablet pinjaman saya. Sebagai alternatif, bagaimana jika kita masuk ke <strong>Masa Transisi Kepemilikan Mandiri 1 Bulan</strong> khusus di Stan Pak Hendra saja? Sistem kasir 1-klik ini ringan dan dapat dipasang pada ponsel Android cadangan milik stan sendiri atau tablet bekas layak pakai seharga Rp450 ribu yang dicicil ringan dari penghematan kertas nota harian. Untuk Mbak Maya, saya akan menambahkan panduan pemulihan mandiri 2 langkah di samping meja kasir dan pengingat colok daya otomatis setiap pukul 10.00 WIB.”</li>
+<li><strong>Pak Hendra (Pemilik Stan — Fase 3):</strong> “Kalau bisa jalan di ponsel Android cadangan yang sudah saya punya di rumah tanpa harus beli tablet baru dua juta, saya sanggup dan mau lanjut dek!”</li>
+<li><strong>Mbak Maya (Kasir — Fase 3):</strong> “Kalau ada panduan 2 langkah di meja dan aturan colok daya tiap jam 10 pagi sebelum buka, saya berani pegang sendiri tanpa harus nunggu kamu datang.”</li>
+<li><strong>Pak Budi (Koordinator Sarpras — Fase 4):</strong> “Skema transisi 1 bulan khusus di Stan Pak Hendra dengan perangkat milik stan sendiri dan tanpa menambah jaringan Wi-Fi kampus saya setujui.”</li>
+<li><strong>Ari (Perwakilan Mahasiswa — Fase 4):</strong> “Saya mendukung masa transisi kepemilikan mandiri ini supaya layanan di Stan Pak Hendra tidak putus. Namun saya minta tetap dicatat sebagai <em>specific dissent</em> bahwa fitur pemesanan dari ponsel belum diuji dan perlu dijadwalkan ulang setelah stan mandiri secara perangkat.”</li>
+<li><strong>Olsen (Fasilitator — Fase 4):</strong> “Catatan <em>specific dissent</em> dari Ari kita kunci dalam berita acara evaluasi. Mari kita pastikan pembagian tanggung jawab dan tanggal tinjauan berikutnya.”</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="outcome-agreement-specific-dissent-relationship-review" class="level2">
+<h2 class="anchored" data-anchor-id="outcome-agreement-specific-dissent-relationship-review">Outcome: Agreement, Specific Dissent &amp; Relationship Review</h2>
+<section id="kesepakatan-presisi-formula-6-elemen-transisi-1-bulan" class="level3">
+<h3 class="anchored" data-anchor-id="kesepakatan-presisi-formula-6-elemen-transisi-1-bulan">1. Kesepakatan Presisi (Formula 6 Elemen — Transisi 1 Bulan)</h3>
+<ul>
+<li><strong>Migrasi Perangkat Milik Stan:</strong> Olsen memindahkan aplikasi kasir 1-klik dari tablet pinjaman ke ponsel Android cadangan milik Pak Hendra serta menyusun panduan pemulihan mandiri 2 langkah bagi Mbak Maya pada <strong>Kamis, 19 November 2026 pukul 10.00–11.00 WIB</strong>, dengan syarat ponsel dalam kondisi kosong memori minimal 2 GB; selesai apabila lolos uji 10 transaksi lokal dengan latensi <span class="math inline">\(&lt;2\)</span> detik.</li>
+<li><strong>Operasional Mandiri &amp; SOP Daya:</strong> Mbak Maya menjalankan pencatatan kasir harian (10.30–14.00 WIB) mulai <strong>Jumat, 20 November 2026 hingga 18 Desember 2026</strong> dengan syarat pengisian daya penuh sebelum pukul 10.15 WIB dan buku nota kertas tetap siaga di meja kasir; jika terjadi gangguan perangkat, Mbak Maya langsung beralih ke nota manual tanpa menunggu teknisi.</li>
+<li><strong>Pengawasan Fasilitas &amp; Evaluasi Lanjutan:</strong> Pak Budi melakukan inspeksi berkala kerapian kabel TV setiap Senin pagi, dan seluruh pihak bertemu kembali pada <strong>Jumat, 18 Desember 2026 pukul 14.00 WIB</strong> untuk mengevaluasi kemandirian operasional stan dan kelayakan tahap berikutnya.</li>
+</ul>
+</section>
+<section id="specific-disagreement-dissent-yang-dipertahankan" class="level3">
+<h3 class="anchored" data-anchor-id="specific-disagreement-dissent-yang-dipertahankan">2. Specific Disagreement (<em>Dissent</em> yang Dipertahankan)</h3>
+<ul>
+<li><strong>Ari (Perwakilan Mahasiswa):</strong> Menyetujui transisi kepemilikan mandiri di Stan Pak Hendra, namun mencatat secara resmi bahwa ketiadaan fitur pemesanan jarak jauh (<em>pre-order</em>) membuat antrean fisik awal pada pukul 12.15 WIB belum teratasi. Pembahasan fitur daring ditunda hingga audit keamanan jaringan kampus dan kemandirian perangkat stan selesai pada 18 Desember 2026.</li>
+</ul>
+</section>
+<section id="relationship-outcome" class="level3">
+<h3 class="anchored" data-anchor-id="relationship-outcome">3. Relationship Outcome</h3>
+<ul>
+<li><strong>Jalur Tugas (<em>Task Track</em>):</strong> Menghasilkan keputusan berbasis bukti yang realistis—menghindari ekspansi prematur, menyelesaikan risiko kepemilikan aset, dan menyiapkan serah terima operasional dari mahasiswa ke pemilik stan.</li>
+<li><strong>Jalur Relasi (<em>Relationship Track</em>):</strong> Pak Hendra merasa martabat dan kemampuan finansial usahanya dihormati tanpa paksaan membeli perangkat mahal; Mbak Maya memperoleh rasa percaya diri dan otonomi kerja; Pak Budi memegang kendali penuh atas standar fasilitas kampus; dan Ari merasa keberatannya dihargai secara terbuka tanpa konsensus semu.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="observer-feedback-replay-ai-critique" class="level2">
+<h2 class="anchored" data-anchor-id="observer-feedback-replay-ai-critique">Observer Feedback, Replay &amp; AI Critique</h2>
+<section id="umpan-balik-pengamat-sejawat-versi-replay" class="level3">
+<h3 class="anchored" data-anchor-id="umpan-balik-pengamat-sejawat-versi-replay">Umpan Balik Pengamat Sejawat &amp; Versi Replay</h3>
+<blockquote class="blockquote">
+<p><strong>Umpan Balik Pengamat (Rian - NIM 18225042):</strong> “Secara keseluruhan, adaptasi Olsen ketika mendengar kekhawatiran Pak Hendra soal kepemilikan tablet sangat tajam dan langsung mengubah arah solusi dari ekspansi ke transisi perangkat mandiri. Namun, pada percobaan pembukaan pertama sebelum sesi evaluasi dimulai, Olsen sempat memakai kalimat <em>‘Data 14 hari membuktikan sistem ini siap diperluas ke stan lain’</em>. Frasa tersebut terlalu kuat dan berisiko membuat pemilik stan maupun Sarpras merasa didorong sebelum menyampaikan keberatan mereka.”</p>
+</blockquote>
+<ul>
+<li><strong>Tindakan Replay (Perbaikan Kalimat Pembuka):</strong> Pada versi <em>replay</em> yang dijalankan dalam forum di atas, Olsen mengganti klaim sepihak tersebut menjadi pengujian interpretasi yang rendah hati: <em>“Selama dua minggu, tercatat 342 transaksi dengan rata-rata waktu catat 2,3 detik dan nol kesalahan nota ke dapur, namun sempat ada satu insiden baterai tablet melemah di hari ke-9… Sebelum kita bicara langkah berikutnya, saya ingin menguji pembacaan data ini dari sudut pandang Bapak, Mbak Maya, Pak Budi, dan Ari.”</em> Perubahan ini membuka ruang bagi Pak Hendra dan Mbak Maya untuk mengungkapkan kekhawatiran mereka secara jujur.</li>
+</ul>
+</section>
+<section id="kritik-ai-ai-critique-batas-penggunaan" class="level3">
+<h3 class="anchored" data-anchor-id="kritik-ai-ai-critique-batas-penggunaan">Kritik AI (<em>AI Critique</em>) &amp; Batas Penggunaan</h3>
+<ul>
+<li><strong>Peran AI:</strong> Digunakan pada tahap persiapan sebagai <strong>Simulator/Pelatih</strong> untuk menguji daftar pertanyaan kritis yang mungkin diajukan Koordinator Sarpras dan perwakilan mahasiswa, serta sebagai <strong>Kopilot</strong> untuk merapikan struktur matriks evaluasi.</li>
+<li><strong>Temuan Kritik terhadap AI:</strong> Ketika diminta menyarankan strategi tindak lanjut berdasarkan angka 342 transaksi dan 0% kesalahan nota, AI menyarankan strategi <em>“skala penuh ke seluruh blok kantin disertai langganan perangkat lunak bulanan”</em>. Rekomendasi AI tersebut <strong>ditolak sepenuhnya</strong> karena AI buta terhadap konteks sosial-ekonomi di lapangan: keterbatasan modal belanja harian pemilik stan, ketiadaan pemilik pemeliharaan perangkat jangka panjang, serta belum adanya izin keamanan jaringan dari Sarpras. Seluruh data transaksi diperiksa secara manual dan transkrip dialog tidak diunggah ke layanan pihak ketiga mana pun.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="refleksi-akhir-capstone-menjadi-komunikator-yang-utuh" class="level2">
+<h2 class="anchored" data-anchor-id="refleksi-akhir-capstone-menjadi-komunikator-yang-utuh">Refleksi Akhir Capstone: Menjadi Komunikator yang Utuh</h2>
+<p>Perjalanan empat belas minggu dalam mata kuliah Komunikasi Interpersonal dan Publik mengubah cara pandang saya secara mendasar mengenai makna keberhasilan dalam rekayasa sistem maupun interaksi manusia. Sebagai mahasiswa Sistem dan Teknologi Informasi, pada awalnya saya cenderung memandang komunikasi sekadar sebagai saluran penyampai spesifikasi teknis—sebuah upaya meyakinkan orang lain bahwa rancangan algoritma, arsitektur basis data lokal, atau antarmuka satu klik yang saya bangun sudah cukup cepat dan efisien untuk langsung dipakai. Saya sempat mengira bahwa apabila suatu solusi terbukti secara objektif menurunkan waktu catat dari 85 detik menjadi 2,3 detik dengan nol kesalahan nota, maka penerimaan penuh dari pengguna akan mengikuti secara otomatis. Pengalaman lapangan di Kantin Kampus ITB mematahkan asumsi tersebut dan mengajarkan bahwa kecanggihan teknis tidak pernah berdiri di ruang hampa; ia selalu bersinggungan dengan martabat, rasa takut, batas wewenang, dan sejarah relasi manusia yang nyata.</p>
+<p>Titik balik pembelajaran paling bermakna bagi saya terjadi ketika saya mulai menerapkan kerangka berpikir berpusat pada manusia (<em>person-centered</em>) dan kerendahan hati untuk membiarkan respons lawan bicara mengubah rancangan solusi saya sendiri. Pada Minggu 9 dan 10, saya belajar bahwa di balik sikap defensif Pak Hendra dan keheningan Mbak Maya bukan terdapat penolakan terhadap kemajuan, melainkan kebutuhan batin untuk melindungi modal belanja pasar subuh serta rasa aman agar tidak panik di depan antrean pembeli. Ketika saya berhenti membujuk dan mulai menyediakan <em>honest limits</em> beserta jaminan buku nota cadangan di samping tablet, ketegangan berubah menjadi kerja sama yang setara. Pelajaran ini semakin teruji pada Minggu 11 dan 12 saat saya memfasilitasi deliberasi banyak pihak yang memiliki kuasa dan kepentingan bertabrakan. Saya menyadari bahaya <em>Ilusi Keheningan</em> dan bias kuasa: suara pihak yang paling berdaya rendah—seperti staf kasir atau pedagang kecil—sering kali tenggelam oleh suara pihak yang memiliki jabatan formal atau kelancaran berargumen. Tugas seorang fasilitator bukanlah memaksakan keseragaman pikiran demi kesepakatan semu, melainkan melindungi ruang bicara pihak yang sunyi dan mencatat ketidaksetujuan spesifik (<em>specific dissent</em>) secara bermartabat agar tindakan kolektif tetap dapat berjalan dengan jujur.</p>
+<p>Pada tingkat publik dan era kecerdasan buatan di Minggu 13 dan 14, saya juga memahami bahwa tanggung jawab komunikator tidak berhenti ketika pesan selesai dikirim. Ketika sebuah kalimat pada poster uji coba menimbulkan salah tafsir bahwa pembeli dapat memesan makanan secara daring dari ponsel, langkah paling akuntabel bukanlah menyalahkan pembaca karena kurang teliti, melainkan mengakui ambiguitas susunan kata tersebut dan melakukan koreksi yang terlihat secara terbuka. Demikian pula dalam memanfaatkan AI, pengalaman mengaudit halusinasi mesin—mulai dari fitur estimasi waktu masak yang tidak pernah ada hingga rekomendasi ekspansi komersial yang abai terhadap kemampuan finansial pemilik stan—menegaskan bahwa AI hanya layak ditempatkan sebagai cermin, pelatih, atau kopilot administratif. Mesin tidak memiliki tubuh yang menanggung risiko kerugian usaha, tidak merasakan kelelahan berdiri di meja kasir, dan tidak memikul tanggung jawab moral apabila sebuah janji layanan gagal ditepati.</p>
+<p>Melalui kinerja terpadu pada Minggu 15 ini, saya menarik satu kesimpulan utama: harta karun dari pembelajaran komunikasi bukanlah kepandaian merangkai kata untuk mengendalikan keputusan orang lain, melainkan keberanian hadir secara utuh dengan rasa ingin tahu, kejelasan batas, kepedulian, dan akuntabilitas. Keputusan saya untuk membatalkan rencana ekspansi ke stan lain dan merancang transisi kepemilikan perangkat mandiri milik stan sendiri justru menjadi bentuk penghormatan tertinggi terhadap kemandirian mitra lapangan. Dalam sembilan puluh hari ke depan, kebiasaan utama yang akan terus saya latih adalah menahan dorongan untuk langsung menawarkan solusi sebelum memverifikasi interpretasi dan kepemilikan risiko bersama seluruh pihak yang terlibat, serta meminta umpan balik jujur dari rekan tim proyek perangkat lunak dan mitra lapangan setiap kali merumuskan kesepakatan kerja.</p>
+<section id="catatan-deklarasi-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-deklarasi-penggunaan-ai">Catatan Deklarasi Penggunaan AI</h3>
+<p>Peranti AI digunakan secara terbatas pada tahap persiapan sebagai <strong>Simulator</strong> untuk menguji pertanyaan kritis pemangku kepentingan dan sebagai <strong>Kopilot</strong> untuk merapikan struktur matriks evaluasi. Seluruh analisis lapangan, pelaksanaan sesi evaluasi, revisi <em>replay</em>, audit penolakan rekomendasi AI, serta penulisan refleksi akhir disusun dan dipertanggungjawabkan sepenuhnya oleh Olsen Danilson Sitohang.</p>
+<hr>
+</section>
 </section>
 <section id="self-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<h2 class="anchored" data-anchor-id="self-assessment">Self-Assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
-<th>Evidence singkat</th>
+<th>Dimensi Penilaian</th>
+<th style="text-align: right;">Skor</th>
+<th>Evidence Singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Memetakan pribadi, nilai, <em>hidden info</em>, wewenang, dan peran <em>student contributor</em> serta bersedia melepas posisi operator demi kemandirian mitra.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">3</td>
+<td>Mengelola perbedaan state TAIDA antar empat pemangku kepentingan dan membatasi tujuan sesuai bukti riil 1 stan.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">4</td>
+<td>Mengintegrasikan fasilitasi 4 fase, <em>replay</em> perbaikan klaim pembuka, refleksi mendalam, serta kritik tajam terhadap rekomendasi bias AI.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Informasi tersembunyi mengenai keterbatasan pembelian tablet Rp2 juta langsung mengubah solusi dari replikasi stan menjadi transisi perangkat mandiri.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">3</td>
+<td>Mengunci kesepakatan presisi 6 elemen, mempertahankan <em>specific dissent</em> Ari, dan menjaga martabat relasi seluruh pihak.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total Skor: 18 / 20 — Lanjut</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>

@@ -1,0 +1,120 @@
+---
+title: "Menjaga Kejujuran Data Ilmiah dalam Presentasi Akademik Lima Menit"
+subtitle: "Pendekatan Triune Intelligence dan Audit Angka dengan Academic Presentation Coach (P-V02) pada Kasus Visualisasi Meta-Analisis"
+author: "Olsen Danilson Sitohang (Tim 10 — Tema 05: Visualization)"
+date: "2026-12-07"
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+## Abstrak
+
+Mahasiswa sarjana kerap memanfaatkan kecerdasan artifisial (AI) generatif untuk merangkum artikel jurnal menjadi infografik maupun slide presentasi singkat berdurasi lima menit. Namun, ringkasan otomatis sering mengaburkan batas antara angka hasil pengukuran langsung dan perkiraan penulis, menyelipkan ilustrasi di luar sumber, serta menghilangkan batasan metodologis penelitian. Tulisan ini memaparkan penerapan kerangka *Triune Intelligence*—yang memadukan kecerdasan individual, kolektif, dan artifisial—melalui paket artefak Tema 05 pada proyek *KIPP Triune Academic Commons*, khususnya prompt *Academic Presentation Coach* (`P-V02`), tutorial presentasi lima menit (`S-V02`), dan studi kasus visualisasi meta-analisis Freeman dkk. (2014) (`C-V01`). Hasil pengujian skenario prompt (`T1–T3`), audit `12/12` angka terhadap tabel verifikasi sumber (`100%` selaras), serta latihan pembacaan berwaktu dengan durasi aktual `04:42` menunjukkan bahwa pembatasan masukan dan verifikasi manual mampu mencegah distorsi klaim ilmiah tanpa mengorbankan keringkasan penyajian.
+
+**Kata kunci:** presentasi akademik, komunikasi visual ilmiah, verifikasi data, kerangka TAIDA, *Triune Intelligence*
+
+---
+
+## 1. Pendahuluan
+
+Pernahkah Anda memercayai sebuah infografik atau slide presentasi ilmiah tanpa pernah membuka artikel jurnal aslinya[cite: 10]? Dalam perkuliahan sarjana, mahasiswa sering diminta menyaring artikel penelitian yang padat menjadi poster, infografik satu halaman, atau presentasi lisan berdurasi lima menit dalam tenggat waktu yang sempit[cite: 4, 6]. Kehadiran asisten AI percakapan tampak menawarkan jalan pintas yang menggiurkan: dalam hitungan detik, model bahasa mampu menghasilkan kerangka slide, poin ringkasan, hingga naskah bicara yang terdengar meyakinkan[cite: 5, 6]. Namun, kemudahan tersebut menyimpan jebakan epistemik yang serius karena pembaca visual maupun audiens presentasi jarang memeriksa paper sumbernya, sehingga kekeliruan yang lolos pada visual langsung diterima sebagai fakta ilmiah[cite: 6].
+
+Artikel ini ditujukan bagi mahasiswa S1 lintas disiplin—termasuk mahasiswa non-statistik—yang perlu menyajikan temuan artikel ilmiah dalam bentuk visual dan presentasi lima menit menggunakan bantuan AI secara bertanggung jawab[cite: 4, 5, 6]. Melalui alur kerja terstruktur berbasis *Triune Intelligence* yang mengintegrasikan kecerdasan individual (II), kecerdasan kolektif (CI), dan kecerdasan artifisial (AI)[cite: 23], pembaca diharapkan mampu mencapai lima kompetensi terukur berikut:
+
+1. Merumuskan satu pesan inti dari sebuah paper ilmiah dalam kalimat tunggal maksimal 25 kata yang dapat dipahami audiens di luar bidang studi.
+2. Memetakan alur cerita presentasi ke dalam 5–7 slide berstruktur TAIDA (*Target, Attention, Interest, Desire, Action*) dengan judul berbentuk kalimat klaim.
+3. Mencocokkan 100% angka, satuan, dan status statistik (hasil ukur langsung versus perkiraan penulis) antara naskah presentasi dan tabel verifikasi sumber asli.
+4. Melatih penyampaian lisan dengan naskah maksimal 650 kata hingga mencapai durasi aktual $\le$ 5:00 menit dengan pesan inti terucap di awal dan akhir.
+5. Mengevaluasi keluaran AI secara kritis sebagai pembanding, bukan pengganti nalar, dengan mencatat minimal satu penolakan saran AI beserta alasan ilmiahnya[cite: 4, 5, 6].
+
+---
+
+## 2. Konteks Masalah dan Mengapa Cara Biasa Tidak Cukup
+
+Kebutuhan akan panduan yang menjaga kejujuran data bukan sekadar asumsi teoretis, melainkan temuan empiris dari wawancara terhadap empat calon pengguna mahasiswa S1 (`R01–R04`) pada pengembangan studi kasus `C-V01`[cite: 6]. Pola kesulitan yang muncul dari keempat responden memperlihatkan celah nyata antara kecepatan AI dan ketelitian akademik:
+
+- **Distorsi dan salah salin data (`R01` & `R03`):** Mahasiswa Teknik Tenaga Listrik (`R01`) dan Teknik Industri (`R03`) melaporkan bahwa AI pernah menyajikan angka yang berbeda dari data asli maupun teks sumber, sementara penyalinan manual dari tabel paper ke ringkasan visual rawan tertukar satuan.
+- **Kaburnya batas hasil ukur dan estimasi (`R02`):** Mahasiswa Teknik Informatika (`R02`) menyoroti sulitnya membedakan angka hasil pengukuran langsung dari perkiraan penulis, serta kecenderungan AI menghapus ukuran sampel, kondisi eksperimen, dan batasan studi.
+- **Kepadatan informasi yang tidak terkendali (`R04`):** Mahasiswa Aktuaria (`R04`) menghadapi kebingungan dalam memilih informasi inti agar visual satu halaman tidak terlalu padat namun tetap memuat konteks penting[cite: 6].
+
+Kerentanan tersebut tampak jelas ketika tim menguji penyusunan visual dari artikel meta-analisis Freeman dkk. (2014) di jurnal *PNAS*, yang membandingkan efektivitas kuliah ceramah tradisional dengan pembelajaran aktif (*active learning*) pada mata kuliah STEM tingkat sarjana[cite: 6]. Artikel sepanjang enam halaman tersebut memuat tiga jebakan interpretasi statistik yang sangat mudah terdistorsi apabila diringkas secara tergesa-gesa[cite: 6]:
+
+1. **Rasio odds versus rasio risiko:** Studi tingkat kegagalan melaporkan *odds ratio* sebesar `1,95`, yang diturunkan penulis menjadi rasio risiko `1,5×` lebih mungkin gagal pada kelas ceramah (`33,8%` dibandingkan `21,8%` pada kelas *active learning*, atau setara kenaikan tingkat gagal `55%`). Tanpa penjelasan, kedua angka rasio tersebut kerap tertukar atau dianggap sebagai penurunan persentase absolut.
+2. **Ukuran efek standar deviasi versus perkiraan persentase:** Pada 158 studi nilai ujian dan *concept inventory*, kelas *active learning* menghasilkan kenaikan skor rata-rata sebesar `+0,47 SD`. Pada bagian *Discussion*, penulis memperkirakan kenaikan tersebut setara dengan sekitar `6%` nilai rata-rata ujian berdasarkan konversi tiga mata kuliah pengantar STEM. Jika label "perkiraan penulis" dihilangkan, pembaca akan mengira `6%` adalah hasil pengukuran langsung seluruh sampel.
+3. **Generalisasi lintas disiplin:** Uji heterogenitas pada paper menyatakan bahwa besar efek tidak berbeda secara signifikan antar disiplin STEM. Namun, pada draf awal yang dibantu AI, kalimat tersebut berubah menjadi *"efek terlihat di semua disiplin STEM yang diteliti"*—sebuah penyamarataan yang melampaui klaim yang benar-benar diuji dalam artikel[cite: 6].
+
+Mengapa cara biasa—seperti menempelkan abstrak paper langsung ke AI atau mengisi templat slide siap pakai—tidak cukup untuk mencegah kesalahan ini? Pertama, abstrak artikel ilmiah jarang memuat keterbatasan metodologis secara lengkap, seperti fakta bahwa 67 studi tingkat kegagalan dalam meta-analisis Freeman dkk. (2014) bukanlah uji acak terkontrol dan partisipasi dosen bersifat sukarela[cite: 6]. Kedua, model bahasa cenderung mengutamakan kelancaran retorika sehingga mengubah istilah teknis yang hati-hati menjadi klaim mutlak yang lebih dramatis[cite: 5, 6]. Tanpa jangkar verifikasi sebelum desain dimulai, kesalahan tersebut langsung terkunci ke dalam grafik dan naskah presentasi[cite: 6].
+
+---
+
+## 3. Memperkenalkan Artefak sebagai Solusi
+
+Untuk menjawab persoalan tersebut, tim pengembang Tema 05 merancang ekosistem artefak yang menempatkan AI dalam kerangka *Triune Intelligence*: **Academic Presentation Coach (`P-V02`, kode indeks `05.03.02`)**[cite: 5] yang bekerja terpadu bersama tutorial **Presentasi Akademik Lima Menit (`S-V02`, `05.02.02`)**[cite: 4] dan studi kasus **Paper Menjadi Infografik dan Presentasi Akurat (`C-V01`, `05.04.01`)**[cite: 6]. Alih-alih meminta AI membuat presentasi dari nol, alur kerja ini membagi peran secara tegas di antara tiga bentuk kecerdasan[cite: 5, 6, 23]:
+
+- **Kecerdasan Individual (II):** Manusia membaca sumber primer secara langsung, memetakan elemen inti ke dalam *Visual Knowledge Specification* (VKS), menyusun *Tabel verifikasi angka* berisi 12 butir angka kunci beserta lokasi bagiannya (*Abstract*, *Materials and Methods*, *Results*, *Discussion*, dan *Fig. 1–2*), serta merumuskan kerangka awal slide sebelum berinteraksi dengan AI[cite: 4, 6].
+- **Kecerdasan Artifisial (AI):** Prompt terstruktur `P-V02` berfungsi sebagai pelatih (*coach*) yang diikat oleh instruksi *Batasan Ketat*: AI dilarang menambah angka, statistik, sitasi, nama metode, atau kesimpulan di luar blok *Masukan Sumber* yang diisi pengguna[cite: 5]. Tugas AI dibatasi pada audit kelengkapan data, deteksi klaim berlebihan, pemetaan rancangan slide berbasis TAIDA, penyusunan skrip bicara pembanding ($\le 650$ kata), serta simulasi tiga pertanyaan kritis audiens[cite: 5].
+- **Kecerdasan Kolektif (CI):** Validasi artefak diperkuat melalui pembagian peran lintas tim—Tim 09 memegang VKS, infografik `v1.0`, dan verifikasi 12 angka terhadap paper asli, sedangkan Tim 10 menyusun kerangka presentasi TAIDA, menguji `P-V02`, dan menjalankan latihan berwaktu—serta melalui *peer review* silang antar-tim[cite: 5, 6].
+
+### Bukti Pengujian Nyata
+
+Efektivitas pendekatan ini telah diuji melalui tiga lapisan validasi empiris:
+
+1. **Pengujian Skenario Prompt `P-V02` (`T1–T3`):** Pengujian dijalankan pada 6 Desember 2026 menggunakan model Gemini Neon (Web) dengan melampirkan keluaran mentah secara utuh[cite: 5]. Pada skenario normal (`T1`), sistem menghasilkan rencana 6 slide (total alokasi 300 detik) dan skrip pembanding 401 kata ($\le 650$ kata) dengan mempertahankan seluruh 12 angka sumber serta label perkiraan `~6%`[cite: 5]. Pada skenario masukan tidak lengkap (`T2`), di mana bagian temuan dan keterbatasan sengaja dikosongkan, sistem menolak mengarang angka dari ingatan dan menandai bagian kosong dengan `[PERLU DATA DARI PAPER ASLI]`[cite: 5]. Pada skenario masukan menyesatkan (`T3`), sistem secara eksplisit menegur klaim *"active learning terbukti 100% mengurangi kegagalan di semua disiplin STEM dan menjamin nilai semua mahasiswa naik 6%"* serta menyarankan reformulasi berbasis rata-rata meta-analisis[cite: 5].
+2. **Penerapan pada Presentasi `C-V01` (`presentasi-freeman-v0.1`):** Kerangka TAIDA dan hasil audit `P-V02` diterapkan untuk menyusun dek 7 slide beserta naskah pembicara sepanjang 347 kata[cite: 6, 10]. Pencocokan manual antara naskah presentasi dan *Tabel verifikasi angka* menunjukkan **12 dari 12 butir cocok (100%)**, meliputi `225` total studi, `158` studi nilai ujian, `67` studi tingkat kegagalan, `33,8%` vs `21,8%` gagal (dengan pembulatan ikon `~34` dan `~22` dari 100), rasio risiko `1,5×`, *odds ratio* `1,95`, kenaikan gagal `55%`, `+0,47 SD`, perkiraan penulis `±6%`, `29.300` mahasiswa kelas ceramah, serta kesetaraan efek antar disiplin[cite: 6, 10]. Latihan pembacaan berwaktu dengan timer mencatat durasi aktual **04:42**, memenuhi target $\le$ 5:00 menit[cite: 6].
+3. **Uji Pengguna Luar Tim dan *Peer Review*:** Pada tutorial `S-V02` (direview oleh Pelangi Putri Sanyoto dari Tim 11 pada PR #26), dua penguji di luar Tim 10 (`U01` dan `U02`) menyelesaikan seluruh Langkah 1–9 menggunakan artikel Maraver dkk. (2022), dengan `U02` berhasil memangkas durasi latihan dari ~7 menit menjadi `04:55` setelah merevisi naskah[cite: 4]. Sementara itu, berkas `P-V02` telah ditinjau oleh Rijal Kholis Al-Ausath dari Tim 06 (PR #59) dengan keputusan *Layak* dan berstatus `reviewed`[cite: 5].
+
+### Transparansi Batasan dan Etika AI
+
+Kejujuran akademik menuntut pengakuan bahwa prompt seketat `P-V02` pun tidak kebal terhadap penyimpangan halus. Pemeriksaan manusia atas keluaran mentah `T1` menemukan dua kelemahan penting: pertama, AI tetap menyelipkan detail ilustrasi naratif di luar masukan sumber, seperti frasa *"seratus menit penuh"* pada pembukaan Slide 1 dan istilah *"uji heterogenitas"* pada Slide 4; kedua, Slide 6 (*Action*) dalam keluaran mentah AI hanya memuat dua batasan metodologis studi tanpa menyertakan ajakan tindakan konkret bagi audiens[cite: 5]. Oleh karena itu, pada penyusunan presentasi `C-V01`, tim menghapus seluruh ilustrasi di luar sumber dan memecah tahap *Action* menjadi dua slide terpisah—Slide 6 berisi empat langkah verifikasi visual dan Slide 7 berisi lima pertanyaan uji pembaca[cite: 6, 10].
+
+Dari sisi cakupan dan etika, pengujian `P-V02` sejauh ini baru dijalankan pada satu model bahasa utama (Gemini Neon) dan satu artikel meta-analisis, sementara uji pembaca `U01/U02` terhadap infografik final `v1.0` pada `C-V01` masih berlanjut di sisi Tim 09[cite: 5, 6]. Seluruh proses mematuhi prinsip perlindungan privasi dan hak cipta: hanya artikel *open access* berlisensi terbuka yang digunakan, identitas responden wawancara (`R01–R04`) maupun penguji (`U01–U02`) dicatat dengan kode anonim, dan tidak ada data pribadi atau dokumen berhak cipta tertutup yang dikirimkan ke sistem AI[cite: 4, 5, 6].
+
+---
+
+## 4. Panduan Mulai Menggunakan Artefak
+
+Mahasiswa dapat menerapkan alur verifikasi dan penyusunan presentasi ini dalam waktu sekitar **30 menit** sebelum tampil di kelas:
+
+1. **Kunci tabel verifikasi sumber (8 menit):** Baca bagian *Abstract*, *Results*, dan *Discussion* paper pilihan Anda, lalu catat setiap angka kunci, satuan, ukuran sampel, serta lokasinya ke dalam *Tabel verifikasi angka* (`C-V01`), sambil memberi label eksplisit pada angka yang merupakan perkiraan penulis[cite: 6].
+2. **Susun kerangka TAIDA dan pesan inti mandiri (7 menit):** Tulis satu pesan inti $\le 25$ kata, lalu petakan 5–7 slide dengan judul berbentuk kalimat klaim ke tahap *Attention*, *Interest*, *Desire*, dan *Action* tanpa membuka AI terlebih dahulu[cite: 4].
+3. **Jalankan audit `P-V02` dan saring keluarannya (8 menit):** Salin prompt `P-V02` (`05.03.02`), isi seluruh tanda kurung siku pada bagian *Masukan Sumber* dengan ringkasan terverifikasi dan draf Anda, lalu bandingkan hasilnya; hapus ilustrasi tambahan di luar paper dan catat minimal satu saran AI yang ditolak beserta alasannya[cite: 4, 5].
+4. **Latih pembacaan dengan timer dan uji pemahaman rekan (7 menit):** Bacakan naskah ($\le 650$ kata) sambil menyalakan timer hingga durasi berada di rentang 4:30–5:00 menit, lalu minta satu rekan di luar kelompok menjawab tiga pertanyaan kunci tanpa membuka paper[cite: 4, 6].
+
+Anda dapat mengakses templat *Tabel verifikasi angka*, tutorial `S-V02`, prompt `P-V02`, serta berkas presentasi `presentasi-freeman-v0.1` pada repositori resmi *KIPP Triune Academic Commons* (`azral1962/kipp-triune-academic-commons`)[cite: 6, 21]. Kami mengundang mahasiswa dan pengajar dari tema lain untuk menguji prompt `P-V02` pada model AI berbeda maupun paper dengan desain riset yang lebih kompleks, lalu membagikan catatan temuan untuk penyempurnaan versi `v0.2` melalui Issue atau Pull Request di repositori kelas[cite: 5, 10].
+
+---
+
+## 5. Penutup dan Refleksi Integritas AI
+
+Pengalaman mengembangkan dan menguji artefak Tema 05 menegaskan bahwa integritas akademik di era AI tidak ditentukan oleh seberapa canggih prompt yang ditulis, melainkan oleh disiplin manusia dalam memeriksa setiap klaim terhadap sumber primer. Dalam paradigma *Triune Intelligence*, AI terbukti sangat efektif mempercepat audit kelengkapan struktur, memangkas naskah agar sesuai batas lima menit, dan mensimulasikan pertanyaan kritis audiens[cite: 4, 5]. Namun, keputusan untuk memisahkan hasil ukur dari perkiraan penulis, mempertahankan batasan metodologis studi, serta menolak narasi tambahan yang tidak berdasar tetap menjadi tanggung jawab etis mahasiswa sebagai penyaji ilmiah[cite: 5, 6].
+
+---
+
+## 6. Daftar Pustaka
+
+- Blegur, J., Rohi, I. R., Palinata, Y. J., Nope, F. E., Lumba, A. J. F., Mae, R. M., & Rajagukguk, C. P. M. (2023). Presenting with impact: Melatih keterampilan presentasi oral mahasiswa. *GANDRUNG: Jurnal Pengabdian Kepada Masyarakat*, 4(2), 965–977. https://doi.org/10.36526/gandrung.v4i2.2736[cite: 4]
+- Freeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. *Proceedings of the National Academy of Sciences (PNAS)*, 111(23), 8410–8415. https://doi.org/10.1073/pnas.1319030111[cite: 6]
+- KIPP Triune Academic Commons. (2026). *Panduan Proyek Mahasiswa KIPP - Pendekatan TAIDA* (Edisi 1.0). Bahan kuliah II2100 KIPP, Institut Teknologi Bandung[cite: 4].
+- Maraver, M. J., Lapa, A., Garcia-Marques, L., Carneiro, P., & Raposo, A. (2022). Can we learn from errors? Retrieval facilitates the correction of false memories for pragmatic inferences. *PLOS ONE*, 17(8), e0272427. https://doi.org/10.1371/journal.pone.0272427[cite: 4]
+
+---
+
+## 7. Catatan Atribusi AI
+
+- **Peran dan alat AI:** Gemini Neon (Web, diuji pada 6 Desember 2026) digunakan untuk menjalankan pengujian skenario prompt `P-V02` (`T1–T3`) serta menghasilkan skrip pembanding dan rancangan struktur slide TAIDA; Claude (Anthropic) digunakan untuk membantu menyusun kerangka dokumen validasi `P-V02` dan draf awal teks studi kasus `C-V01`[cite: 5, 6].
+- **Verifikasi manusia:** Seluruh angka statistik, sitasi jurnal, serta batasan penelitian pada presentasi 7 slide dan naskah pembicara 347 kata telah dicocokkan secara manual satu per satu terhadap paper asli Freeman dkk. (2014) dan *Tabel verifikasi angka* (`12/12` butir terverifikasi oleh Tim 09 dan Tim 10)[cite: 6]. Keluaran AI berupa detail ilustrasi di luar masukan sumber ditolak dan dihapus[cite: 5].
+- **Privasi dan izin data:** Tidak ada data pribadi responden wawancara (`R01–R04`), penguji luar tim (`U01–U02`), maupun naskah berhak cipta tertutup yang dibagikan ke sistem AI[cite: 4, 5, 6].
+
+---
+
+## 8. Tabel Pemetaan TAIDA
+
+| Tahap TAIDA | Bagian dalam Paper | Tujuan Komunikasi | Bukti / Elemen Pendukung yang Disajikan |
+| --- | --- | --- | --- |
+| **Target** | Bagian 1 (Pendahuluan) | Menetapkan profil pembaca sasaran (mahasiswa S1 lintas disiplin) dan lima indikator kompetensi terukur dalam penyusunan visual serta presentasi 5 menit. | Sasaran pengguna `S-V02`/`P-V02` dan 5 kriteria kelulusan berbasis rubrik presentasi. |
+| **Attention** | Bagian 1 (Pendahuluan) | Menggugah kesadaran pembaca atas risiko memercayai infografik atau ringkasan AI tanpa memeriksa artikel sumbernya. | Pertanyaan pembuka presentasi `C-V01` mengenai kebiasaan menerima klaim visual tanpa verifikasi. |
+| **Interest** | Bagian 2 (Konteks Masalah) | Menunjukkan akar persoalan empiris dan jebakan statistik yang membuat cara meringkas konvensional gagal menjaga akurasi. | Temuan wawancara `R01–R04` serta tiga jebakan statistik meta-analisis Freeman dkk. (2014) (`1,95` vs `1,5×`, `+0,47 SD` vs `±6%`, dan klaim lintas disiplin). |
+| **Desire** | Bagian 3 (Artefak sebagai Solusi) | Meyakinkan pembaca bahwa kolaborasi II–CI–AI menghasilkan presentasi yang ringkas sekaligus dapat dipertanggungjawabkan secara ilmiah. | Hasil uji `P-V02` (`T1–T3`), audit `12/12` angka (`100%`), waktu latihan aktual `04:42`, uji pengguna `U01–U02`, serta transparansi batasan AI. |
+| **Action** | Bagian 4 (Panduan Menggunakan Artefak) | Mendorong pembaca segera menerapkan empat langkah verifikasi cepat (±30 menit) dan berkontribusi pada pengembangan repositori. | Panduan 4 langkah praktis (tabel verifikasi, kerangka TAIDA, audit `P-V02`, latihan timer) dan ajakan Issue/PR pada repositori *KIPP Triune Academic Commons*[cite: 4, 5, 6, 10]. |

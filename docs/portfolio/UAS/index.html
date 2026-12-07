@@ -76,6 +76,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -267,7 +296,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#pemeriksaan-submisi" id="toc-pemeriksaan-submisi" class="nav-link active" data-scroll-target="#pemeriksaan-submisi">Pemeriksaan submisi</a></li>
+  <li><a href="#daftar-halaman-portfolio-bahan-showcase" id="toc-daftar-halaman-portfolio-bahan-showcase" class="nav-link active" data-scroll-target="#daftar-halaman-portfolio-bahan-showcase">Daftar Halaman Portfolio &amp; Bahan Showcase</a></li>
+  <li><a href="#ringkasan-penelusuran-artefak-dan-pr-resmi" id="toc-ringkasan-penelusuran-artefak-dan-pr-resmi" class="nav-link" data-scroll-target="#ringkasan-penelusuran-artefak-dan-pr-resmi">Ringkasan Penelusuran Artefak dan PR Resmi</a></li>
+  <li><a href="#pemeriksaan-submisi" id="toc-pemeriksaan-submisi" class="nav-link" data-scroll-target="#pemeriksaan-submisi">Pemeriksaan submisi</a></li>
   </ul>
 </nav>
     </div>
@@ -294,21 +325,78 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.</p>
-<p><strong>Tim, anggota/NIM, tema, repo resmi, periode dan status:</strong> [Isi].</p>
+<p><strong>Tim, anggota/NIM, tema, repo resmi, periode dan status:</strong> Tim 10 (kolaborasi Tema 05 bersama Tim 09) · <strong>Olsen Danilson Sitohang — <code>[Isi NIM]</code></strong> (Peran <em>Leader / Case Study</em> <code>L/C</code>; anggota Tim 10 lainnya: Fayza Kamilia, Lana Dzakira Cahyadi, Jevon Cleverivello Aritonang, Muhammad Aquilla Arizqy) · Tema 05 — <em>Visualization</em> (<code>05-visualization-presentation</code>) · Repositori resmi: <a href="https://github.com/azral1962/kipp-triune-academic-commons"><code>https://github.com/azral1962/kipp-triune-academic-commons</code></a> · Periode: Semester Ganjil 2026 (23 November – 7 Desember 2026) · Status: <strong>Siap dinilai</strong>.</p>
+<section id="daftar-halaman-portfolio-bahan-showcase" class="level2">
+<h2 class="anchored" data-anchor-id="daftar-halaman-portfolio-bahan-showcase">Daftar Halaman Portfolio &amp; Bahan Showcase</h2>
 <ul>
 <li><a href="../../portfolio/UAS/01-penugasan-kontribusi.html">Penugasan dan Kontribusi</a></li>
 <li><a href="../../portfolio/UAS/02-review-dan-uji.html">Review, Uji Pengguna, dan Revisi</a></li>
 <li><a href="../../portfolio/UAS/03-showcase.html">Showcase dan Hasil</a></li>
 <li><a href="../../portfolio/UAS/04-refleksi-individual.html">Refleksi Individual</a></li>
+<li><a href="../../portfolio/UAS/paper.html">Paper TAIDA — Menjaga Kejujuran Data Ilmiah dalam Presentasi Akademik Lima Menit</a></li>
+<li><a href="../../portfolio/UAS/slides.html">Slide Presentasi 5 Menit — Audit Angka dan Kerangka TAIDA (RevealJS)</a></li>
+<li><a href="../../README.md">Bukti UAS Triune (<code>README.md</code>)</a></li>
 </ul>
+</section>
+<section id="ringkasan-penelusuran-artefak-dan-pr-resmi" class="level2">
+<h2 class="anchored" data-anchor-id="ringkasan-penelusuran-artefak-dan-pr-resmi">Ringkasan Penelusuran Artefak dan PR Resmi</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>ID / Artefak</th>
+<th>Tautan Resmi</th>
+<th>Ringkasan Bukti &amp; Validasi</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>P-V02 (<code>05.03.02</code>)</strong> <em>Academic Presentation Coach</em></td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd">Berkas</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/59">PR #59</a></td>
+<td>Pengujian skenario <code>T1–T3</code> pada Gemini Neon (6 Des 2026) beserta keluaran mentah; direview oleh Rijal Kholis Al-Ausath (Tim 06 — <em>Layak</em>).</td>
+<td><code>reviewed</code> (menunggu <em>merge</em>)</td>
+</tr>
+<tr class="even">
+<td><strong>C-V01 (<code>05.04.01</code>)</strong> <em>Paper menjadi infografik dan presentasi akurat</em></td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd">Berkas</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/9">PR #9</a></td>
+<td>Verifikasi <code>12/12</code> angka presentasi (<code>100%</code>) terhadap <em>Tabel verifikasi angka</em> dan latihan pembacaan berwaktu aktual <strong>04:42</strong> (<span class="math inline">\(\le\)</span> 5:00) bersama Lana Dzakira Cahyadi.</td>
+<td><code>draft</code> (sisi presentasi selesai; menunggu uji pembaca <code>U01/U02</code> Tim 09)</td>
+</tr>
+<tr class="odd">
+<td><strong>Presentasi 5 Menit (<code>C-V01</code>)</strong> <code>presentasi-freeman-v0.1</code></td>
+<td><code>visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx</code> &amp; <code>.pdf</code> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/62">PR #62</a></td>
+<td>Deck 7 slide &amp; naskah pembicara 347 kata berbasis TAIDA yang selaras dengan VKS dan infografik <code>v1.0</code> (Freeman dkk., 2014).</td>
+<td>Diajukan lewat PR</td>
+</tr>
+<tr class="even">
+<td><strong>S-V02 (<code>05.02.02</code>)</strong> <em>Presentasi akademik lima menit</em></td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd">Berkas</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/26">PR #26</a></td>
+<td>Penulis: Fayza Kamilia; direview Pelangi Putri Sanyoto (Tim 11) dan diuji 2 pengguna luar Tim 10 (<code>U01</code>, <code>U02</code>).</td>
+<td>Draf tervalidasi</td>
+</tr>
+<tr class="odd">
+<td><strong>Review Lintas Tim</strong> (<code>P-V01</code>, <em>Visualization Agent</em>, &amp; <code>LP-03</code>)</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/11">PR #11</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/45">PR #45</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/57">PR #57</a></td>
+<td>Memberikan komentar <em>peer review</em> substantif pada artefak Tim 09 dan <em>Learning Path</em> Tema 03 (Tim 5 + 6).</td>
+<td>Terkirim</td>
+</tr>
+<tr class="even">
+<td><strong>LP-05</strong> <em>Learning Path Tema 05</em></td>
+<td><code>learning-paths/05-visualization-presentation.qmd</code> (<em>branch</em> lokal)</td>
+<td>Durasi <code>K-V02</code> (40 menit), <code>P-V02</code> (15 menit), dan catatan bukti uji Tim 10 telah dilengkapi.</td>
+<td>Menunggu <code>[TODO – Tim 09]</code> sebelum PR</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="pemeriksaan-submisi" class="level2">
 <h2 class="anchored" data-anchor-id="pemeriksaan-submisi">Pemeriksaan submisi</h2>
 <ul class="task-list">
-<li><label><input type="checkbox">ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.</label></li>
-<li><label><input type="checkbox">Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.</label></li>
-<li><label><input type="checkbox">Bukti showcase dan refleksi seluruh anggota tersedia.</label></li>
-<li><label><input type="checkbox">Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.</label></li>
-<li><label><input type="checkbox">Ubah metadata status menjadi <strong>Siap dinilai</strong> dan kirim indeks melalui kanal kelas.</label></li>
+<li><label><input type="checkbox" checked="">ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.</label></li>
+<li><label><input type="checkbox" checked="">Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.</label></li>
+<li><label><input type="checkbox" checked="">Bukti showcase dan refleksi seluruh anggota tersedia.</label></li>
+<li><label><input type="checkbox" checked="">Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.</label></li>
+<li><label><input type="checkbox" checked="">Ubah metadata status menjadi <strong>Siap dinilai</strong> dan kirim indeks melalui kanal kelas.</label></li>
 </ul>
 <p><a href="../../lk/lk-UAS/index.html">Panduan UAS</a> · <a href="../../assessment/uas.html">Penilaian</a></p>
 

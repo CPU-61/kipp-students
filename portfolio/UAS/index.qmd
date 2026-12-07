@@ -1,24 +1,39 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 10 (kolaborasi Tema 05 bersama Tim 09) · **Olsen Danilson Sitohang — `[Isi NIM]`** (Peran *Leader / Case Study* `L/C`; anggota Tim 10 lainnya: Fayza Kamilia, Lana Dzakira Cahyadi, Jevon Cleverivello Aritonang, Muhammad Aquilla Arizqy) · Tema 05 — *Visualization* (`05-visualization-presentation`) · Repositori resmi: [`https://github.com/azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons) · Periode: Semester Ganjil 2026 (23 November – 7 Desember 2026) · Status: **Siap dinilai**.
 
+## Daftar Halaman Portfolio & Bahan Showcase
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper TAIDA — Menjaga Kejujuran Data Ilmiah dalam Presentasi Akademik Lima Menit](paper.qmd)
+- [Slide Presentasi 5 Menit — Audit Angka dan Kerangka TAIDA (RevealJS)](slides.qmd)
+- [Bukti UAS Triune (`README.md`)](../../README.md)
+
+## Ringkasan Penelusuran Artefak dan PR Resmi
+
+| ID / Artefak | Tautan Resmi | Ringkasan Bukti & Validasi | Status |
+| --- | --- | --- | --- |
+| **P-V02 (`05.03.02`)** *Academic Presentation Coach* | [Berkas](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd) · [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) | Pengujian skenario `T1–T3` pada Gemini Neon (6 Des 2026) beserta keluaran mentah; direview oleh Rijal Kholis Al-Ausath (Tim 06 — *Layak*). | `reviewed` (menunggu *merge*) |
+| **C-V01 (`05.04.01`)** *Paper menjadi infografik dan presentasi akurat* | [Berkas](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd) · [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | Verifikasi `12/12` angka presentasi (`100%`) terhadap *Tabel verifikasi angka* dan latihan pembacaan berwaktu aktual **04:42** ($\le$ 5:00) bersama Lana Dzakira Cahyadi. | `draft` (sisi presentasi selesai; menunggu uji pembaca `U01/U02` Tim 09) |
+| **Presentasi 5 Menit (`C-V01`)** `presentasi-freeman-v0.1` | `visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx` & `.pdf` · [PR #62](https://github.com/azral1962/kipp-triune-academic-commons/pull/62) | Deck 7 slide & naskah pembicara 347 kata berbasis TAIDA yang selaras dengan VKS dan infografik `v1.0` (Freeman dkk., 2014). | Diajukan lewat PR |
+| **S-V02 (`05.02.02`)** *Presentasi akademik lima menit* | [Berkas](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd) · [PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26) | Penulis: Fayza Kamilia; direview Pelangi Putri Sanyoto (Tim 11) dan diuji 2 pengguna luar Tim 10 (`U01`, `U02`). | Draf tervalidasi |
+| **Review Lintas Tim** (`P-V01`, *Visualization Agent*, & `LP-03`) | [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) · [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) · [PR #57](https://github.com/azral1962/kipp-triune-academic-commons/pull/57) | Memberikan komentar *peer review* substantif pada artefak Tim 09 dan *Learning Path* Tema 03 (Tim 5 + 6). | Terkirim |
+| **LP-05** *Learning Path Tema 05* | `learning-paths/05-visualization-presentation.qmd` (*branch* lokal) | Durasi `K-V02` (40 menit), `P-V02` (15 menit), dan catatan bukti uji Tim 10 telah dilengkapi. | Menunggu `[TODO – Tim 09]` sebelum PR |
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [x] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

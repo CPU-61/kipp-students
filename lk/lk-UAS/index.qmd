@@ -1,43 +1,31 @@
 ---
-title: "UAS — KIPP Triune Academic Commons"
+title: "Portofolio UAS — KIPP Triune Academic Commons"
 ---
 
-**AI for Academic Work** adalah proyek kelas untuk membangun sumber belajar akademik yang dapat digunakan kembali. Kecerdasan individu (II) terlihat dari kontribusi dan pertimbangan setiap mahasiswa, kecerdasan kolektif (CI) dari kerja tim dan review silang, serta kecerdasan artifisial (AI) dari bantuan yang diuji dan diperiksa manusia.
+**Status Portofolio Individual:** **Siap dinilai**  
+**Nama / NIM:** Olsen Danilson Sitohang — `[Isi NIM]`  
+**Tim & Peran:** Tim 10 · *Leader / Case Study* (`L/C`)  
+**Tema:** Tema 05 — *Visualization* (`05-visualization-presentation`)  
+**Repositori Resmi:** [`azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons)
 
-Proyek ini menggantikan tugas UAS sebelumnya. Gunakan repositori resmi Triune yang diumumkan dosen atau koordinator. Konten dan PR dikerjakan di repositori tersebut; portfolio KIPP ini merangkum bukti dan refleksi, tanpa menyalin karya ke repositori kedua.
+---
 
-## Lingkup dan pembagian kerja
+## Daftar Berkas Portofolio Individual
 
-Rancangan pilot: **21 hari, 12 tim berisi 5–6 mahasiswa**. Pembagian final mengikuti roster koordinator. Target **seluruh kelas** adalah 42 artefak: 12 modul pengetahuan, 12 tutorial keterampilan, 12 prompt AI teruji, dan 6 kasus integratif. Kelas juga menyiapkan enam alur belajar, satu portal Quarto, dan forum GitHub Discussions. Ini target kelas, bukan kuota setiap tim.
+1. [01 — Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd) — Pembagian peran Tim 10, ringkasan wawancara kebutuhan pengguna (`R01–R04`), serta rincian kontribusi pada `P-V02`, `C-V01`, `LP-05`, dan *peer review* lintas tim.
+2. [02 — Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd) — Bukti *peer review* lintas tim (diterima dan diberikan), hasil pengujian skenario `T1–T3`, audit `12/12` angka presentasi, latihan berwaktu (`04:42`), serta deklarasi penggunaan AI.
+3. [03 — Showcase dan Hasil](03-showcase.qmd) — Peragaan paket komunikasi visual berbasis kerangka TAIDA, integrasi peran II–CI–AI, hasil uji, keterbatasan, dan tindak lanjut masukan tim lain.
+4. [04 — Refleksi Individual](04-refleksi-individual.qmd) — Refleksi individual atas kontribusi, komunikasi lintas tim, integritas AI, dan langkah perbaikan.
+5. [Bukti UAS Triune (`README.md`)](../../README.md) — Indeks tautan artefak, PR, bukti uji, serta catatan izin sumber dan perlindungan data.
 
-Enam tema: AI untuk belajar, literatur dan riset, penulisan akademik, coding dan data, visualisasi dan presentasi, serta pemecahan masalah akademik. Temukan berkas yang ditugaskan melalui `ARTIFACT_REGISTER.csv` dan `governance/team-roster.csv`. Edit artefak yang sudah tersedia dan gunakan template sesuai jenisnya. Jaga ID dan metadata; jangan membuat duplikat.
+---
 
-## Dari pembentukan tim hingga siap dinilai
+## Ringkasan Karya, PR, dan Status Validasi
 
-| Waktu | Kegiatan | Bukti |
-|---|---|---|
-| Hari 1–7 | Bentuk tim, tetapkan peran/ID, dengarkan minimal tiga calon pengguna per tim, buat Issue dan draf modul konsep (P0) | Roster, ringkasan kebutuhan, Issue, draf dan rencana alur belajar |
-| Hari 8–14 | Kembangkan tutorial dan prompt (P1), uji contoh, ajukan pull request (PR), minta review tim lain, dan revisi | PR, rujukan, contoh input-output, komentar dan tanggapan |
-| Hari 15–19 | Selesaikan kasus integratif (P2) dan alur belajar sesuai penugasan, uji paket dengan minimal dua pengguna di luar tim, perbaiki dan minta review ulang | Catatan uji, hasil validasi, revisi dan status PR |
-| Hari 20–21 | Showcase, komunikasi TAIDA, dan refleksi individual | Ringkasan demo, feedback reviewer, tautan kontribusi tiap anggota dan refleksi |
-
-Buat branch dari repositori resmi, edit file yang ditugaskan, commit, push, lalu buka PR. Gunakan `python scripts/check_artifacts.py` dan `python scripts/check_portal.py` bila bekerja lokal, atau periksa hasil validasi PR. Jangan bekerja langsung di `main`; koordinator menangani merge dan publikasi setelah pemeriksaan lulus.
-
-## Pemeriksaan mutu
-
-- Nyatakan pengguna dan tujuan, beri petunjuk penggunaan serta latihan atau asesmen.
-- Pastikan klaim penting memiliki rujukan yang dapat diperiksa, contoh benar-benar diuji, dan hasil uji tidak direkayasa.
-- Catat bantuan AI, bagian yang dipakai atau ditolak, verifikasi manusia, dan batasannya.
-- Tindak lanjuti minimal satu masukan substantif dari reviewer tim lain dan catat uji pengguna yang bukan pembuat artefak.
-- Lindungi data pribadi, materi tanpa izin dan kredensial. Sertakan ringkasan bukti yang aman dan akses terbatas bila diperlukan.
-- Koordinasikan perubahan status `reviewed` dengan pengelola register setelah review dan uji tercatat. PR yang masih menunggu merge ditulis apa adanya.
-
-## Showcase dan penilaian
-
-Tunjukkan kebutuhan pengguna → artefak → contoh penggunaan → hasil uji → revisi → dampak dan keterbatasan. Gunakan TAIDA (Target, Attention, Interest, Desire, Action) dalam penyajian dan jelaskan peran II, CI, dan AI. Tim lain menyampaikan satu pertanyaan substantif dan satu saran.
-
-Paket siap dinilai saat indeks memuat tautan karya dan PR, uji pengguna, review dan revisi, bukti showcase, serta refleksi setiap anggota. Ubah status menjadi **Siap dinilai** dan kirim indeks melalui kanal yang ditetapkan dosen. **Tanggal dan format penyerahan mengikuti pengumuman dosen**; capstone Minggu 15 tetap dicatat terpisah.
-
-[Buka template portfolio](../../portfolio/UAS/index.qmd) · [Lihat contoh](../../examples/UAS/index.qmd) · [Baca rubrik](../../assessment/uas.qmd)
-
-Di repositori Triune, rujuk `PROJECT_CHARTER.md`, `docs/student-workflow.md`, `QUALITY_GATE.md`, `assessments/rubric.md`, dan `assessments/showcase-guide.md`.
+| Artefak / Kontribusi | Tautan Resmi | Uji & Review | Status Saat Ini |
+| --- | --- | --- | --- |
+| **P-V02 (`05.03.02`)** *Academic Presentation Coach* | [Berkas](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd) · [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) | Diuji pada skenario `T1–T3` (Gemini Neon, 6 Des 2026); direview oleh Rijal Kholis Al-Ausath (Tim 06 — *Layak*). | `reviewed` (menunggu *merge* koordinator) |
+| **C-V01 (`05.04.01`)** *Paper menjadi infografik dan presentasi akurat* | [Berkas](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd) · [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | `12/12` angka presentasi tercocokkan (`100%`) ke *Tabel verifikasi angka*; latihan berwaktu aktual **04:42** ($\le$ 5:00) bersama Lana Dzakira Cahyadi. | `draft` (sisi presentasi Tim 10 selesai; menunggu uji pembaca `U01/U02` oleh Tim 09 & *merge* koordinator) |
+| **Presentasi 5 Menit (`C-V01`)** `presentasi-freeman-v0.1` | `visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx` & `.pdf` · [PR #62](https://github.com/azral1962/kipp-triune-academic-commons/pull/62) | Deck 7 slide & naskah 347 kata selaras dengan VKS dan infografik `v1.0` (Freeman dkk., 2014). | Diajukan lewat PR (menunggu *review* & *merge*) |
+| **S-V02 (`05.02.02`)** *Presentasi akademik lima menit* | [Berkas](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd) · [PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26) | Penulis: Fayza Kamilia; direview Pelangi Putri Sanyoto (Tim 11) dan diuji 2 pengguna luar Tim 10 (`U01`, `U02`). | Draf tervalidasi (menunggu *merge* koordinator) |
+| **Review Lintas Tim** (`P-V01`, *Visualization Agent*, & `LP-03`) | [PR #11](

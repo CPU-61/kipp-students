@@ -1,0 +1,116 @@
+---
+title: "Menjaga Kejujuran Data Ilmiah dalam Presentasi Lima Menit"
+subtitle: "Audit Angka dan Kerangka TAIDA dengan Academic Presentation Coach (P-V02)"
+author: "Olsen Danilson Sitohang (Tim 10 — Tema 05: Visualization)"
+date: "2026-12-07"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+---
+
+## Ringkasan AI Sering Terlihat Meyakinkan, Namun Mengaburkan Fakta Ilmiah
+
+```{mermaid}
+flowchart LR
+  A["Kondisi Saat Ini: Paper Padat & Tenggat Singkat"] --> B["Kesenjangan: Ringkasan AI Tanpa Audit"]
+  B --> C["Risiko: Angka Keliru & Batasan Hilang"]
+  C --> D["Target: 5-7 Slide TAIDA Akurat (<= 5 Menit)"]
+  D --> E["Syarat: 100% Angka Terverifikasi ke Sumber"]
+```
+
+- Audiens jarang memeriksa paper asli di balik slide atau infografik.
+- Ringkasan AI kerap menyamarkan perkiraan penulis sebagai hasil ukur langsung.
+- Sasaran: mahasiswa S1 lintas disiplin menyusun presentasi lima menit berbasis TAIDA.
+- Target mutu: 100% angka cocok sumber dengan durasi maksimal lima menit.
+
+::: {.notes}
+Selamat pagi rekan mahasiswa dan dosen penguji. Pernahkah Anda memercayai sebuah infografik atau slide presentasi ilmiah tanpa pernah membuka artikel jurnal aslinya? Dalam perkuliahan sarjana, kita sering dituntut merangkum paper padat menjadi presentasi lima menit dalam waktu singkat. Asisten AI memang mampu menyusun ringkasan secara instan, tetapi di situlah letak kesenjangannya: tanpa audit manusia, angka mudah salah salin, perkiraan penulis tampil seolah hasil ukur pasti, dan batasan studi menghilang. Karena audiens jarang mengecek sumber primer, kekeliruan visual langsung diterima sebagai fakta. Melalui proyek KIPP Triune Academic Commons Tema 05, presentasi ini menawarkan solusi terukur bagi mahasiswa S1 lintas disiplin: menyusun lima hingga tujuh slide berbasis kerangka TAIDA dengan durasi maksimal lima menit, pesan inti di bawah dua puluh lima kata, dan kecocokan seratus persen angka terhadap paper asli.
+:::
+
+---
+
+## Merangkum Paper Tanpa Audit Memicu Tiga Jebakan Interpretasi Statistik
+
+```{mermaid}
+flowchart TD
+  P["Paper Primer: Freeman dkk. (2014)"] --> J1["Jalur AI Sembarangan: Tempel Abstrak"]
+  P --> J2["Jalur Triune Intelligence: Ekstraksi Terstruktur"]
+  J1 --> R1["Risiko: Klaim Mutlak & Batasan Hilang"]
+  J2 --> V1["II: Tabel Verifikasi 12 Angka"]
+  V1 --> V2["AI + CI: Audit P-V02 & Review Lintas Tim"]
+  V2 --> R2["Hasil: Visual Jujur & Terlacak"]
+```
+
+- Wawancara R01–R04 mengungkap masalah salah salin angka dan hilangnya batasan studi.
+- Jebakan pertama: tertukarnya odds ratio 1,95 dengan rasio risiko 1,5 kali.
+- Jebakan kedua: perkiraan penulis ±6% dianggap hasil ukur langsung +0,47 SD.
+- Jebakan ketiga: AI menyamaratakan efek menjadi berlaku di semua disiplin STEM.
+
+::: {.notes}
+Mengapa cara biasa seperti menempelkan abstrak langsung ke AI tidak cukup? Wawancara kami terhadap empat calon pengguna, R01 hingga R04, membuktikan bahwa mahasiswa kesulitan membedakan hasil ukur dari estimasi penulis serta sering menemukan angka yang berubah saat diringkas AI. Pada studi kasus meta-analisis Freeman dan kolega tahun 2014 tentang pembelajaran aktif di kelas STEM, terdapat tiga jebakan statistik yang rawan terdistorsi. Pertama, tertukarnya odds ratio sebesar 1,95 dengan rasio risiko 1,5 kali lebih mungkin gagal pada kelas ceramah. Kedua, kenaikan nilai ujian sebesar plus 0,47 standar deviasi diperkirakan penulis setara sekitar enam persen; tanpa label perkiraan, angka enam persen terbaca sebagai hasil pengukuran langsung. Ketiga, draf AI mengubah temuan tidak berbeda signifikan antar disiplin menjadi klaim berlaku di semua disiplin STEM. Jalur Triune Intelligence mencegah hal ini dengan mengunci tabel verifikasi sebelum visual dirancang.
+:::
+
+---
+
+## Ekosistem P-V02, S-V02, dan C-V01 Mengunci Akurasi Lewat Triune Intelligence
+
+```{mermaid}
+flowchart LR
+  M["Mahasiswa (II): Baca Paper & Isi Tabel Verifikasi"] --> S["Tutorial S-V02: Susun Kerangka TAIDA"]
+  S --> P["Prompt P-V02 (AI): Audit & Skrip Pembanding"]
+  P --> V["Verifikasi Manusia: Saring Ilustrasi & Cocokkan Angka"]
+  V --> C["Review Silang (CI) & Latihan Timer <= 5:00"]
+```
+
+- **II (Manusia):** memetakan VKS dan Tabel Verifikasi 12 angka dari sumber primer.
+- **AI (`P-V02`):** mengaudit klaim berlebihan dan menyusun draf TAIDA dengan Batasan Ketat.
+- **CI (Kolektif):** kolaborasi Tim 09–10 serta review lintas tim menyempurnakan mutu artefak.
+- **Kontrol Akhir:** manusia menolak ilustrasi tambahan AI dan menguji durasi dengan timer.
+
+::: {.notes}
+Untuk mengatasi risiko tersebut, kami memadukan tiga artefak Tema 05 dalam mekanisme Triune Intelligence, yaitu Academic Presentation Coach P-V02, tutorial S-V02, dan studi kasus C-V01. Alurnya dimulai dari kecerdasan individual: mahasiswa membaca paper langsung, menyusun Visual Knowledge Specification, serta mengunci dua belas angka kunci beserta lokasi bagiannya ke dalam tabel verifikasi. Selanjutnya, mahasiswa menyusun kerangka awal TAIDA mengikuti S-V02 sebelum menggunakan prompt P-V02. Di sini, AI berperan sebagai pelatih yang diikat aturan Batasan Ketat sehingga dilarang menambah angka atau kesimpulan di luar masukan sumber, sekaligus bertugas menegur klaim berlebihan dan menyimulasikan pertanyaan kritis. Keluaran AI tidak diterima mentah, melainkan disaring oleh manusia untuk membuang ilustrasi tambahan, lalu diperkuat lewat kecerdasan kolektif berupa kolaborasi Tim 09 dan Tim 10, review lintas tim, serta latihan pembacaan berwaktu di bawah lima menit.
+:::
+
+---
+
+## Hasil Uji Membuktikan 100% Akurasi Angka dan Durasi 04:42 dengan Transparansi Batasan
+
+```{mermaid}
+flowchart TD
+  U["Bukti Validasi & Quality Gate"] --> T1["Uji P-V02 (T1-T3): Tahan Data Kosong & Tegur Klaim"]
+  U --> T2["Audit C-V01: 12/12 Angka Cocok (100%) & Durasi 04:42"]
+  U --> T3["Review Lintas Tim: PR #59 (Tim 06) & PR #26 (Tim 11)"]
+  T1 --> B["Temuan Batasan: Ilustrasi Tambahan AI & Slide Action"]
+  T2 --> B
+  B --> E["Etika: Paper Open Access & Data Responden Anonim"]
+```
+
+- Uji `P-V02` (`T1–T3`) menolak data kosong dan menegur klaim mutlak 100%.
+- Audit `C-V01` memastikan 12/12 angka cocok (100%) dengan durasi aktual 04:42.
+- Batasan terungkap: AI masih menyelipkan ilustrasi luar sumber pada skrip `T1`.
+- Etika terjaga: memakai paper open access dan kode responden anonim `R01–R04`.
+
+::: {.notes}
+Efektivitas alur ini terukur melalui tiga lapisan bukti validasi. Pertama, pada pengujian skenario T1 hingga T3 menggunakan Gemini Neon, prompt P-V02 terbukti menahan pengisian angka saat masukan dikosongkan pada T2 dan menegur klaim mutlak seratus persen pada T3. Kedua, pada penerapan studi kasus C-V01, tujuh slide dan naskah tiga ratus empat puluh tujuh kata mencapai kecocokan dua belas dari dua belas angka terhadap tabel verifikasi, dengan waktu baca aktual empat menit empat puluh dua detik. Ketiga, artefak telah ditinjau lintas tim oleh Tim 06 pada PR 59 dan Tim 11 pada PR 26, serta diuji dua pengguna luar tim pada S-V02. Secara transparan, kami juga mencatat batasan: AI sempat menyelipkan ilustrasi di luar sumber seperti frasa seratus menit penuh dan mengabaikan ajakan tindakan di slide akhir, sehingga kami memperbaikinya secara manual sambil menjaga privasi responden dengan kode anonim.
+:::
+
+---
+
+## Terapkan Empat Langkah Verifikasi Cepat dan Uji pada Paper Anda Hari Ini
+
+```{mermaid}
+flowchart LR
+  A["1. Buka: Repositori Triune & Tabel C-V01"] --> B["2. Coba: Susun TAIDA & Audit dengan P-V02"]
+  B --> C["3. Verifikasi: Cocokkan Angka & Latih Timer"]
+  C --> D["4. Umpan Balik: Kirim Temuan via Issue/PR"]
+```
+
+- **Buka (3 menit):** salin templat Tabel Verifikasi `C-V01` dan prompt `P-V02`.
+- **Coba (5 menit):** isi Masukan Sumber terverifikasi dan jalankan audit klaim AI.
+- **Verifikasi (7 menit):** hapus ilustrasi tambahan AI dan latih naskah dengan timer.
+- **Kolaborasi:** uji `P-V02` pada model AI lain lalu kirim masukan via Issue/PR.
+
+::: {.notes}
+Anda dapat langsung menerapkan metode ini dalam lima belas menit sebelum menyusun presentasi akademik berikutnya. Pertama, buka repositori resmi KIPP Triune Academic Commons dan salin templat tabel verifikasi angka dari C-V01 beserta prompt P-V02 dalam tiga menit pertama. Kedua, luangkan lima menit untuk mengisi bagian Masukan Sumber dengan ringkasan paper yang sudah Anda periksa sendiri, lalu jalankan P-V02 guna mengaudit potensi klaim berlebihan. Ketiga, gunakan tujuh menit terakhir untuk menyaring ilustrasi AI yang tidak tercantum di paper dan melatih pembacaan naskah memakai timer agar tetap di bawah lima menit. Sebagai langkah kolaborasi kolektif, kami mengundang rekan mahasiswa dan pengajar lintas tema untuk menguji prompt P-V02 pada model bahasa berbeda maupun paper dengan struktur statistik lebih kompleks, lalu membagikan temuan perbaikan versi v0.2 melalui Issue atau Pull Request. Terima kasih.
+:::

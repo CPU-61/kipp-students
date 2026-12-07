@@ -5,6 +5,42 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:**
+- Prompt *Academic Presentation Coach*: [`topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd`](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd) ([PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59), status `reviewed`).
+- Case Study & Tabel Verifikasi 12 Angka: [`topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd`](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd) ([PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)).
+- Bahan Presentasi 5 Menit (7 Slide + Naskah Pembicara 347 Kata): `visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx` dan `visuals/05-visualization-presentation/presentasi-freeman-v0.1.pdf` ([PR #62](https://github.com/azral1962/kipp-triune-academic-commons/pull/62)).
+- Tutorial Pendukung: [`topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd`](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd) ([PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26)).
+- Paper TAIDA Lengkap (Quarto HTML): [Menjaga Kejujuran Data Ilmiah dalam Presentasi Akademik Lima Menit](paper.qmd).
+- Slide Presentasi Showcase 5 Menit (RevealJS HTML): [Audit Angka dan Kerangka TAIDA dengan P-V02](slides.qmd).
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+### 1. Kebutuhan Pengguna
+
+Berdasarkan wawancara terhadap 4 calon pengguna (`R01–R04`), mahasiswa S1 kerap menggunakan AI untuk meringkas paper menjadi infografik maupun slide presentasi, tetapi menghadapi tiga risiko utama: kesalahan menyalin angka atau satuan dari tabel (`R01`, `R03`), pencampuradukan antara hasil pengukuran langsung dengan perkiraan penulis (`R02`), serta hilangnya batasan metodologis penelitian sehingga klaim terdengar terlalu mutlak (`R02`, `R04`).
+
+### 2. Peragaan Penggunaan Artefak dan Alur TAIDA
+
+Artefak diperagakan dengan mengubah meta-analisis Freeman dkk. (2014) menjadi paket komunikasi visual yang terverifikasi. Pertama, 12 angka kunci dipetakan dalam *Visual Knowledge Specification* (VKS) dan *Tabel verifikasi angka* (`C-V01`). Kedua, masukan terstruktur diuji menggunakan prompt `P-V02` (`T1–T3`) untuk mengaudit klaim berlebihan dan menghasilkan draf kerangka slide. Ketiga, draf disusun menjadi 7 slide (`presentasi-freeman-v0.1`, [PR #62](https://github.com/azral1962/kipp-triune-academic-commons/pull/62)) dan naskah lisan 347 kata mengikuti struktur **TAIDA**:
+
+- **Target (Slide 1):** Mahasiswa S1 yang meringkas paper ilmiah menjadi visual tanpa melebih-lebihkan temuan.
+- **Attention (Slide 1–2, 0:00–1:00):** Pertanyaan pembuka tentang kebiasaan memercayai visual tanpa membuka paper, disertai contoh nyata koreksi klaim AI (*"terlihat di semua disiplin"* vs *"tidak berbeda signifikan antar disiplin STEM"*).
+- **Interest (Slide 3–4, 1:00–3:00):** Bukti dari `225` studi (`158` studi nilai ujian, `67` studi tingkat kegagalan yang mencakup `29.300` mahasiswa kelas ceramah), perbandingan tingkat gagal `33,8%` (`~34/100`) vs `21,8%` (`~22/100`), rasio risiko `1,5×` (dari *odds ratio* `1,95`, kenaikan gagal `55%`), serta kenaikan nilai `+0,47 SD` dengan label eksplisit bahwa `±6%` adalah perkiraan penulis.
+- **Desire (Slide 5, 3:00–3:40):** Penyajian dua batasan metodologis (studi kegagalan bukan uji acak dan partisipasi dosen bersifat sukarela) agar penyaji dapat menjawab pertanyaan kritis secara jujur.
+- **Action (Slide 6–7, 3:40–5:00):** Empat langkah verifikasi sebelum membagikan visual dan lima pertanyaan uji pembaca disertai ajakan umpan balik melalui Issue atau PR repositori kelas.
+
+### 3. Hasil Uji, Perubahan, Dampak, dan Keterbatasan
+
+- **Hasil uji:** Pencocokan `12/12` angka antara naskah presentasi dan *Tabel verifikasi angka* mencapai **100%**. Latihan pembacaan berwaktu menghasilkan durasi aktual **04:42** ($\le$ batas `05:00`). Uji `P-V02` (`T1–T3`) berhasil menahan pengisian data kosong (`T2`) dan menegur klaim mutlak (`T3`).
+- **Perubahan dari draf AI ke versi final:** Menghapus ilustrasi tambahan AI di luar paper (*"seratus menit penuh"*, *"uji heterogenitas"*), memecah tahap *Action* menjadi Slide 6 dan Slide 7 agar memuat ajakan tindakan konkret, serta mempertahankan pembulatan ikon disertai persentase asli.
+- **Dampak:** Menyediakan alur kerja dan templat *Tabel verifikasi angka* beserta prompt `P-V02` yang dapat dipakai ulang mahasiswa lintas disiplin untuk mencegah distorsi data saat memakai AI.
+- **Keterbatasan:** Validasi baru dijalankan pada satu artikel meta-analisis (Freeman dkk., 2014) dan satu model AI utama pada `P-V02` (Gemini Neon), sementara uji pembaca `U01/U02` terhadap infografik `v1.0` pada `C-V01` masih menunggu penyelesaian oleh Tim 09.
+
+### 4. Peran II, CI, dan AI
+
+- **Individual Intelligence (II):** Manusia memegang kendali penuh atas verifikasi faktual `12/12` angka terhadap paper asli, menyaring ilustrasi tambahan AI, dan menjaga ketepatan istilah statistik (membedakan `+0,47 SD` sebagai hasil ukur dan `±6%` sebagai perkiraan penulis).
+- **Collective Intelligence (CI):** Kolaborasi lintas tim menggabungkan kekuatan Tim 09 (VKS, infografik `v1.0`, verifikasi tabel) dan Tim 10 (kerangka TAIDA, prompt `P-V02`, slide presentasi, dan latihan berwaktu), serta diperkuat oleh *peer review* silang antar-tim (Tim 06 dan Tim 11 meninjau artefak Tim 10; sementara saya meninjau PR Tim 09 pada [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11), [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45), dan Tim 5 + 6 pada [PR #57](https://github.com/azral1962/kipp-triune-academic-commons/pull/57)).
+- **Artificial Intelligence (AI):** Berperan sebagai pelatih dan pembanding (`P-V02` pada Gemini Neon serta draf awal pada Claude) yang dibatasi oleh aturan *Batasan Ketat* agar tidak menambahkan angka maupun kesimpulan baru di luar sumber.
+
+### 5. Pertanyaan/Saran Tim Lain, Jawaban, dan Tindak Lanjut
+
+- **Masukan Tim 06 (Rijal Kholis Al-Ausath, PR #59):** Mempertanyakan pencatatan model uji, placeholder nomor issue, serta kelengkapan catatan *review* pada `P-V02`. **Jawaban & tindak lanjut:** Menyelaraskan nama model menjadi `Gemini Neon (Web)`, menghapus placeholder issue, melengkapi bagian bukti *review*, dan memperbarui status menjadi `reviewed`.
+- **Masukan Tim 11 (Pelangi Putri Sanyoto, PR #26):** Menyarankan penyesuaian alokasi waktu penulisan naskah dan latihan presentasi pada `S-V02`. **Jawaban & tindak lanjut:** Alokasi dinaikkan menjadi 25 menit per tahap dan dijadikan standar pengujian waktu pada presentasi `C-V01` (tercapai `04:42`).

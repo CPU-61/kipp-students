@@ -1,3 +1,28 @@
 # Bukti UAS Triune
 
-Utamakan tautan ke Issue, PR, komentar review, catatan uji dan artefak pada repositori resmi. Jika perlu lampiran publik, catat ID artefak, tanggal, kontributor dan izin. Simpan bukti sensitif di tempat terbatas dengan akses assessor.
+Dokumen ini memuat indeks bukti kontribusi individual **Olsen Danilson Sitohang** (Tim 10 — Peran Leader / Case Study `L/C`, Tema 05: *Visualization*, Semester Ganjil 2026) pada repositori resmi [`azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons).
+
+## 1. Berkas Portofolio Individual UAS
+
+- [`portfolio/UAS/01-penugasan-kontribusi.qmd`](portfolio/UAS/01-penugasan-kontribusi.qmd) — Pembagian tugas Tim 10, temuan discovery pengguna (`R01–R04`), serta kontribusi pada `P-V02`, `C-V01`, `LP-05`, dan *peer review* lintas tim.
+- [`portfolio/UAS/02-review-dan-uji.qmd`](portfolio/UAS/02-review-dan-uji.qmd) — Bukti *peer review* lintas tim (diterima maupun diberikan), pengujian skenario prompt (`T1–T3`), audit `12/12` angka presentasi, latihan berwaktu (`04:42`), serta deklarasi penggunaan AI.
+- [`portfolio/UAS/03-showcase.qmd`](portfolio/UAS/03-showcase.qmd) — Peragaan penggunaan artefak berbasis TAIDA, integrasi peran II–CI–AI, hasil uji, keterbatasan, dan tindak lanjut masukan tim lain.
+- [`portfolio/UAS/04-refleksi-individual.qmd`](portfolio/UAS/04-refleksi-individual.qmd) — Refleksi individual atas kontribusi, kolaborasi lintas tim, integritas AI, dan rencana perbaikan.
+- [`portfolio/UAS/paper.qmd`](portfolio/UAS/paper.qmd) — Artikel komunikasi ilmiah utuh berbasis kerangka TAIDA mengenai audit data pada presentasi lima menit.
+- [`portfolio/UAS/slides.qmd`](portfolio/UAS/slides.qmd) — Dek presentasi 5 slide (format RevealJS HTML) dilengkapi diagram Mermaid dan catatan pembicara.
+
+## 2. Tautan Artefak, PR, dan Bukti Uji di Repositori Resmi
+
+| ID / Artefak | Tanggal & Kontributor | Tautan Repositori / PR | Status & Ringkasan Bukti |
+| --- | --- | --- | --- |
+| **P-V02 (`05.03.02`)** *Academic Presentation Coach* | 6 Des 2026 · Draf awal prompt: Muhammad Aquilla Arizqy; struktur berkas, validasi, pengujian `T1–T3`, & revisi review: **Olsen Danilson Sitohang** | [Berkas P-V02](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd) · [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) | **Reviewed** — Diuji pada skenario `T1–T3` menggunakan Gemini Neon (Web) dengan lampiran keluaran mentah lengkap; direview oleh Rijal Kholis Al-Ausath (Tim 06, keputusan: *Layak*). |
+| **C-V01 (`05.04.01`)** *Paper menjadi infografik dan presentasi akurat* | 5–7 Des 2026 · Kolaborasi Tim 09 (Azka, Obert, Sarah) & Tim 10 (**Olsen Danilson Sitohang**, Lana Dzakira Cahyadi, Fayza Kamilia) | [Berkas C-V01](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd) · [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | **Draf (sisi presentasi selesai)** — Penyusunan presentasi 7 slide & naskah 347 kata berbasis TAIDA, pencocokan `12/12` angka terhadap *Tabel verifikasi angka* (`100%`), serta latihan pembacaan berwaktu aktual **04:42** ($\le$ 5:00). |
+| **Presentasi 5 Menit (`C-V01`)** `presentasi-freeman-v0.1` | 6–7 Des 2026 · Disusun **Olsen Danilson Sitohang**; evaluasi & timer bersama Lana Dzakira Cahyadi | `visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx` & `.pdf` · [PR #62](https://github.com/azral1962/kipp-triune-academic-commons/pull/62) | **Diajukan lewat PR** — Deck 7 slide selaras dengan VKS, infografik `v1.0`, dan 12 baris tabel verifikasi sumber Freeman dkk. (2014). |
+| **S-V02 (`05.02.02`)** *Presentasi akademik lima menit* | 5–6 Des 2026 · Penulis: Fayza Kamilia (Tim 10); digunakan pada latihan `C-V01` oleh Lana & Olsen | [Berkas S-V02](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd) · [PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26) | **Draf tervalidasi** — Direview Pelangi Putri Sanyoto (Tim 11) dan diuji dua pengguna luar Tim 10 (`U01` dan `U02`). |
+| **LP-05** *Learning Path Tema 05* | 6 Des 2026 · Kontribusi durasi & bukti uji Tim 10 oleh **Olsen Danilson Sitohang** | `learning-paths/05-visualization-presentation.qmd` (*branch* lokal, belum di-PR) | **Menunggu integrasi** — Durasi `K-V02` (40 menit) dan `P-V02` (15 menit) serta catatan bukti uji telah diisi; pembukaan PR menunggu penyelesaian `[TODO – Tim 09]`. |
+| **Review Lintas Tim** (`P-V01`, `Agent Package`, & `LP-03`) | 7 Des 2026 · Reviewer: **Olsen Danilson Sitohang** (Tim 10) | [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) · [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) · [PR #57](https://github.com/azral1962/kipp-triune-academic-commons/pull/57) | **Terkirim** — Memberikan komentar *peer review* pada artefak Tema 05 milik Tim 09 (`P-V01` dan *05 - Agent Package: Visualization Agent*) serta *Learning Path* Tema 03 (Tim 5 + 6). |
+
+## 3. Izin Sumber dan Perlindungan Data
+
+- **Sumber ilmiah:** Artikel jurnal *open access* berlisensi terbuka oleh Freeman dkk. (2014), *Active learning increases student performance in science, engineering, and mathematics*, *PNAS* 111(23): 8410–8415 (`doi:10.1073/pnas.1319030111`, tersedia di PubMed Central `PMC4060654`).
+- **Privasi responden dan penguji:** Seluruh data wawancara kebutuhan pengguna (`R01–R04`) dan penguji luar tim (`U01–U02`) disajikan menggunakan kode anonim tanpa memuat data pribadi, kontak, maupun dokumen tidak berizin.

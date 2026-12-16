@@ -2,56 +2,58 @@
 title: "Portfolio Minggu 8 — UTS KIPP 2026"
 week: 8
 status: "Siap dinilai"
-self_score: "96"
+self_score: "87.5"
 assessor_score: "—"
-description: "Makalah pra-UTS dan lima laporan kasus individual dengan analisis stimulus–respons, relasi, uji ulang, dan refleksi PASK/SWOT terintegrasi."
+description: "Makalah pra-UTS dan lima laporan kasus individual (hasil revisi evaluasi kritis) dengan analisis stimulus–respons, relasi, uji ulang, refleksi PASK/SWOT, serta audit batas bukti."
 categories: [Assessment, UTS]
 ---
 
 ::: {.callout-note title="Paket Jawaban UTS KIPP 2026"}
-Halaman ini merupakan indeks utama, ringkasan eksekutif, dan refleksi lintas sesi untuk Paket Pengumpulan UTS KIPP 2026 atas nama **Olsen Danilson Sitohang** (NIM **18225061**), Kelas K1 Sistem dan Teknologi Informasi ITB. Seluruh transkrip aktual, analisis PASK/SWOT, dan bukti giliran percakapan dimuat secara utuh di dalam masing-masing laporan individual di folder `portfolio/UTS/`.
+Halaman ini merupakan indeks utama, ringkasan eksekutif, refleksi lintas sesi, dan catatan audit batas bukti untuk Paket Pengumpulan UTS KIPP 2026 atas nama **Olsen Danilson Sitohang** (NIM **18225061**), Kelas K1 Sistem dan Teknologi Informasi ITB. Seluruh transkrip aktual (100% verbatim), audit kritis atas asumsi/klaim simulasi, analisis PASK/SWOT, dan bukti giliran percakapan dimuat utuh pada masing-masing berkas di folder `portfolio/UTS/`.
 :::
 
 ## Paket jawaban dan pemetaan penugasan
 
-Pra-UTS menghasilkan satu makalah konseptual; UTS menghasilkan lima laporan komunikasi aktual yang dijalankan secara berurutan (**1, 2a, 2b, 3a, 3b**). Sesi kedua pada Kasus 2 dan Kasus 3 dimulai sebagai sesi baru dengan target yang berbeda tanpa mewarisi kepercayaan dari target sebelumnya.
+Pra-UTS menghasilkan satu makalah konseptual; UTS menghasilkan lima laporan simulasi komunikasi yang dijalankan berurutan (**1, 2a, 2b, 3a, 3b**). Setiap sesi pada Kasus 2 dan Kasus 3 dijalankan sebagai interaksi independen dengan tokoh target berbeda tanpa mewarisi kepercayaan dari sesi sebelumnya.
 
-| Tahap | Laporan Sesi | Sasaran / Target | Status Bukti & Usulan Skor |
+| Tahap | Laporan Sesi | Sasaran / Target | Status Bukti & Skor Evaluasi Kritis (Pra-Moderasi) |
 |---|---|---|---|
-| Pra-UTS | [Makalah MBTI dan PASK](UTS/paper.html) | Kajian 4 Pertanyaan MBTI & PASK | Selesai (`paper.qmd`) — **100/100** |
-| 1 | [Memimpin Diri dan Terus Belajar](UTS/hasil_1_18225061.html) | Diri; Budi (K1-02, ISTJ, fiktif) | Selesai (`hasil_1_18225061.qmd`) — **92/100** |
-| 2a | [Persahabatan & Profesionalitas: Fajar](UTS/hasil_2a_18225061.html) | Fajar (K2-06, ESTP, fiktif) | Selesai (`hasil_2a_18225061.qmd`) — **92/100** |
-| 2b | [Persahabatan & Profesionalitas: Elsa](UTS/hasil_2b_18225061.html) | Elsa (K2-05, ISFJ, fiktif) | Selesai (`hasil_2b_18225061.qmd`) — **92/100** |
-| 3a | [Menawarkan Solusi TI/AI: Budi](UTS/hasil_3a_18225061.html) | Budi (K3-02, ISTJ, fiktif) | Selesai (`hasil_3a_18225061.qmd`) — **100/100** |
-| 3b | [Menawarkan Solusi TI/AI: Dimas](UTS/hasil_3b_18225061.html) | Dimas (K3-04, INTJ, fiktif) | Selesai (`hasil_3b_18225061.qmd`) — **100/100** |
+| Pra-UTS | [Makalah MBTI dan PASK](UTS/paper.html) | Kajian 4 Pertanyaan Konseptual MBTI, SWOT-like, & PASK | Selesai (`paper.qmd`) — **Menunggu nilai dosen (BT)** |
+| 1 | [Memimpin Diri dan Terus Belajar](UTS/hasil_1_18225061.html) | Diri; pembanding Budi (K1-02, parameter ISTJ, fiktif) | Selesai (`hasil_1_18225061.qmd`) — **20/24 (83,33)** *(Pra-moderasi)* |
+| 2a | [Persahabatan & Profesionalitas: Fajar](UTS/hasil_2a_18225061.html) | Fajar (K2-06, parameter ESTP, fiktif) | Selesai (`hasil_2a_18225061.qmd`) — **21/24 (87,50)** *(Pra-moderasi)* |
+| 2b | [Persahabatan & Profesionalitas: Elsa](UTS/hasil_2b_18225061.html) | Elsa (K2-05, parameter ISFJ, fiktif) | Selesai (`hasil_2b_18225061.qmd`) — **22/24 (91,67)** *(Pra-moderasi)* |
+| 3a | [Menawarkan Solusi TI/AI: Budi](UTS/hasil_3a_18225061.html) | Budi (K3-02, parameter ISTJ, fiktif) | Selesai (`hasil_3a_18225061.qmd`) — **20/24 (83,33)** *(Pra-moderasi)* |
+| 3b | [Menawarkan Solusi TI/AI: Dimas](UTS/hasil_3b_18225061.html) | Dimas (K3-04, parameter INTJ, fiktif) | Selesai (`hasil_3b_18225061.qmd`) — **22/24 (91,67)** *(Pra-moderasi)* |
 
-**Ketentuan Nama Berkas:** Mengikuti instruksi penugasan aktif versi 2.0 (`PENUGASAN.md` pada paket ZIP individual `18225061`). Seluruh laporan disimpan di folder `portfolio/UTS/` dalam format `.qmd` dan di-render menjadi halaman HTML interaktif untuk asesmen portal.
+**Ketentuan Penamaan & Struktur Berkas:** Mengikuti spesifikasi paket penugasan individual versi 2.0 (`PENUGASAN.md` / `PENUGASAN_4.md` untuk NIM `18225061`). Seluruh berkas `.qmd` tersimpan di direktori `portfolio/UTS/` untuk dirender ke format HTML. *(Catatan teknis: `paper.qmd` menyertakan direktif `include` relatif terhadap struktur repositori induk kelas.)*
 
 ---
 
 ## Pra-UTS: makalah akademik
 
-[Makalah Pra-UTS](UTS/paper.html) menjawab empat pertanyaan kajian utama melalui definisi operasional, tinjauan literatur kritis, tabel penerapan strategi, dan pustaka terdistribusi.
+[Makalah Pra-UTS](UTS/paper.html) (`paper.qmd`) menjawab empat pertanyaan kajian utama melalui definisi operasional, tinjauan literatur kritis terhadap batasan psikometri MBTI (kontinuitas sifat, pencegahan stereotip, serta larangan pelabelan prematur tanpa verifikasi perilaku), matriks penyesuaian komunikasi, penjembatanan konseptual PASK dengan rubrik praktik (Persepsi Profil dan ASK), serta integrasi kerangka *SWOT-like* dan PASK.
 
 | Pertanyaan Kajian | Jawaban Pokok & Pokok Bahasan | Bagian Makalah |
 |---|---|---|
-| **MBTI & Komunikasi** | 4 pasang preferensi membentuk 16 tipe kepribadian; preferensi berfungsi mengenali gaya pemrosesan informasi & kebutuhan komunikan, bukan membatasi kemampuan. | Kategori MBTI dan Komunikasi Efektif |
-| **Strategi Profil Spesifik** | Konfirmasi kebutuhan eksplisit, sesuaikan media, tempo, dan urutan pesan, validasi pemahaman, serta sepakati tindakan konkret. | Strategi Komunikasi untuk Profil Pertentu |
-| **Deteksi Lewat Percakapan** | Mengamati pola respons lintas konteks, menghindari klaim sepihak (*over-diagnosis*), serta memverifikasi dugaan melalui pertanyaan terbuka. | Mengenali Preferensi melalui Percakapan |
-| **Stimulus, SWOT, & PASK** | Memisahkan persepsi situasi dari kapasitas nyata; melatih *Perception, Attitude, Skill, Knowledge* (PASK) berbasis indikator perilaku terukur. | Stimulus, SWOT-like, dan PASK; Pendidikan untuk Menumbuhkan PASK |
+| **MBTI & Komunikasi** | 4 pasang preferensi membentuk 16 tipe; berfungsi sebagai heuristik pintu masuk gaya pemrosesan informasi & kebutuhan komunikan, bukan ukuran kapasitas atau alasan pembenaran perilaku. | Kategori MBTI dan Komunikasi Efektif |
+| **Strategi Profil Spesifik** | Konfirmasi kebutuhan eksplisit (*best-fit approach*), sesuaikan media, tempo, dan urutan pesan, validasi pemahaman, serta sepakati tindak lanjut konkret. | Strategi Komunikasi untuk Profil Tertentu |
+| **Deteksi Lewat Percakapan** | Mengamati pola perilaku verbal lintas konteks sebagai hipotesis sementara, mempertimbangkan penjelasan alternatif, dan memverifikasi lewat pertanyaan terbuka tanpa pelabelan dini. | Mengenali Preferensi melalui Percakapan |
+| **Stimulus, SWOT, & PASK** | Memilah fakta objektif dari reaksi emosional lewat *SWOT-like* serta melatih *Perception, Attitude, Skill, Knowledge* (PASK) untuk beralih dari respons refleks/reaktif ke responsif/apresiatif. | Stimulus, SWOT-like, dan PASK; Pendidikan untuk Menumbuhkan PASK |
 
 ---
 
 ## Struktur laporan UTS
 
-Setiap laporan individual terdiri dari **empat bagian utama (A–D)** sesuai standar template v2.0:
+Seluruh laporan individual (`hasil_1` hingga `hasil_3b`) telah diseragamkan ke dalam **enam bagian utama (A–F)** agar konsisten secara visual maupun metodologis:
 
-| Bagian | Elemen yang Diverifikasi |
+| Bagian | Elemen yang Didokumentasikan |
 |---|---|
-| **A) Identitas** | Nama/NIM (teks), kelas, tanggal pelaksanaan, nomor/judul kasus, nama/ID target, modalitas, status fiktif/nyata, dan kelengkapan transkrip. |
-| **B) Kasus & Tujuan** | Brief kasus, tujuan SMART & indikator; profil komunikator (SWOT/ASK); dugaan awal profil target sebelum pengungkapan; serta rencana TAIDA. |
-| **C) Skrip Percakapan** | Transkrip aktual utuh dari identifikasi hingga konfirmasi ringkasan; ID giliran (`U001` & `AI001`); label tahap dan penutur eksplisit. |
-| **D) Hasil, Evaluasi, & Refleksi** | Capaian tujuan; perubahan SWOT/ASK; tabel stimulus–respons–adaptasi; analisis relasi & rasa aman; skenario uji ulang; penilaian 6 dimensi; refleksi & tindak lanjut. |
+| **A) Identitas** | Nama/NIM, kelas, tanggal pelaksanaan, nomor/judul kasus, nama/ID target, modalitas teks, status nyata/fiktif, dan kelengkapan transkrip. |
+| **B) Kasus & Tujuan** | Brief kasus, tujuan tindakan, indikator keberhasilan terukur, profil awal komunikator (SWOT/ASK), dugaan awal target, serta pemetaan rencana TAIDA. |
+| **C) Skrip Percakapan** | Transkrip aktual kronologis (100% verbatim tanpa perubahan redaksional) dari identifikasi hingga konfirmasi (`U` dan `AI`). |
+| **D) Hasil, Evaluasi, & Refleksi Kritis** | Evaluasi capaian tujuan, perubahan SWOT/ASK, tabel stimulus–respons, **Audit Kritis & Koreksi Mandiri**, dinamika relasi, uji ulang, penilaian 6 dimensi, serta refleksi mendalam (termasuk perubahan ASK diri dan batas transfer). |
+| **E) Rencana Tindak Lanjut Nyata** | Tabel langkah eksekusi pasca-sesi lengkap dengan target waktu, dukungan/mekanisme, dan indikator verifikasi nyata. |
+| **F) Rekapitulasi Nilai Komponen UTS** | Pemetaan bobot komponen UTS (10% makalah + 90% lima sesi simulasi) yang saling terhubung antarberkas. |
 
 ---
 
@@ -59,127 +61,142 @@ Setiap laporan individual terdiri dari **empat bagian utama (A–D)** sesuai sta
 
 ### Tujuan dan keadaan awal
 
-Dalam [Laporan Sesi 1](UTS/hasil_1_18225061.html), Olsen Danilson Sitohang menetapkan fokus pengembangan diri pada perancangan arsitektur perangkat lunak, *clean code* Pemrograman Berorientasi Objek (OOP), dan integrasi backend modul Sistem Informasi.
+Dalam [Laporan Sesi 1](UTS/hasil_1_18225061.html), kasus berangkat dari pengalaman nyata pengembangan kemampuan perancangan arsitektur perangkat lunak, *clean code* Pemrograman Berorientasi Objek (OOP), dan integrasi *backend* modul Sistem Informasi (`U003`).
 
-Hambatan utama yang dihadapi adalah **akumulasi utang teknis (*technical debt*)**: saat dikejar tenggat tugas perkuliahan (seperti Jarkom, Arsikom, dan Matdis), muncul dorongan *"yang penting programnya jalan dulu"*, menghasilkan kode yang tidak modular dan tanpa dokumentasi API.
+Hambatan utama yang diidentifikasi adalah **akumulasi utang teknis (*technical debt*)**: di bawah tekanan tenggat paralel lintas mata kuliah (Jarkom, Arsikom, Matdis), muncul dorongan jalan pintas *"yang penting programnya jalan dulu"* sehingga kode tidak modular dan minim dokumentasi API (`U004`, `U010`, `U012`).
 
-**Komitmen SMART (27 Oktober 2026 / 14 hari):**
-1. Menyelesaikan *refactoring* 1 modul backend utama berarsitektur modular.
+**Komitmen SMART yang dirumuskan bersama fasilitator (`AI008`, dikonfirmasi `U033`):**
+1. Menyelesaikan *refactoring* 1 modul *backend* utama berarsitektur modular pada **27 Oktober 2026 (14 hari sejak 13 Oktober 2026)**.
 2. Menyusun dokumentasi API standar menggunakan OpenAPI/Swagger.
 3. Menguji keterbacaan dan keandalan jalur kepada minimal **5 orang rekan tim/pengguna**.
-4. Membangun *coding convention* yang dapat dipakai ulang oleh tim.
+4. Membangun *coding convention* yang dapat dipakai ulang oleh tim (`U008`).
 
-**Langkah Terkecil 2 Hari (15 Oktober 2026):** Menyiapkan repository GitHub terstruktur, dokumen *coding style guide* ringkas, dan *boilerplate* arsitektur modular. Target pembanding yang disimulasikan adalah **Budi (K1-02, ISTJ)**.
+**Langkah Terkecil 2 Hari (15 Oktober 2026):** Menyiapkan repositori GitHub terstruktur, dokumen *coding style guide* ringkas, dan *boilerplate* arsitektur modular (`U009`, `AI010`). Tokoh pembanding dalam simulasi adalah **Budi (K1-02, parameter ISTJ)**.
 
-### Momen adaptasi dan uji ulang
+### Momen adaptasi, uji ulang, dan koreksi kritis
 
-- **Pesan kepada Diri (U013):** *"Olsen, keberhasilan dan kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi. Jika kamu tidak mengalokasikan waktu terdedikasi untuk merapikan arsitektur sekarang, kamu hanya menunda kehancuran sistem saat integrasi nanti. Kerjakan dengan benar sejak awal."*
-- **Sesi Pembanding Budi (ISTJ) (U014–U015):** Menjawab kekhawatiran Budi terhadap potensi penundaan jadwal dengan menyediakan *boilerplate*, *style guide*, dan *checkpoint* pengujian per modul.
-- **Uji Ulang Distraksi Tugas Kelompok (U019):** Merespons secara asertif dengan memprioritaskan *milestone* backend, lalu menawarkan petunjuk/referensi setelah *milestone* selesai.
-- **Uji Ulang Ide Fitur AI (U020–U021):** Menahan *scope creep* dengan mencatat ide fitur AI ke dalam *backlog/issue tracker* GitHub di bagian *"Future Enhancement"*, dengan indikator keberhasilan berupa ketepatan jadwal *milestone*.
+- **Pesan kepada Diri (`U013`):** *"Olsen, keberhasilan dan kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi. Jika kamu tidak mengalokasikan waktu terdedikasi untuk merapikan arsitektur sekarang, kamu hanya menunda kehancuran sistem saat integrasi nanti. Kerjakan dengan benar sejak awal."* *(Audit kritis: premis absolut bahwa kualitas semata-mata bergantung pada fokus dikoreksi dengan perlunya alokasi blok waktu dan estimasi kapasitas yang realistis.)*
+- **Sesi Pembanding Budi (`U014`–`U015`):** Menghargai komitmen Budi menjaga kelancaran sistem lama, menjelaskan risiko *bug* saat ekspansi fitur, serta menawarkan *boilerplate*, *style guide*, dan *checkpoint* pengujian per modul. Budi memberikan penerimaan bersyarat pada pembuktian 2 hari (`AI016`). *(Audit kritis: frasa "Saya jamin jadwal utama tidak terganggu" dikoreksi sebagai janji kuat yang seharusnya dirumuskan sebagai mitigasi bertahap.)*
+- **Uji Ulang Distraksi Tugas Luar (`U019`):** Melakukan penolakan asertif terhadap permintaan bantuan tugas mata kuliah lain demi menjaga *milestone backend*, sembari menawarkan bantuan petunjuk singkat setelah *milestone* selesai.
+- **Uji Ulang *Scope Creep* Fitur AI (`U020`–`U021`):** Mencatat ide fitur rekomendasi AI ke dalam *backlog/issue tracker* GitHub bagian *"Future Enhancement"* agar tenggat 14 hari tidak bergeser.
 
-| PASK | Bukti Kualitatif pada Laporan | Batas Evaluasi |
+| Dimensi PASK | Bukti Verbal pada Transkrip | Batas Evaluasi |
 |---|---|---|
-| **Persepsi** | Mengenali dorongan mengambil jalan pintas & dampak *technical debt* jangka panjang. | Catatan harian di luar sesi belum dilampirkan. |
-| **Sikap** | Mengutamakan kualitas sistem dan disiplin eksekusi di atas kemudahan sementara. | Evaluasi motivasi bersifat laporan diri (*self-report*). |
-| **Keterampilan** | Penolakan asertif, manajemen *backlog* GitHub, dan penjadwalan *checkpoint*. | Demonstrasi verbal dalam simulasi. |
-| **Pengetahuan** | Menjelaskan *clean code* OOP, OpenAPI/Swagger, *boilerplate*, dan *issue tracking*. | Kemampuan eksekusi koding belum diuji langsung. |
+| **Persepsi** | Mengenali pola jalan pintas saat tenggat menumpuk & risiko integrasi (`U012`, `U017`). | Dugaan awal Budi tidak dinyatakan sebelum `AI014`; pengalaman Budi belum digali lebih dulu (`U014`). |
+| **Sikap** | Menegaskan prioritas kualitas arsitektur jangka panjang di atas kecepatan semu (`U013`). | Konsistensi sikap di luar sesi belum teramati. |
+| **Keterampilan** | Merumuskan penolakan asertif, pengelolaan *backlog*, dan *checkpoint* bertahap (`U015`, `U019`, `U020`). | Demonstrasi verbal pada skenario hipotetis; tidak ada giliran uji ulang lanjutan bersama Budi. |
+| **Pengetahuan** | Menjelaskan modularitas OOP, OpenAPI/Swagger, *boilerplate*, dan kontrol *scope creep* (`U006`, `U014`, `U020`). | Indikator `U021` baru mengukur ketepatan jadwal, sedangkan bukti *commit* repositori berada di luar sesi. |
 
 ---
 
 ## Kasus 2: persahabatan dan profesionalitas
 
-### Sesi 2a — Fajar: kesepakatan praktis, dukungan payload, dan mock server
+### Sesi 2a — Fajar: penyederhanaan tugas, dukungan payload, dan mock server
 
-Dalam [Laporan Sesi 2a](UTS/hasil_2a_18225061.html), Fajar (K2-06, ESTP) merasa pembagian tugas kelompok tidak adil dan enggan mengikuti rapat yang berbelit-belit di tengah tekanan praktikum lain.
+Dalam [Laporan Sesi 2a](UTS/hasil_2a_18225061.html), tokoh fiktif **Fajar (K2-06, parameter ESTP)** menahan pengumpulan tugas karena merasa pembagian kerja tidak adil, kriteria selesai kabur, dan enggan mengikuti rapat berlarut di tengah jadwal praktikum lain (`AI002`–`AI003`).
 
-- **Adaptasi Repertoar (U003–U005):** Mengapresiasi waktu Fajar, menyederhanakan tanggung jawab Fajar murni menjadi **2 poin utama** (uji fungsi API login dan screenshot hasil di tabel 1), serta menyediakan file contoh *payload request* `.json` untuk Postman agar Fajar tidak perlu menyusun dari nol. Fajar berkomitmen menyelesaikan tugas sebelum pukul **20.00 WIB**.
-- **Uji Ulang Event Server Down (U008–AI009):** Pada pukul 19.30 WIB server mengalami *error 500*. Peserta merespons cepat dengan me-*restart* server, menyediakan *mock server* cadangan di `localhost/mock` (200 OK), serta mengirimkan video panduan 15 detik. Fajar berhasil mengunggah screenshot tepat pukul **20.00 WIB**.
+- **Adaptasi Repertoar (`U003`–`U006`):** Mengapresiasi waktu Fajar, menyederhanakan porsinya menjadi **2 poin konkret** (uji fungsi API login dan tangkapan layar hasil di tabel 1), serta menyatakan pengiriman berkas contoh *payload request* `.json` untuk Postman dengan target selesai pukul **20.00 WIB**.
+- **Uji Ulang *Error 500* (`U008`–`AI009`):** Saat simulasi memunculkan kendala *500 Internal Server Error* pada pukul 19.30 WIB, peserta merespons cepat dengan skenario *restart* server, penyediaan *endpoint mock* (`localhost/mock`), serta tawaran video panduan 15 detik. Fajar dalam simulasi menyatakan tugas selesai pukul **20.00 WIB**.
+- **Audit Kritis & Batas Teknis:** Seluruh tindakan (berkas `.json`, *mock server*, unggahan tabel) merupakan klaim dalam skenario fiktif. Secara teknis, alamat `localhost/mock` merujuk pada mesin lokal masing-masing pengguna sehingga memerlukan konfigurasi *port forwarding*/*tunneling* agar dapat diakses rekan tim; janji *"siaga dalam 5 menit"* (`U006`) juga bersifat terlalu mutlak, video 15 detik baru sebatas ditawarkan (`U008`), dan konfirmasi akhir tercatat oleh simulator (`AI012`) tanpa giliran penutup terpisah dari peserta.
 
-### Sesi 2b — Elsa: empati, pembagian murni, dan skenario 50-50
+### Sesi 2b — Elsa: validasi empati, redistribusi transparan, dan skenario 50-50
 
-Dalam [Laporan Sesi 2b](UTS/hasil_2b_18225061.html), Elsa (K2-05, ISFJ) merasa beban membantu anggota lain tidak terlihat, khawatir membebani Rian jika tugas diubah, dan bingung akan batas tanggung jawabnya.
+Dalam [Laporan Sesi 2b](UTS/hasil_2b_18225061.html), tokoh fiktif **Elsa (K2-05, parameter ISFJ)** enggan menyampaikan keluhan karena khawatir dianggap lepas tangan, merasa beban membantu teman tidak terlihat, dan takut perubahan tugas membebani anggota lain (`AI002`–`AI004`).
 
-- **Adaptasi Repertoar (U003–U005):** Memvalidasi empati Elsa, memfokuskan porsi Elsa murni pada **pengolahan tabel data sampel Modul 2**, mengalihkan penulisan narasi dan *formatting* ke Rian setelah konfirmasi langsung, serta memberikan template Excel ber-rumus. Elsa berkomitmen selesai pukul **20.30 WIB**.
-- **Uji Ulang Outlier Data (U008–AI010):** Saat subtugas pembersihan *outlier* di sheet 2 terbukti rumit, peserta menawarkan mengambil alih sheet 2. Elsa mengusulkan pembagian **50-50**. Peserta menyetujui, memberikan penanda warna hijau otomatis di Excel dan panduan 3 langkah. Elsa mengunggah berkas ke Drive pada pukul **20.25 WIB**.
+- **Adaptasi Repertoar (`U003`–`U006`):** Memvalidasi beban bantuan Elsa, memfokuskan porsinya murni pada **pengolahan tabel data sampel Modul 2**, menginformasikan pengalihan narasi dan *formatting* kepada Rian agar Elsa tenang, serta menyatakan penyediaan templat Excel dengan target pukul **20.30 WIB**.
+- **Uji Ulang *Outlier* Sheet 2 (`U008`–`AI011`):** Ketika subtugas pembersihan *outlier* di *sheet 2* memakan waktu (`AI008`), peserta menawarkan pengambilalihan penuh (`U008`), lalu menghormati usul balasan Elsa untuk membagi pekerjaan **50-50** (`AI009`, `U009`) disertai penanda warna hijau dan panduan 3 langkah. Elsa dalam simulasi menyatakan berkas terunggah pukul **20.25 WIB**.
+- **Audit Kritis & Batas Bukti:** Rian tidak diperankan dalam simulasi (persetujuannya hanya diklaim pada `U005`), berkas Excel dan instruksi 3 langkah tidak dilampirkan secara literal, dan penyelesaian bagian bawah *sheet 2* yang menjadi porsi peserta tidak dinyatakan secara eksplisit hingga akhir transkrip.
 
 ### Perbandingan adaptasi Kasus 2
 
-| Aspek Komunikasi | Sesi 2a — Fajar (ESTP) | Sesi 2b — Elsa (ISFJ) |
+| Aspek Komunikasi | Sesi 2a — Fajar (Parameter ESTP) | Sesi 2b — Elsa (Parameter ISFJ) |
 |---|---|---|
-| **Hambatan Utama** | Rapat teori panjang, ketidakjelasan kriteria selesai. | Beban bantuan tak terlihat, takut membebani Rian. |
-| **Repertoar Komunikasi** | Bahasa lugas, penyederhanaan 2 poin, file `.json`. | Validasi empati, pembagian tegas, template Excel. |
-| **Solusi Uji Ulang** | *Mock server* `localhost/mock` + video 15 detik. | Pembagian 50-50 sheet 2 + penanda hijau Excel. |
-| **Hasil & Ketepatan** | Komitmen jam 20.00 WIB tercapai tepat waktu. | Berkas terunggah di Drive jam 20.25 WIB (lebih awal). |
+| **Hambatan Utama** | Rapat panjang, kriteria selesai tidak spesifik, kekhawatiran format dari nol. | Beban bantuan tak terlihat, takut membebani Rian, batas tanggung jawab kabur. |
+| **Repertoar Komunikasi** | Bahasa ringkas, penyederhanaan 2 poin, klaim dukungan `.json` & siaga 5 menit. | Validasi empati, pemurnian 1 tugas, kepastian persetujuan Rian, klaim templat Excel. |
+| **Respons Uji Ulang** | Solusi cepat pengganti server + tawaran video 15 detik *(dikoreksi: isu teknis `localhost`)*. | Menerima usul bagi dua 50-50 dari Elsa + klaim penanda warna hijau & 3 langkah. |
+| **Capaian dalam Simulasi** | Komitmen pukul 20.00 WIB terpenuhi dalam peran chatbot (`AI009`). | Berkas dinyatakan terunggah pukul 20.25 WIB dalam peran chatbot (`AI010`). |
 
 ---
 
 ## Kasus 3: menawarkan solusi TI dan AI
 
-### Sesi 3a — Budi: transparansi biaya, fail-safe 100%, dan checklist
+### Sesi 3a — Budi: transparansi biaya, mekanisme cadangan, dan pemilahan pesanan khusus
 
-Dalam [Laporan Sesi 3a](UTS/hasil_3a_18225061.html), Budi (K3-02, ISTJ) ragu mengadopsi AI karena takut biaya membengkak tak terduga dan merusak prosedur operasional pencatatan yang sudah tertib.
+Dalam [Laporan Sesi 3a](UTS/hasil_3a_18225061.html), tokoh fiktif **Budi (K3-02, parameter ISTJ)** menghadapi penumpukan pertanyaan stok/resi dan keterlambatan pencatatan pesanan, namun khawatir AI menimbulkan biaya tak terduga dan mengacaukan prosedur tertib yang sudah berjalan (`AI002`–`AI003`).
 
-- **Adaptasi Repertoar (U003–U006):** Menjelaskan bahwa agen AI hanya bertugas memilah & menyiapkan draf jawaban FAQ di layar (keputusan kirim 100% di tangan staf). Menetapkan biaya transparan: *pilot* 14 hari **Rp 0**, dan biaya berlangganan flat **Rp 150.000/bulan**. Menjamin *fail-safe* 100% (otomatis beralih ke WA Web manual dan database lokal jika koneksi terputus). Disepakati *pilot* hari **Jumat pukul 14.00 WIB** (45 menit, 10 FAQ).
-- **Uji Ulang Pesanan Khusus (U008–AI010):** Menghadapi 15% pesanan kustom yang rumit, peserta mengecualikan pesanan khusus 100% dari AI (tetap manual di buku utama), serta menyediakan ***Checklist 3 Kriteria Sederhana*** (dicetak di samping monitor) dan penanda otomatis warna kuning di sistem AI.
+- **Adaptasi Repertoar (`U003`–`U006`):** Menghargai ketertiban kerja Budi, memosisikan AI sebatas penyusun draf jawaban FAQ (keputusan kirim tetap di tangan staf), memaparkan asumsi biaya transparan (*pilot* 14 hari **Rp 0**, selanjutnya flat **Rp 150.000/bulan**), serta menjamin mekanisme cadangan (*fail-safe*) ke WhatsApp Web manual dan penyimpanan lokal. Disepakati sesi *pilot* hari **Jumat pukul 14.00 WIB** (45 menit, 10 FAQ).
+- **Uji Ulang Pesanan Khusus (`U008`–`AI011`):** Merespons kekhawatiran atas 15% pesanan kustom non-standar (`AI008`), peserta mengecualikan pesanan khusus sepenuhnya dari sistem AI (tetap manual) dan menawarkan ***Checklist 3 Kriteria Sederhana*** beserta penanda otomatis warna kuning untuk kata kunci kustom (`U008`–`U009`).
+- **Audit Kritis & Batas Asumsi:** Klaim teknis *fail-safe 100%* dan peralihan *detik itu juga* (`U005`) dikoreksi sebagai *overclaim* rekayasa sistem; angka *"15% pesanan khusus"* (satuan pesanan) sempat dikacaukan menjadi *"85% pesan FAQ"* (satuan pesan, `U008`); klaim cetakan *checklist* fisik di samping monitor (`U009`) mustahil dilakukan dalam chat jarak jauh; serta ukuran keberhasilan *pilot* 14 hari dan solusi langsung untuk pencatatan pesanan tercecer belum dirinci.
 
-### Sesi 3b — Dimas: akurasi jujur, human-in-the-loop, dan slider threshold
+### Sesi 3b — Dimas: akurasi berbatas, human-in-the-loop, dan kontrol ambang kepercayaan
 
-Dalam [Laporan Sesi 3b](UTS/hasil_3b_18225061.html), Dimas (K3-04, INTJ) adalah penilai teknis yang sangat analitis-kritis, skeptis terhadap janji manis AI, dan menuntut bukti logika serta kontrol penuh.
+Dalam [Laporan Sesi 3b](UTS/hasil_3b_18225061.html), tokoh fiktif **Dimas (K3-04, parameter INTJ)** bersikap skeptis terhadap klaim AI yang muluk dan menuntut bukti kuantitatif, batasan kesalahan yang jujur, serta kontrol penuh di tangan staf (`AI002`–`AI004`).
 
-- **Adaptasi Repertoar (U003–U006):** Menyajikan data akurasi jujur (**92% akurat vs 8% error**), menjelaskan arsitektur *Human-in-the-Loop* (tombol kirim 100% manual oleh staf / *human override* dalam 2 detik), dan menawarkan *Pilot Benchmark Test* 7 hari dengan **3 metrik kuantitatif** (*Average Handling Time* <45 detik, *Staff Approval Rate* >85%, pesanan tercecer 0). Disepakati sesi Jumat pukul 14.00 WIB (dokumen 2 halaman).
-- **Uji Ulang Ambiguitas Bahasa (U008–AI011):** Menangani bahasa gaul/ambigu dengan menetapkan ***Confidence Threshold* 85%** dan ***Label Merah*** otomatis (langsung dilempar ke staf manual). Menyediakan slider ***Threshold Adjustment*** di dashboard agar Dimas dapat mengatur batas akurasi dan memantau dampak data secara *real-time*.
+- **Adaptasi Repertoar (`U003`–`U006`):** Menghindari klaim sempurna dengan memaparkan asumsi performa uji (**92% akurat vs 8% ambigu/error**), menjelaskan arsitektur *Human-in-the-Loop* (tombol kirim dan *override* 100% pada staf), dan mengusulkan *Pilot Benchmark Test* 7 hari tanpa biaya dengan **3 metrik evaluasi mandiri** (*Average Handling Time* <45 detik, *Staff Approval Rate* >85%, pesanan tercecer 0). Disepakati sesi persiapan hari **Jumat pukul 14.00 WIB** dengan pengiriman dokumen ringkas 2 halaman.
+- **Uji Ulang Ambiguitas Bahasa (`U008`–`AI011`):** Menangani risiko salah tafsir pada bahasa gaul/ambigu dengan menetapkan ***Confidence Threshold* 85%** dan ***Label Merah*** otomatis (langsung dialihkan ke alur manual tanpa draf AI), dilengkapi *slider* ***Threshold Adjustment*** (80%–90%) agar tim Dimas dapat menyetel batas kepercayaan secara mandiri.
+- **Audit Kritis & Batas Asumsi:** Angka *benchmark* waktu (`3 menit menjadi 10 detik`) dan akurasi (`92%`) disebutkan pada `U003` sebelum menggali *baseline* operasional mitra (`AI003`), klaim pembaruan *dashboard* siap pakai secara instan (`U010`) tidak dapat diverifikasi di dalam chat, dan kalibrasi *confidence score* tetap memerlukan pengujian data lokal selama *pilot* 7 hari.
 
 ### Perbandingan adaptasi Kasus 3
 
-| Aspek Komunikasi | Sesi 3a — Budi (ISTJ) | Sesi 3b — Dimas (INTJ) |
+| Aspek Komunikasi | Sesi 3a — Budi (Parameter ISTJ) | Sesi 3b — Dimas (Parameter INTJ) |
 |---|---|---|
-| **Hambatan Utama** | Keraguan biaya & takut prosedur lama terganggu. | Skeptis pada janji AI, menuntut kontrol & data rasional. |
-| **Repertoar Utama** | Skema Rp 150rb/bln, *fail-safe* 100%, pendampingan. | Data akurasi 92% vs 8%, *Human-in-the-Loop*, 3 metrik pilot. |
-| **Solusi Uji Ulang** | *Checklist 3 Kriteria* + penanda warna kuning. | *Confidence Threshold* 85%, Label Merah, slider *adjustment*. |
-| **Bentuk Kesepakatan** | *Pilot test* Jumat 14.00 WIB (10 FAQ). | *Pilot Benchmark Test* Jumat 14.00 WIB (dokumen 2 hlm). |
+| **Hambatan Utama** | Takut biaya membengkak & prosedur pencatatan terganggu. | Skeptis klaim muluk AI, menuntut kontrol & metrik evaluatif. |
+| **Repertoar Utama** | Asumsi biaya flat Rp 150rb/bln, cadangan manual, pendampingan 45 menit. | Asumsi akurasi 92% vs 8%, *Human-in-the-Loop*, 3 metrik *benchmark*. |
+| **Solusi Uji Ulang** | Pengecualian pesanan khusus + *Checklist 3 Kriteria* & penanda kuning. | *Confidence Threshold* 85%, *Label Merah*, & *slider* pengaturan mandiri. |
+| **Kesepakatan Simulasi** | Sesi *pilot* Jumat 14.00 WIB (10 FAQ; KPI evaluasi perlu dirinci). | Sesi *Pilot Benchmark Test* Jumat 14.00 WIB (7 hari uji mandiri). |
 
 ---
 
 ## Evaluasi stimulus, relasi, dan PASK
 
-Tabel berikut merangkum alur pergeseran keadaan awal, stimulus komunikator, respons target, adaptasi, dan bukti perilaku dari seluruh sesi:
+Tabel berikut merangkum pergeseran status simulasi, stimulus komunikator, respons target, adaptasi, serta batas bukti dari kelima sesi:
 
-| Sesi & Target | Status Awal | Stimulus Komunikator | Respons & Perubahan Relasi | Adaptasi & Bukti Lanjutan |
+| Sesi & Target | Status Awal | Stimulus Komunikator | Respons & Dinamika Relasi | Adaptasi & Catatan Batas Bukti |
 |---|---|---|---|---|
-| **Sesi 1** (Budi ISTJ) | Takut *refactoring* merusak jadwal & standar. | *Boilerplate*, *style guide*, & *checkpoint* per modul. | Budi terbuka setelah kepastian prosedur diberikan. | Menyiapkan *boilerplate* 2 hari & *backlog* GitHub (`U015`, `U020`). |
-| **Sesi 2a** (Fajar ESTP) | Rapat teori membosankan, beban tidak adil. | Penyederhanaan 2 poin & file `.json` Postman. | Defensivitas turun; Fajar berkomitmen jam 20.00 WIB. | *Restart* server + *mock server* `localhost/mock` (`U005`, `U008`). |
-| **Sesi 2b** (Elsa ISFJ) | Cemas membebani orang lain & beban tak terlihat. | Memvalidasi empati, porsi murni, & template Excel. | Rasa aman tinggi; Elsa berkomitmen jam 20.30 WIB. | Skenario 50-50 sheet 2 + penanda hijau Excel (`U004`, `U009`). |
-| **Sesi 3a** (Budi ISTJ) | Ragu biaya membengkak & gangguan prosedur. | Skema Rp 150rb/bln, *fail-safe* 100% WA Web manual. | Rasa percaya tinggi; menyepakati *pilot* Jumat 14.00. | *Checklist 3 Kriteria* + penanda kuning AI (`U004`, `U009`). |
-| **Sesi 3b** (Dimas INTJ) | Skeptis klaim AI, takut kehilangan kontrol. | Akurasi jujur 92% vs 8%, *Human-in-the-Loop*, 3 metrik. | Rasa dihormati tinggi; menyetujui *pilot benchmark*. | *Threshold* 85%, Label Merah, & slider real-time (`U003`, `U008`). |
+| **Sesi 1** (Budi K1-02) | Khawatir *refactoring* merusak jadwal & standar. | Penghargaan tanggung jawab, *boilerplate*, *style guide*, & *checkpoint* per modul. | Kepercayaan bersyarat pada pembuktian 2 hari (`AI016`). | Rencana komitmen `15 Okt` & `27 Okt 2026` + *backlog* GitHub (`U015`, `U020`); belum ada bukti *commit* riil. |
+| **Sesi 2a** (Fajar K2-06) | Tidak sabar pada rapat panjang; beban dirasa timpang. | Apresiasi waktu, pemangkasan ke 2 poin, & dukungan contoh `.json`. | Defensivitas turun; komitmen pukul 20.00 WIB (`AI006`). | Solusi *mock server* & video 15 detik (`U008`); klaim simulasi & koreksi teknis `localhost`. |
+| **Sesi 2b** (Elsa K2-05) | Cemas membebani rekan lain; batas tugas membingungkan. | Validasi empati, pemurnian 1 tugas, kepastian Rian, & templat Excel. | Rasa aman meningkat; komitmen pukul 20.30 WIB (`AI006`). | Bagi dua 50-50 *sheet 2* + penanda hijau (`U009`); konfirmasi Rian & berkas hanya klaim simulasi. |
+| **Sesi 3a** (Budi K3-02) | Ragu biaya tak terduga & risiko gangguan prosedur. | Penghargaan ketertiban, asumsi biaya flat, cadangan WA Web manual. | Percaya dengan syarat cadangan; sepakat *pilot* Jumat (`AI006`). | Pengecualian pesanan khusus & *Checklist 3 Kriteria* (`U008`–`U009`); *overclaim* 100% dikoreksi. |
+| **Sesi 3b** (Dimas K3-04) | Skeptis klaim AI; protektif terhadap otonomi staf. | Validasi nalar kritis, akurasi berbatas (92%/8%), *Human-in-the-Loop*. | Rasa dihormati tinggi; sepakat *benchmark* 7 hari (`AI006`). | *Threshold* 85%, *Label Merah*, & *slider* mandiri (`U008`–`U009`); metrik bersifat asumsi simulasi. |
 
 ---
 
-## Penilaian enam dimensi dan Rekap Nilai
+## Audit mandiri: batas bukti, validasi profil, dan fasilitasi lintas sesi
 
-Penilaian performa komunikasi didasarkan pada 6 dimensi kualitatif KIPP (skala 1–4):
-1. **Tujuan dan Konteks:** Kejelasan sasaran SMART, batas tanggung jawab, dan kondisi awal.
-2. **Persepsi & Validasi Profil:** Pengenalan preferensi MBTI target dan pengungkapan kebutuhan riil.
-3. **Pemilihan & Urutan Repertoar:** Keselarasan strategi komunikasi dengan gaya pemrosesan target.
-4. **Eksekusi Jelas, Peduli, & Konsisten:** Kejelasan pesan, empati personal, dan kepatuhan janji.
-5. **Evaluasi & Adaptasi:** Kemampuan membaca keluhan baru dan menyesuaikan rencana pada uji ulang.
-6. **Refleksi & Lesson Learned:** Kedalaman analisis PASK/SWOT dan pemaknaan relasional pasca-sesi.
+Sebagai bentuk evaluasi kritis pasca-sesi terhadap seluruh paket UTS, terdapat empat batasan metodologis dan teknis yang dicatat secara transparan di setiap laporan:
 
-### Rekap nilai komponen UTS
+1. **Simulasi Verbal vs. Bukti Dunia Nyata:** Seluruh kesepakatan waktu, berkas contoh, *mock server*, templat Excel, dokumen 2 halaman, dan *dashboard slider* terjadi dalam percakapan teks simulasi. Perubahan sikap tokoh (Fajar, Elsa, Budi, Dimas) adalah respons peran chatbot dan tidak mewakili uji coba lapangan maupun pengukuran prosodi/nonverbal.
+2. **Koreksi atas Janji dan Asumsi Teknis (*Overpromise*):** Pada beberapa giliran simulasi muncul jaminan absolut atau klaim yang melampaui batas uji percakapan—seperti *"fail-safe 100%"* (`Sesi 3a, U005`), *"siaga jam berapa pun dalam 5 menit"* (`Sesi 2a, U006`), alamat `localhost/mock` tanpa konfigurasi jaringan (`Sesi 2a, U008`), penyajian angka *benchmark* sebelum menggali *baseline* mitra (`Sesi 3b, U003`), serta pembaruan *dashboard* instan (`Sesi 3b, U010`). Seluruhnya telah diaudit dan dikoreksi pada Bagian D masing-masing laporan.
+3. **Kedudukan Preferensi MBTI dan Larangan Pelabelan Prematur:** Kode preferensi (`ISTJ`, `ESTP`, `ISFJ`, `INTJ`) yang tercantum pada bagian Identitas adalah parameter perancangan tokoh fiktif, bukan diagnosis psikologis. Pada `Sesi 2a`, `Sesi 2b`, `Sesi 3a`, dan `Sesi 3b`, label tipe dan rumusan kebutuhan awal sempat dituliskan pada `U002`/`U007` sebelum pengungkapan resmi oleh simulator pada akhir sesi, sehingga bagian tersebut tidak diklaim sebagai hasil inferensi perilaku murni dari transkrip.
+4. **Keterbatasan Fasilitasi Lintas Sesi:** Simulator dalam beberapa sesi menyetujui klaim peserta tanpa meminta bukti artefak (`Sesi 2a`–`3b`), sempat menyebut karakter tokoh Budi lebih awal pada `Sesi 1 (AI014)`, dan menampilkan konfirmasi penutup tanpa giliran balasan peserta pada `Sesi 2a (AI012)`. Kontribusi fasilitasi ini dicatat secara eksplisit untuk bahan moderasi dosen.
 
-Nilai Akhir UTS = (0,10 × Makalah) + 0,18 × (Sesi 1 + Sesi 2a + Sesi 2b + Sesi 3a + Sesi 3b)
-= (0,10 × 100) + 0,18 × (92 + 92 + 92 + 100 + 100)
-= 10 + 0,18 × (476)
-= 10 + 85,68 = 95,68 (dibulatkan menjadi 96/100)
+---
 
+## Penilaian enam dimensi dan rekap nilai
 
-| Komponen Penugasan | Bobot | Self-Assessment /100 | Usulan AI /100 | Nilai Resmi Dosen /100 | Status Bukti |
-|---|---:|---|---|---|---|
-| **Makalah Pra-UTS** | 10% | 100 | 100 | — | Lengkap (`paper.qmd`) |
-| **Sesi 1 (Kasus 1)** | 18% | 92 | 92 | — | Lengkap (`hasil_1_18225061.qmd`) |
-| **Sesi 2a (Kasus 2)** | 18% | 92 | 92 | — | Lengkap (`hasil_2a_18225061.qmd`) |
-| **Sesi 2b (Kasus 2)** | 18% | 92 | 92 | — | Lengkap (`hasil_2b_18225061.qmd`) |
-| **Sesi 3a (Kasus 3)** | 18% | 100 | 100 | — | Lengkap (`hasil_3a_18225061.qmd`) |
-| **Sesi 3b (Kasus 3)** | 18% | 100 | 100 | — | Lengkap (`hasil_3b_18225061.qmd`) |
+Penilaian performa simulasi merujuk pada 6 dimensi kualitatif KIPP (skala 1–4):
+1. **Tujuan dan Konteks:** Kejelasan sasaran SMART, indikator keberhasilan, dan batas tanggung jawab.
+2. **Persepsi & Validasi Profil:** Ketepatan menggali hambatan serta memvalidasi status/kebutuhan target melalui pertanyaan terbuka tanpa pelabelan dini.
+3. **Pemilihan & Urutan Repertoar:** Keselarasan urutan strategi komunikasi dengan kebutuhan dan gaya pemrosesan target.
+4. **Eksekusi Jelas, Peduli, & Konsisten:** Kejelasan bahasa, empati personal, penghormatan pilihan, dan kepatuhan janji (bebas *overclaim*).
+5. **Evaluasi & Adaptasi:** Kemampuan membaca kendala baru pada uji ulang dan menyesuaikan rencana secara relevan dan realistis.
+6. **Refleksi & Lesson Learned:** Kedalaman refleksi PASK/SWOT, pembelajaran relasional, audit kelemahan mandiri, perubahan ASK diri, serta batas transfer.
 
-**Nilai Akhir UTS (Self-Assessment):** **95,68 / 100** (Siap direview dan dimoderasi oleh Dosen Pengampu).
+### Rekap komponen nilai UTS
+
+Sesuai pedoman bobot komponen UTS:
+
+$$\text{Nilai Akhir UTS} = 0{,}10 \times M + 0{,}18 \times (S_1 + S_{2a} + S_{2b} + S_{3a} + S_{3b})$$
+
+Seluruh skor numerik pada tabel berikut berstatus **BT (Belum Ditetapkan secara resmi)** hingga proses moderasi dosen dan penilaian makalah pra-UTS (`M`) selesai dilakukan. Skor evaluasi mandiri pada kolom **Nilai Hasil Revisi Kritis** telah disesuaikan secara objektif berdasarkan temuan audit kelemahan pada tiap sesi:
+
+| Komponen Penugasan | Bobot | Skor Rubrik Revisi | Nilai Hasil Revisi Kritis (/100) | Kontribusi Terbobot | Status Bukti |
+|---|---:|---:|---:|---:|---|
+| **Makalah Pra-UTS** | 10% | — | — | — | Lengkap (`paper.qmd`; menunggu nilai dosen) |
+| **Sesi 1 (Kasus 1)** | 18% | 20 / 24 | 83,33 | 15,00 | Lengkap (`hasil_1_18225061.qmd`; selaras) |
+| **Sesi 2a (Kasus 2)** | 18% | 21 / 24 | 87,50 | 15,75 | Lengkap (`hasil_2a_18225061.qmd`; selaras) |
+| **Sesi 2b (Kasus 2)** | 18% | 22 / 24 | 91,67 | 16,50 | Lengkap (`hasil_2b_18225061.qmd`; selaras) |
+| **Sesi 3a (Kasus 3)** | 18% | 20 / 24 | 83,33 | 15,00 | Lengkap (`hasil_3a_18225061.qmd`; selaras) |
+| **Sesi 3b (Kasus 3)** | 18% | 22 / 24 | 91,67 | 16,50 | Lengkap (`hasil_3b_18225061.qmd`; selaras) |
+| **Subtotal 5 Sesi Simulasi** | **90%** | **105 / 120** | **Rata-rata: 87,50** | **78,75** | **Siap digabung dengan nilai `paper.qmd`** |
+| **Total Akhir UTS** | **100%** | — | — | **Belum dihitung** | **Menunggu nilai makalah & moderasi dosen** |

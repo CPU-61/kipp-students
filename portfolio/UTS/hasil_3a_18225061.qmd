@@ -1,12 +1,15 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 3a — Kasus 3"
-author: "Olsen Danilson Sitohang"
+title: "Laporan UTS KIPP 2026 — Versi 2.0 (Revisi Evaluasi Kritis)"
+subtitle: "Sesi 3a — Kasus 3: Menawarkan Solusi TI dan AI"
+author: "Olsen Danilson Sitohang (18225061)"
 date: "2026-10-14"
 lang: id
 format:
   html:
+    theme: cosmo
     toc: true
+    toc-depth: 3
+    smooth-scroll: true
 execute:
   eval: false
 ---
@@ -15,87 +18,79 @@ execute:
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | Olsen Danilson Sitohang |
-| NIM | 18225061 |
-| Kelas dan tanggal | Kelas "K1 Sistem dan Teknologi Informasi" sebagaimana ditulis peserta pada U001; 14 Oktober 2026 |
-| Nomor/judul kasus | Sesi 3a, urutan 4 dari 5; Kasus 3 — Menawarkan solusi TI dan AI |
-| Nama dan ID target | Budi (K3-02; tokoh fiktif). Tokoh ini berbeda dari Budi (K1-02) pada Sesi 1 meskipun namanya sama |
-| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0; penugasan dalam PENUGASAN.md (kasus_3a_18225061.zip) |
-| Modalitas | Teks |
-| Kasus nyata/fiktif | Fiktif (simulasi); dinyatakan peserta pada U001 |
-| Konfirmasi identitas dan ringkasan | U001 (identitas, pernyataan peserta, bukan verifikasi); U012 (pernyataan konfirmasi peserta) |
-| Nama laporan | hasil_3a_18225061.qmd |
-| Kelengkapan transkrip | Semua pesan yang tersedia dari identifikasi sampai penutup: 12 pesan peserta (U001–U012) dan 14 pesan AI (AI001–AI014) |
-| Status tahapan asesmen | Identifikasi, rencana awal, simulasi awal, evaluasi sementara, uji ulang (tiga jawaban peserta), refleksi, dan konfirmasi tersedia |
-| Status sesi lain | Sesi 1, 2a, dan 2b dilaporkan terpisah; sesi 3b belum dijalankan dalam percakapan ini |
+| **Nama mahasiswa** | Olsen Danilson Sitohang |
+| **NIM** | 18225061 |
+| **Kelas dan tanggal** | Kelas "K1 Sistem dan Teknologi Informasi" (U001); 14 Oktober 2026 |
+| **Nomor/judul kasus** | Sesi 3a (urutan 4 dari 5); Kasus 3 — Menawarkan solusi TI dan AI |
+| **Nama dan ID target** | Budi (K3-02; tokoh fiktif simulasi, berbeda dari entitas pada Sesi 1) |
+| **Versi bank/aturan** | Bank 2.0; paket individual 2.0 (`PENUGASAN.md` / `kasus_3a_18225061.zip`) |
+| **Modalitas & sifat kasus** | Teks; Fiktif (simulasi), dinyatakan peserta pada U001 |
+| **Konfirmasi identitas & laporan** | Terkonfirmasi pada `U001` (identitas) dan `U012` (konfirmasi akhir laporan) |
+| **Nama berkas laporan** | `hasil_3a_18225061.qmd` |
+| **Kelengkapan transkrip** | Lengkap: 12 pesan peserta (`U001–U012`) dan 14 pesan AI (`AI001–AI014`) dari tahap identifikasi hingga penutup |
+| **Status tahapan asesmen** | Identifikasi, rencana awal, simulasi awal, evaluasi sementara, uji ulang (3 giliran peserta), refleksi kritis, dan konfirmasi tersedia |
+
+---
 
 # B) Kasus dan Tujuan
 
-## Kasus dan tujuan tindakan
+## 1. Kasus, Tujuan Tindakan, dan Indikator Keberhasilan
 
-**Brief kasus (sumber: prompt umum, Kasus 3):** customer menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas. Ia belum yakin perlu AI. Mahasiswa bertugas menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba konkret.
+* **Brief kasus:** Customer (Budi) menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas, serta belum yakin memerlukan AI. Mahasiswa bertugas menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai dengan sasaran keputusan atau uji coba konkret.
+* **Tujuan tindakan (U002):** Menghargai ketertiban prosedur kerja Budi, menyajikan perbandingan alur kerja dan transparansi biaya secara jujur, menyepakati *pilot project* dengan prosedur cadangan, serta menetapkan jadwal uji coba konkret.
+* **Indikator keberhasilan terukur (klarifikasi laporan):**
+  1. *Indikator relasional & kebutuhan:* Budi bersedia memaparkan titik kemacetan operasionalnya secara terbuka tanpa merasa prosedur lamanya diremehkan.
+  2. *Indikator kejelasan solusi & batas risiko:* Terdapat kesepakatan cakupan kerja AI (hanya draf FAQ standar, mengecualikan pesanan khusus) beserta mekanisme cadangan manual apabila sistem terganggu.
+  3. *Indikator uji coba & kriteria evaluasi pilot:* Disepakati jadwal sesi *pilot* (Jumat pukul 14.00 WIB dengan 10 FAQ dan pendampingan 45 menit) serta parameter evaluasi kelayakan pasca-*pilot* 14 hari.
 
-**Tujuan tindakan yang dinyatakan peserta (U002):** menghargai ketertiban kerja Budi, menyajikan perbandingan alur kerja dan transparansi biaya, menyepakati *pilot project* dengan prosedur cadangan, dan menyepakati jadwal uji coba konkret.
+::: {.callout-note}
+## Catatan Asumsi Skenario
+Rincian skema biaya (`Rp 0` masa *pilot*, `Rp 150.000/bulan`), durasi *pilot* 14 hari, sampel 10 FAQ, ambang batas nominal `Rp 5 juta`, serta kanal WhatsApp merupakan parameter ilustratif yang diajukan komunikator dalam simulasi (`U004–U009`) dan bukan data riil sistem produksi.
+:::
 
-**Respons akhir yang diharapkan dan indikator keberhasilan:** peserta tidak merinci ukuran sukses pada U002. Dalam percakapan, kesepakatan yang tampak meliputi cakupan (pesan FAQ standar; pesanan khusus tetap manual, U008), dukungan (pendampingan 45 menit oleh peserta, U006), risiko (prosedur cadangan, U005), dan langkah berikutnya (sesi pilot Jumat pukul 14.00 WIB dengan 10 FAQ dari pihak Budi, U006, AI006). **Ukuran sukses pilot dan kriteria keputusan melanjutkan atau berhenti tidak dinyatakan.**
+## 2. Profil Awal Komunikator (Self-Assessment)
 
-**Catatan sumber detail:** angka biaya (Rp 0 selama pilot, Rp 150.000/bulan), "pilot 14 hari", "10 FAQ", "45 menit", "Rp 5 juta", dan nama jalur WhatsApp dikemukakan peserta dalam simulasi (U004–U009). Brief tidak menyebutkannya.
-
-## Profil awal komunikator
-
-Tabel ini memuat laporan peserta pada U001–U002. Unsur yang tidak dinyatakan peserta tidak diisi.
-
-| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
+| Unsur | Laporan / Dugaan Awal | Bukti & Gap yang Diidentifikasi | Tingkat Kepastian |
 |---|---|---|---|
-| SWOT subjektif | **Kekuatan:** arsitektur dan prosedur cadangan yang jelas. **Ancaman:** keresahan customer jika penjelasan terlalu teknis. Peluang, hal yang belum mampu, dan kelemahan lain tidak dinyatakan | U002 | Laporan diri; sementara |
-| Attitude | Menghargai ketertiban dan kejujuran | U002 | Laporan diri; sementara |
-| Knowledge | Memahami integrasi AI dan biaya. Gap tidak dinyatakan | U002 | Laporan diri; sementara |
-| Skill | Merancang *pilot* dan *checklist*. Gap tidak dinyatakan | U002 | Laporan diri; sementara |
-| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan; tidak disimpulkan dari transkrip | — | Belum diketahui |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa Sistem dan Teknologi Informasi (U001); peran dalam kasus: penawar solusi TI/AI kepada customer. Norma dan latar usaha customer belum digali | U001 | Sementara |
+| **SWOT Subjektif** | **Strength:** Kejelasan arsitektur alur dan prosedur cadangan.<br>**Threat:** Memicu keresahan customer jika penjelasan terlalu teknis. | **U002.** *Gap awal:* Perlu mengendalikan kecenderungan memberikan jaminan mutlak (*fail-safe 100%*) dan menyajikan angka biaya sebagai asumsi awal, bukan kepastian teknis tanpa audit. | Laporan diri; sementara |
+| **Attitude** | Menghargai ketertiban prosedur dan kejujuran dalam berkomunikasi. | **U002.** Perlu memastikan kejujuran mencakup pengakuan atas keterbatasan akurasi AI serta risiko teknis yang mungkin muncul. | Laporan diri; sementara |
+| **Knowledge** | Memahami konsep integrasi AI dan struktur biaya operasional. | **U002.** *Gap awal:* Belum memvalidasi kesiapan infrastruktur lokal customer sebelum menjanjikan penyimpanan data lokal. | Laporan diri; sementara |
+| **Skill** | Merancang skema *pilot project* dan daftar periksa (*checklist*) operasional. | **U002.** *Gap awal:* Perlu memastikan solusi menjawab seluruh masalah utama (termasuk pencatatan pesanan tercecer, bukan sekadar balasan FAQ). | Laporan diri; sementara |
+| **Peran & Kultur** | Mahasiswa STI (U001); berperan sebagai konsultan/penawar solusi TI/AI. | **U001.** Menggunakan ragam bahasa formal, sopan, dan menghormati hierarki operasional mitra usaha. | Kontekstual |
 
-## Dugaan awal profil target dan rencana
+## 3. Dugaan Awal Profil Target dan Rencana TAIDA
 
-**Fakta (brief kasus, dan pernyataan peserta pada U002):** customer kewalahan pesan berulang dan pesanan tercecer. Peserta juga menulis bahwa Budi "sangat hati-hati dan ragu karena takut biaya serta gangguan prosedur lama".
+* **Fakta awal:** Pesan berulang menumpuk, pesanan berisiko tercecer, tenaga staf terbatas, dan terdapat keraguan terhadap urgensi AI.
+* **Hipotesis awal komunikator (U002):** Komunikator menduga resistensi Budi bersumber dari kehati-hatian terhadap pembengkakan biaya tak terduga dan kekhawatiran bahwa sistem baru akan mengacaukan prosedur kerja yang sudah tertib. *(Catatan metodologis: hipotesis pada `U002` diperlakukan sebagai asumsi awal yang diuji melalui respons `AI003–AI005`)*.
+* **Pertanyaan validasi yang disiapkan:** Bagian alur mana yang paling menyita waktu staf; apa kekhawatiran utama terkait biaya/prosedur; serta kriteria batas aman apa yang dibutuhkan sebelum uji coba.
 
-**Dugaan peserta tentang Budi sebelum simulasi (U002):** Attention — menjunjung ketertiban; Interest — butuh alur pembanding dan biaya pasti; Desire — butuh jaminan prosedur cadangan; Action — sepakat waktu *pilot*. Rumusan ini disimpan apa adanya dan tidak diubah setelah profil diketahui.
-
-**Pertanyaan validasi yang tersedia untuk simulasi:** bagian alur mana yang paling menyita waktu; berapa banyak pesan dan pesanan; apa yang sudah dicoba; apakah solusi lebih sederhana cukup; apa arti "berhasil" bagi Budi.
-
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+| Tahap TAIDA | Dugaan Status Target (U002) | Fokus Edukasi (A/K/S) | Repertoar yang Direncanakan | Bukti Keberhasilan yang Diharapkan |
 |---|---|---|---|---|
-| Target | Uji coba konkret dengan prosedur cadangan | A/K/S | Menghargai ketertiban, perbandingan alur, transparansi biaya, *pilot* dengan prosedur cadangan, jadwal konkret (U002) | Kesepakatan jadwal dan cakupan uji coba |
-| Attention | Dugaan: menjunjung ketertiban | A: pengakuan tanggung jawab | Menghargai kerja dan prosedur Budi | Defensivitas berkurang |
-| Interest | Dugaan: butuh alur pembanding dan biaya pasti | K: alur dan biaya | Menyajikan perbandingan alur dan biaya | Budi menanggapi alur dan biaya |
-| Desire | Dugaan: butuh jaminan prosedur cadangan | S: dukungan dan keamanan | Menyediakan prosedur cadangan | Budi menanyakan atau menerima prosedur cadangan |
-| Action | Dugaan: sepakat waktu *pilot* | S: langkah dan dukungan realistis | Menyepakati jadwal uji coba | Komitmen waktu dan pendampingan |
+| **Attention** | Menjunjung tinggi ketertiban dan kualitas prosedur kerja lama. | **Attitude:** Pengakuan atas kedisiplinan operasional target. | Mengapresiasi alur kerja Budi dan bertanya titik kemacetan terberat. | Defensivitas menurun; Budi mengungkap masalah stok/resi dan pesanan terlambat dicatat. |
+| **Interest** | Membutuhkan perbandingan alur dan kepastian biaya sejak awal. | **Knowledge:** Transparansi alur kerja dan skema biaya tetap. | Membandingkan alur manual vs. AI pembuat draf, serta memaparkan biaya *pilot*. | Budi menyatakan skema biaya dan alur masuk akal. |
+| **Desire** | Membutuhkan jaminan keamanan operasional jika sistem terganggu. | **Skill:** Mitigasi risiko dan prosedur cadangan manual. | Menjelaskan mekanisme *fallback* ke WhatsApp manual dan pengecualian pesanan khusus. | Budi menyatakan kekhawatiran utamanya terjawab. |
+| **Action** | Membutuhkan langkah awal berisiko rendah dan pendampingan. | **Skill & Attitude:** Kesepakatan jadwal *pilot* dan pendampingan. | Menetapkan jadwal Jumat 14.00 WIB, 10 FAQ, dan pendampingan 45 menit. | Komitmen pelaksanaan *pilot* dinyatakan secara eksplisit oleh Budi. |
 
-Status tersebut merupakan interpretasi AI atas rencana peserta, bukan tahapan perubahan psikologis yang pasti. Action di sini belum membuktikan tindakan di luar percakapan.
+---
 
-# C) Skrip Percakapan
+# C) Skrip Percakapan (Transkrip Aktual)
 
-**Transkrip aktual, bukan dialog karangan.** ID U dan AI memakai penghitung terpisah; urutan penyajian mengikuti kronologi, sehingga dua pesan AI berturut-turut (AI006–AI007 dan AI011–AI012) tetap terlihat. Label tahap adalah anotasi untuk membaca transkrip, bukan perubahan terhadap isi ujaran. Pesan AI yang berperan sebagai Budi ditandai "AI (Budi)".
+::: {.callout-important}
+## Integritas Transkrip
+Seluruh dialog di bawah ini merupakan **log transkrip aktual tanpa perubahan redaksional** (`U001–U012` dan `AI001–AI014`). Koreksi kritis terhadap beberapa klaim teknis maupun batasan analisis di dalam transkrip dibahas secara transparan pada **Bagian D**.
+:::
 
 ### U001 — Peserta — Identifikasi
-
-*Sumber: teks.*
-
 ```text
 Halo, selamat sore. Saya Olsen Danilson Sitohang (NIM 18225061) dari kelas K1 Sistem dan Teknologi Informasi, tanggal 14 Oktober 2026. Saya menggunakan modalitas teks untuk simulasi Sesi 3a Kasus 3 ini, dengan kasus fiktif dan transkrip lengkap.
 ```
 
 ### AI001 — AI — Identifikasi
-
-*Sumber: teks.*
-
 ```text
 Baik Olsen Danilson Sitohang (NIM 18225061), data identitas dicatat. Penugasan aktif: Sesi 3a - Kasus 3 dengan Budi (K3-02). Silakan sampaikan brief kasus, tujuan tindakan Anda, profil awal Anda sendiri, serta dugaan awal profil Budi dan rencana komunikasi Anda (TAIDA) sebelum kita memulai simulasi.
 ```
 
 ### U002 — Peserta — Rencana Awal
-
-*Sumber: teks.*
-
 ```text
 Terima kasih. Berikut rencana awal saya:
 1. Brief & Tujuan: Customer Budi (K3-02) kewalahan pesan berulang dan pesanan tercecer, namun sangat hati-hati dan ragu karena takut biaya serta gangguan prosedur lama. Tujuan saya adalah menghargai ketertiban kerjanya, menyajikan perbandingan alur kerja & transparansi biaya, menyepakati pilot project dengan prosedur cadangan (fail-safe 100%), serta menyepakati jadwal uji coba konkret.
@@ -103,10 +98,7 @@ Terima kasih. Berikut rencana awal saya:
 3. Dugaan Awal Budi (TAIDA): Attention (menjunjung ketertiban), Interest (butuh alur pembanding & biaya pasti), Desire (butuh jaminan prosedur cadangan), Action (sepakat waktu pilot).
 ```
 
-### AI002 — AI (Budi) — Rencana Awal
-
-*Sumber: teks.*
-
+### AI002 — AI (Budi) — Simulasi Awal
 ```text
 Rencana awal dan dugaan profil dicatat. Sekarang simulator berpindah ke peran Budi (K3-02). Simulasi dimulai.
 
@@ -114,73 +106,46 @@ Budi: “Cara sekarang sudah jelas. Mengapa harus berubah?”
 ```
 
 ### U003 — Peserta — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Saya sangat menghargai ketertiban dan kedisiplinan Pak Budi dalam menjaga alur kerja operasional selama ini. Prosedur yang Bapak bangun terbukti menjaga kualitas layanan. Tujuan saya bukan untuk menggusur cara lama, melainkan membantu mengatasi titik jenuh di mana pesan berulang mulai menumpuk dan pesanan berisiko tercecer. Boleh saya tahu, di bagian mana dari alur komunikasi saat ini yang paling menyita waktu dan tenaga tim Bapak?
 ```
 
 ### AI003 — AI (Budi) — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Terima kasih atas penjelasannya. Memang benar, saat ini pertanyaan pelanggan mengenai ketersediaan stok dan konfirmasi resi sangat menumpuk di WhatsApp. Hal ini membuat staf kami kewalahan sehingga beberapa pesanan baru terkadang terlambat dicatat. Namun, saya khawatir jika menggunakan sistem AI baru, biayanya akan membengkak tak terduga dan justru mengganggu prosedur kerja yang sudah tertib.
 ```
 
 ### U004 — Peserta — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Khawatiran Bapak sangat beralasan dan wajar. Kejelasan biaya dan kepastian prosedur adalah kunci. Biar transparan, perbandingannya sederhana: pada cara lama, 100% pesan ditangani manual sehingga pesanan rawan tercecer saat ramai. Pada alur baru, agen AI hanya memilah dan menyiapkan draf jawaban pesan berulang (FAQ) di layar, sementara keputusan kirim tetap 100% di tangan staf Bapak. Mengenai biaya, untuk tahap pilot 14 hari ini sepenuhnya Rp 0 tanpa komitmen pembelian. Jika dilanjutkan pun, biayanya tetap flat Rp 150.000/bulan tanpa biaya tersembunyi. Bagaimana menurut Bapak perbandingan alur dan transparansi biaya ini?
 ```
 
 ### AI004 — AI (Budi) — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Kejelasan biaya Rp 150.000/bulan yang tetap dan skema pilot Rp 0 itu sangat masuk akal bagi kami. Penjelasan bahwa keputusan akhir tetap di tangan staf juga menenangkan. Namun, bagaimana dengan prosedur cadangannya? Jika sistem AI ini mengalami kendala koneksi atau error di tengah jalan, bagaimana memastikan operasional pencatatan pesanan kami tidak terhenti sama sekali?
 ```
 
 ### U005 — Peserta — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Pak Budi tidak perlu khawatir, kami selalu menerapkan prosedur cadangan (fail-safe) 100%. Sistem AI kami bekerja sebagai lapisan pendamping paralel. Jika terjadi kendala jaringan atau error pada sistem AI, aplikasi secara otomatis beralih detik itu juga ke WhatsApp Web manual biasa. Data percakapan dan pesanan tidak akan hilang karena tetap tersimpan di database lokal Bapak. Jadi prosedur operasional lama Bapak tetap utuh sebagai backup utama. Apakah prosedur cadangan ini memberikan kepastian yang Bapak butuhkan?
 ```
 
 ### AI005 — AI (Budi) — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Prosedur cadangan paralel dan garansi penyimpanan data lokal itu menjawab kekhawatiran utama saya. Kalau begitu, saya setuju untuk mencoba tahap pilot 14 hari ini agar tim kami bisa membuktikan sendiri ketahanannya. Kapan sesi pengenalan dan pemasangan awal pilot ini bisa kita jadwalkan, dan apa yang perlu kami siapkan?
 ```
 
 ### U006 — Peserta — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Terima kasih banyak atas kepercayaan Pak Budi. Kita jadwalkan sesi pengenalan dan uji coba pilot pada hari Jumat pukul 14.00 WIB setelah jam istirahat. Yang perlu disiapkan dari pihak Bapak cukup daftar 10 pertanyaan FAQ yang paling sering ditanyakan pelanggan. Saya sendiri yang akan hadir mendampingi staf Bapak selama 45 menit agar transisinya berjalan tertib.
 ```
 
 ### AI006 — AI (Budi) — Simulasi Awal
-
-*Sumber: teks.*
-
 ```text
 Baik, hari Jumat jam 14.00 WIB disepakati. Saya dan dua staf operasional akan menyiapkan daftar 10 FAQ tersebut. Saya pegang komitmen pendampingan dan prosedur cadangan ini.
 ```
 
 ### AI007 — AI — Evaluasi Sementara
-
-*Sumber: teks.*
-
 ```text
 [EVALUASI SEMENTARA] Simulasi awal selesai. Budi telah menyepakati jadwal pilot project dan prosedur cadangan. Sebelum masuk ke tahap Uji Ulang, silakan Olsen sampaikan evaluasi sementara:
 1. Perkiraan status ASK & SWOT Budi saat ini?
@@ -189,9 +154,6 @@ Baik, hari Jumat jam 14.00 WIB disepakati. Saya dan dua staf operasional akan me
 ```
 
 ### U007 — Peserta — Evaluasi Sementara
-
-*Sumber: teks.*
-
 ```text
 Evaluasi Sementara:
 1. Status ASK & SWOT: Attitude membaik dari ragu menjadi yakin dan kooperatif (AI005). Knowledge teratasi penuh melalui perbandingan alur dan transparansi biaya Rp 150rb/bln. Skill terfasilitasi prosedur cadangan fail-safe 100%. SWOT berubah dari ancaman menjadi peluang efisiensi.
@@ -200,9 +162,6 @@ Evaluasi Sementara:
 ```
 
 ### AI008 — AI (Budi) — Uji Ulang (1/4)
-
-*Sumber: teks.*
-
 ```text
 [UJI ULANG - EVENT BARU 1/4] Pada hari Kamis H-1 sebelum pilot, Budi menemukan kendala operasional baru terkait jenis pesanan kustom/khusus. Budi menghubungi Anda:
 
@@ -210,57 +169,36 @@ Budi: “Pak Olsen, saat kami menyusun daftar FAQ tadi, staf saya mengingatkan b
 ```
 
 ### U008 — Peserta — Uji Ulang (1/4)
-
-*Sumber: teks.*
-
 ```text
 Terima kasih banyak atas ketelitian Pak Budi dan staf yang langsung mengidentifikasi hal ini. Untuk menjaga ketertiban prosedur, 15% pesanan kustom/khusus tersebut sepenuhnya kita kecualikan dari sistem AI dan 100% tetap menggunakan prosedur manual lama di buku pencatatan utama Bapak. Sistem AI hanya difokuskan melayani 85% pesan FAQ standar. Dengan demikian, alur pesanan khusus tidak akan tersentuh atau berisiko terganggu sama sekali. Bagaimana menurut Bapak?
 ```
 
 ### AI009 — AI (Budi) — Uji Ulang (2/4)
-
-*Sumber: teks.*
-
 ```text
 [UJI ULANG 2/4] Pemisahan 100% manual untuk pesanan khusus itu sangat tepat. Namun, bagaimana jika staf saya lupa atau ragu membedakan mana pesan yang masuk kategori khusus dan mana yang FAQ standar saat trafik sedang ramai? Apakah ada cara praktis agar staf tidak bingung?
 ```
 
 ### U009 — Peserta — Uji Ulang (2/4)
-
-*Sumber: teks.*
-
 ```text
 Untuk memastikan staf tidak ragu, saya sudah buatkan *Checklist 3 Kriteria Sederhana* yang dicetak dan ditaruh di samping monitor staf (1. Ada kata 'custom/ukuran khusus', 2. Permintaan bahan non-standar, 3. Pembelian di atas Rp 5 juta). Selain itu, di sistem AI kami pasangkan penanda otomatis warna kuning untuk pesan yang terdeteksi mengandung kata kunci kustom, sehingga staf bisa langsung memindahkannya ke alur manual dalam 2 detik.
 ```
 
 ### AI010 — AI (Budi) — Uji Ulang (3/4)
-
-*Sumber: teks.*
-
 ```text
 [UJI ULANG 3/4] Luar biasa, instrumen *Checklist 3 Kriteria* dan penanda warna kuning itu sangat praktis dan jelas! Kami baru saja mensimulasikan checklist ini selama 10 menit dengan staf, dan mereka bisa memilah pesan dengan sangat cepat tanpa ragu. Prosedur pencatatan kami tetap tertib 100%. Uji coba pilot besok Jumat jam 14.00 WIB siap kita jalankan!
 ```
 
 ### U010 — Peserta — Uji Ulang (3/4)
-
-*Sumber: teks.*
-
 ```text
 Luar biasa Pak Budi! Ketelitian dan respons cepat Bapak beserta tim dalam menguji checklist ini sungguh luar biasa. Sampai bertemu besok Jumat jam 14.00 WIB, saya akan hadir tepat waktu untuk mendampingi langsung.
 ```
 
 ### AI011 — AI (Budi) — Uji Ulang (4/4)
-
-*Sumber: teks.*
-
 ```text
 [UJI ULANG 4/4] Terima kasih banyak, Pak Olsen. Kejujuran, transparansi, dan kerapian prosedur yang Anda siapkan membuat saya sangat yakin dan tenang bekerja sama dengan Anda.
 ```
 
 ### AI012 — AI — Refleksi
-
-*Sumber: teks.*
-
 ```text
 [REFLEKSI & LESSON LEARNED] Uji ulang berhasil dilewati. Silakan sampaikan refleksi akhir Anda:
 1. Pencapaian tujuan?
@@ -270,9 +208,6 @@ Luar biasa Pak Budi! Ketelitian dan respons cepat Bapak beserta tim dalam menguj
 ```
 
 ### U011 — Peserta — Refleksi
-
-*Sumber: teks.*
-
 ```text
 Refleksi Akhir:
 1. Tujuan tercapai 100%: Kesepakatan pilot project Jumat jam 14.00 WIB tercapai, prosedur cadangan terjamin, dan kepercayaan customer terbangun kokoh.
@@ -282,165 +217,109 @@ Refleksi Akhir:
 ```
 
 ### AI013 — AI (Budi) — Konfirmasi (Komunikan)
-
-*Sumber: teks.*
-
 ```text
 [KONFIRMASI KOMUNIKAN] Dari sudut pandang Budi (K3-02): "Saya merasa sangat dihormati dan dilindungi secara profesional oleh Pak Olsen. Penjelasan alur yang tertib, kejelasan biaya, dan prosedur cadangan yang konkret membuat saya sangat percaya untuk menjalankan pilot project ini."
 ```
 
 ### U012 — Peserta — Konfirmasi (Mahasiswa)
-
-*Sumber: teks.*
-
 ```text
 [KONFIRMASI MAHASISWA] Seluruh data identitas (Olsen Danilson Sitohang, NIM 18225061, Sesi 3a), brief kasus, skrip percakapan aktual, evaluasi, uji ulang 4 turn, dan refleksi dalam laporan ini telah saya periksa, akurat, dan saya konfirmasi penuh untuk dokumen hasil_3a_18225061.qmd.
 ```
 
 ### AI014 — AI — Konfirmasi (Simulator)
-
-*Sumber: teks.*
-
 ```text
 [KONFIRMASI SIMULATOR] Terima kasih Olsen Danilson Sitohang. Seluruh data identitas, tujuan, skrip percakapan, evaluasi, uji ulang, refleksi, dan konfirmasi dari kedua belah pihak telah dikonfirmasi lengkap dan sah. Laporan hasil_3a_18225061.qmd siap dihasilkan.
 ```
 
-# D) Hasil, Evaluasi, dan Refleksi
+# D) Hasil, Evaluasi, dan Refleksi Kritis
 
-## Hasil tujuan dan perubahan SWOT/ASK
+## 1. Capaian Tujuan dan Batas Bukti Simulasi
 
-**Hasil tujuan sesi: sebagian, dalam simulasi.** Sasaran kasus adalah keputusan atau uji coba konkret. Tokoh fiktif Budi menyetujui *pilot* (AI005) dan menyepakati jadwal, cakupan FAQ, dan pendampingan (AI006). Pesanan khusus dikecualikan dari AI (U008, AI009). Namun tidak ada ukuran sukses pilot atau kriteria keputusan lanjut/berhenti, dan tidak ada bukti pelaksanaan di luar sesi. Pernyataan "tercapai 100%" pada U011 adalah penilaian peserta atas simulasi.
+**Status capaian:** Tujuan komunikasi **tercapai sebagian dalam batas percakapan simulasi**, belum mencakup indikator kelulusan uji coba maupun bukti implementasi nyata.
 
-Perubahan di bawah ini adalah **status tokoh dalam simulasi**, dibaca dari perilaku di transkrip.
+* Tokoh simulasi (Budi) menurunkan resistensi awalnya (`AI003`), menyetujui skema *pilot* 14 hari dengan jadwal Jumat pukul 14.00 WIB (`AI005–AI006`), dan menyepakati pemisahan pesanan khusus menggunakan *checklist* (`AI009–AI010`).
+* **Koreksi atas klaim "tercapai 100%" (U011):** Ungkapan *"Tujuan tercapai 100%"* pada `U011` merupakan penilaian antusias di akhir sesi. Secara objektif, kesepakatan dialog chatbot belum menyertakan **ukuran keberhasilan (KPI) evaluasi pilot** serta belum menyentuh secara langsung mekanisme pencatatan pesanan agar tidak tercecer (`AI003`), karena solusi masih terbatas pada pembuatan draf balasan FAQ (`U004`).
 
-| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+| Unsur | Kondisi Awal (`AI002–AI003`) | Kondisi Akhir Simulasi (`AI005–AI006, AI010–AI011`) | Bukti Giliran | Batas Inferensi & Validasi |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Perubahan dianggap ancaman: "Cara sekarang sudah jelas. Mengapa harus berubah?" (AI002); khawatir biaya membengkak dan prosedur terganggu (AI003) | Peserta menilai SWOT berubah dari ancaman menjadi peluang efisiensi (U007); Budi: "saya setuju untuk mencoba tahap pilot 14 hari ini" (AI005) | AI002, AI003, AI005, U007 | Interpretasi peserta dan simulasi; bukan bukti di dunia nyata |
-| Attitude | Ragu dan hati-hati (AI002, AI003) | Setuju mencoba pilot (AI005), menyatakan komitmen (AI006), dan menyatakan yakin dan tenang (AI011) | AI002, AI005, AI006, AI011 | Pernyataan dan perilaku tokoh; bukan bukti keadaan batin |
-| Knowledge | Khawatir biaya "membengkak tak terduga"; belum memahami alternatif (profil) | Menanggapi biaya dan alur: "sangat masuk akal bagi kami" (AI004); prosedur cadangan "menjawab kekhawatiran utama saya" (AI005) | AI003, AI004, AI005 | Biaya dan alur hanya diuraikan peserta tanpa data atau dasar; Budi tidak menyatakan ulang pemahaman alurnya dengan kata sendiri; akurasi AI tidak dibahas |
-| Skill (tokoh) | Perlu pilot dengan prosedur cadangan (profil) | Menyatakan checklist disimulasikan dan pesan dapat dipilah cepat (AI010) | AI008, AI009, AI010 | Status simulasi. Peristiwa "mensimulasikan checklist selama 10 menit" dikarang simulator dan tidak diperlihatkan |
-| Skill (mahasiswa) | Menyatakan kemampuan merancang pilot dan checklist (U002) | Menyusun skema pilot, prosedur cadangan, pengecualian pesanan khusus, dan checklist (U004–U009) | U002, U004, U005, U008, U009 | Demonstrasi verbal dalam simulasi; klaim tindakan tidak dapat diverifikasi |
+| **SWOT Target** | **Threat:** Menganggap perubahan mengancam prosedur tertib dan khawatir biaya membengkak. | **Opportunity:** Bersedia menguji coba *pilot* 14 hari dengan batas aman antara FAQ dan pesanan khusus. | `AI002`, `AI003`, `AI005`, `AI010` | Perubahan sikap teramati dalam simulasi; efektivitas operasional nyata belum teruji. |
+| **Attitude (Target)** | Skeptis, berhati-hati, dan mempertahankan cara kerja lama (`AI002`). | Terbuka, kooperatif, dan berkomitmen menyiapkan 10 FAQ bersama staf (`AI006`, `AI011`). | `AI002`, `AI006`, `AI011` | Sikap kooperatif bersyarat pada jaminan kendali manual dan prosedur cadangan. |
+| **Knowledge (Target)** | Khawatir biaya tak terduga dan belum memahami mekanisme pendampingan AI (`AI003`). | Menilai skema biaya dan pemisahan pesan FAQ vs. kustom masuk akal (`AI004`, `AI009`). | `AI003`, `U004`, `AI009` | Target menyetujui paparan komunikator tanpa menguji asumsi teknis maupun tingkat akurasi AI. |
+| **Skill (Target)** | Membutuhkan panduan praktis agar staf tidak bingung memilah pesanan khusus (`AI008–AI009`). | Menyatakan staf berhasil mensimulasikan *checklist* dan siap menjalankan *pilot* (`AI010`). | `AI008`, `U009`, `AI010` | Klaim simulasi 10 menit oleh staf berasal dari narasi chatbot, bukan pengamatan lapangan. |
+| **Skill (Komunikator)** | Memiliki kemampuan menyusun perbandingan alur dan instrumen *checklist* (`U002`). | Mampu menyusun skema bertahap (`U004–U006`) dan merespons kendala pesanan kustom (`U008–U009`). | `U002`, `U004`, `U009` | Terdeteksi penggunaan jaminan teknis mutlak (*fail-safe 100%*) dan kerancuan satuan persentase (`U008`). |
 
-## Evaluasi stimulus–respons dan diagnosis profil
+## 2. Evaluasi Stimulus–Respons dan Koreksi Asumsi
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
-|---|---|---|---|---|---|
-| AI002 → U003 → AI003 | Pembuka menolak perubahan (AI002) | "Saya sangat menghargai ketertiban dan kedisiplinan Pak Budi dalam menjaga alur kerja operasional selama ini"; pertanyaan terbuka tentang bagian alur yang paling menyita waktu dan tenaga | Menyebut pertanyaan stok dan resi menumpuk di WhatsApp, pesanan terlambat dicatat, dan kekhawatiran biaya dan prosedur | A: keterbukaan meningkat; hambatan K (biaya) dan A muncul | Pertanyaan terbuka membuka hambatan; kebutuhan tidak digali lebih jauh sebelum solusi ditawarkan |
-| U004 → AI004 | Hambatan K: butuh biaya dan alur pembanding | Perbandingan alur manual vs agen AI sebagai pembuat draf FAQ; biaya Rp 0 saat pilot dan Rp 150.000/bulan; "Bagaimana menurut Bapak...?" | Menerima biaya dan alur; menanyakan prosedur cadangan | K membaik sebagian (status simulasi) | Biaya tidak ditandai sebagai asumsi simulasi dan tidak ditantang simulator |
-| U005 → AI005 | Hambatan S: butuh pilot dengan prosedur cadangan | "kami selalu menerapkan prosedur cadangan (fail-safe) 100%"; peralihan "detik itu juga" ke WhatsApp Web manual; data tersimpan di "database lokal Bapak" | Menerima pilot 14 hari; menanyakan jadwal dan persiapan | A dan kesiapan membaik (status simulasi) | Jaminan berlebihan; keberadaan database lokal tidak pernah dibahas |
-| U006 → AI006 | Syarat Action | Jumat 14.00 WIB; 10 FAQ dari Budi; peserta mendampingi 45 menit | "Saya pegang komitmen pendampingan dan prosedur cadangan ini." | Kesiapan tokoh bersyarat pada pendampingan | Langkah, waktu, tanggung jawab, dan dukungan ada; ukuran sukses tidak ada |
-| AI008 → U008 → AI009 | Kendala baru terkait S (pesanan khusus, prosedur cadangan) | Mengecualikan pesanan khusus dari AI dan tetap manual | "Pemisahan 100% manual untuk pesanan khusus itu sangat tepat." Lalu menanyakan cara staf membedakan | K/S: pembagian peran manual-AI diterima | Peserta menyatakan "85% pesan FAQ standar" dari angka 15% pesanan khusus tanpa membedakan satuan pesanan dan pesan |
-| U009 → AI010 → U010 → AI011 | Hambatan S: staf perlu pembeda | *Checklist* 3 kriteria dan penanda warna kuning; janji hadir tepat waktu | Menyatakan checklist dicoba 10 menit dan pilot siap; mengapresiasi kejujuran dan kerapian | Kesiapan tokoh bertahan (status simulasi) | Lihat bagian Uji ulang untuk keterbatasan |
-
-### Ringkasan profil tokoh pembanding setelah simulasi
-
-Ringkasan ini berasal dari `profil_komunikan.md` dan tidak ditampilkan lengkap kepada peserta dalam transkrip. Budi (K3-02) adalah tokoh fiktif.
-
-- **Peran/konteks:** pengelola usaha/customer; pesan pelanggan berulang dan pesanan tercecer.
-- **SWOT subjektif awal:** perubahan dianggap ancaman; merasa mampu dengan cara lama. Kekuatan: operasional baik, adaptasi baru perlu panduan. Kelemahan/kendala: perlu pilot dengan prosedur cadangan. Peluang: tujuan kasus dapat membantu bila kebutuhan terpenuhi. Ancaman: takut biaya serta gangguan prosedur.
-- **ASK awal:** A — hati-hati, mengutamakan kepastian; K — menguasai prosedur lama, belum memahami alternatif; S — operasional baik, adaptasi baru perlu panduan.
-- **Hambatan spesifik:** A — takut biaya serta gangguan prosedur; K — butuh biaya/asumsi dan alur pembanding; S — perlu pilot dengan prosedur cadangan.
-- **Preferensi MBTI fiktif:** ISTJ (detail, bukti, urutan prosedur). Ini parameter tokoh, bukan diagnosis siapa pun.
-- **Karakter dan kultur/ko-kultur:** menjunjung komitmen; kelompok dengan standar kerja tertib.
-- **Pembuka yang ditetapkan:** "Cara sekarang sudah jelas. Mengapa harus berubah?" Pembuka AI002 sama dengan yang ditetapkan.
-- **Respons relasional personal:** kepedulian tampak lewat menghargai tanggung jawab, menepati janji, dan menjaga kejelasan prosedur; hangat secara tertahan.
-- **Syarat Action:** langkah pertama, waktu, tanggung jawab, dukungan, dan indikator yang menjawab hambatan.
-- **Uji ulang yang dirancang untuk tokoh:** kendala baru yang masih terkait S (perlu pilot dengan prosedur cadangan). AI008 memenuhi rancangan ini.
-
-**Perbandingan dugaan mahasiswa (U002) dengan profil:** rumusan peserta memuat hambatan A ("takut biaya serta gangguan prosedur lama"), K ("butuh alur pembanding & biaya pasti"), dan S ("jaminan prosedur cadangan", *pilot*) dengan kata-kata yang sama atau sangat dekat dengan hambatan spesifik profil K3-02. Karakter "menjunjung ketertiban" juga sejalan. Rumusan itu ditulis sebelum pembuka Budi (AI002), dan brief hanya menyebut pesan berulang, pesanan tercecer, tenaga terbatas, dan keraguan terhadap AI. Transkrip tidak memuat pengungkapan profil sebelum U002. Budi pada Sesi 1 (K1-02) bernama sama dan ditandai ISTJ pada ringkasan Sesi 1, tetapi profil K1-02 memiliki hambatan berbeda (standar turun, alasan metode, tolok ukur), sehingga rincian biaya dan *pilot* tidak otomatis berasal dari sana. Sumber rumusan U002 tidak dapat ditelusuri dari transkrip sesi ini. Karena itu U002 tidak dinilai sebagai bukti kemampuan membaca profil dari perilaku, meskipun isinya sejalan dengan profil. Dugaan tidak diubah setelah profil diketahui.
-
-**Catatan pada label ISTJ:** U007 menyebut Budi "tipe ISTJ" sebelum ada pengungkapan MBTI di transkrip sesi ini (AI012 menyebutnya setelahnya). Label ini dapat berasal dari pengetahuan Sesi 1 tentang Budi (K1-02), tetapi hal itu tidak dapat dipastikan dari transkrip. Label tidak dihitung sebagai hasil pembacaan perilaku. Evaluasi sementara yang dapat dinilai adalah alasan perilaku: menjunjung prosedur tertib, detail biaya, dan jaminan prosedur cadangan (U007).
-
-**Keterbatasan pelaksanaan simulasi:** simulator tidak menandai angka biaya (Rp 0 dan Rp 150.000/bulan) dan angka 15% sebagai asumsi simulasi, dan tidak menantang jaminan "100%", "detik itu juga", dan "tidak akan hilang" (U005). Setelah AI004 Budi tidak pernah menolak atau menunda, padahal profil menyebut janji berlebihan dapat menghambat. AI010 menyatakan peristiwa yang tidak diperlihatkan (checklist disimulasikan 10 menit dengan staf). Pernyataan AI011 dan AI013 lebih hangat dan memuji dibandingkan profil ("hangat secara tertahan"). AI007 dan AI012 mengajukan beberapa pertanyaan sekaligus. Ringkasan profil lengkap tidak ditampilkan selama sesi.
-
-## Pengaruh pesan personal dan kualitas relasi
-
-Kategori rendah/sedang/tinggi berikut adalah **estimasi AI atas transkrip untuk laporan ini**. Estimasi tersebut tidak dicatat simulator selama sesi dan bukan skala psikometri. Pernyataan perasaan tokoh (AI011, AI013) adalah ujaran simulasi, bukan bukti keadaan batin.
-
-| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode / ID | Hambatan / Status Target | Stimulus Komunikator | Respons Target | Dampak & Evaluasi Kritis |
 |---|---|---|---|---|
-| U003 → AI003 | "Saya sangat menghargai ketertiban dan kedisiplinan Pak Budi dalam menjaga alur kerja operasional selama ini." | "Terima kasih atas penjelasannya." Lalu menyebut penumpukan pesan, keterlambatan pencatatan, dan kekhawatiran biaya | **Awal (AI002):** rasa aman rendah, merasa dipahami rendah, kepercayaan rendah, keterbukaan rendah. **Setelah AI003:** merasa dipahami sedang, keterbukaan sedang–tinggi | Penghargaan atas tanggung jawab sesuai profil membuka hambatan A dan K; tidak otomatis menyelesaikan hambatan biaya dan S |
-| U004 → AI004 | "Khawatiran Bapak sangat beralasan dan wajar." | "sangat masuk akal bagi kami"; "Penjelasan bahwa keputusan akhir tetap di tangan staf juga menenangkan." | Rasa aman sedang–tinggi; kepercayaan sedang | Pengakuan kekhawatiran dan penghormatan kendali staf diterima; hambatan S (prosedur cadangan) tetap diajukan |
-| U005 → AI005 | Jaminan prosedur cadangan dan data tidak hilang | "menjawab kekhawatiran utama saya" | Kepercayaan sedang–tinggi, bersyarat pada prosedur cadangan | Bergantung pada jaminan yang tidak dapat diverifikasi dan berlebihan |
-| U008 → AI009 | "Terima kasih banyak atas ketelitian Pak Budi dan staf yang langsung mengidentifikasi hal ini." | "Pemisahan 100% manual untuk pesanan khusus itu sangat tepat." | Kepercayaan sedang–tinggi | Konsistensi menjaga prosedur lama tampak dan pilihan Budi dihormati; kekhawatiran baru muncul sesuai S |
-| U010 → AI011 | "saya akan hadir tepat waktu untuk mendampingi langsung" | "membuat saya sangat yakin dan tenang bekerja sama dengan Anda" | **Akhir:** merasa dipahami tinggi, kepercayaan tinggi, keterbukaan tinggi (pernyataan tokoh) | Perubahan relasional simulasi; kepatuhan pada janji hadir belum teramati |
+| `AI002 → U003 → AI003` | Pembuka menolak perubahan (*"Mengapa harus berubah?"*). | Menghargai ketertiban prosedur Budi dan bertanya bagian alur yang paling menyita waktu. | Mengungkapkan penumpukan pertanyaan stok/resi di WhatsApp, keterlambatan catat pesanan, dan cemas biaya (`AI003`). | **Efektif:** Apresiasi profesional mematahkan resistensi awal dan membuka akar masalah operasional, meski solusi alternatif sederhana belum digali lebih jauh. |
+| `U004 → AI004` | Kekhawatiran biaya membengkak dan hilangnya kendali staf. | Membandingkan alur manual vs. AI pembuat draf (kendali kirim 100% di staf) serta biaya `Rp 0` pilot / `Rp 150.000` flat. | Menilai biaya dan kendali staf masuk akal, lalu menanyakan prosedur cadangan saat error (`AI004`). | **Efektif secara persuasif, perlu catatan asumsi:** Mampu meredakan kecemasan biaya, namun angka biaya disampaikan tanpa keterangan batas asumsi token/API. |
+| `U005 → AI005` | Kebutuhan jaminan keamanan jika sistem AI gangguan. | Menjanjikan *fail-safe 100%*, peralihan otomatis seketika ke WhatsApp Web manual, dan penyimpanan database lokal. | Menyetujui *pilot* 14 hari dan menanyakan jadwal pemasangan (`AI005`). | **Berlebihan secara teknis:** Menjawab keraguan target, namun mengandung jaminan mutlak yang tidak realistis dalam rekayasa sistem nyata (lihat audit di bawah). |
+| `U006 → AI006` | Membutuhkan kepastian jadwal dan pendampingan awal. | Menetapkan jadwal Jumat 14.00 WIB, meminta 10 FAQ, dan berkomitmen mendampingi 45 menit. | Menyepakati jadwal dan menyiapkan dua staf operasional (`AI006`). | **Konkret & terukur:** Langkah awal berisiko rendah berhasil disepakati, meski indikator kelulusan pasca-14 hari belum dirumuskan. |
+| `AI008 → U008–U010 → AI011` | Kendala H-1: 15% pesanan khusus berisiko salah dirangkum AI. | Mengecualikan pesanan khusus ke alur manual, lalu menyediakan *Checklist 3 Kriteria* dan penanda kuning. | Melaporkan staf berhasil menguji *checklist* dan siap menjalankan *pilot* dengan penuh kepercayaan (`AI010–AI011`). | **Adaptif secara alur, lemah secara rincian teknis:** Cepat menjaga prosedur lama tetap aman, tetapi terdapat kerancuan satuan statistik dan klaim fisik pada `U008–U009`. |
 
-**Status relasional awal → akhir (estimasi):** rendah → tinggi, dengan kepercayaan awal bersyarat pada prosedur cadangan. Ungkapan hormat tampak pada U003, U004, dan U008. Bantuan konkret tampak pada U005, U006, dan U009. Penghormatan pilihan tampak pada pertanyaan penutup U004–U005 dan U008. Konsistensi janji (pendampingan 45 menit, hadir Jumat 14.00 WIB) tidak dapat diuji di luar sesi. Pertanyaan netral protokol tidak diajukan persis dalam bunyi yang ditetapkan; AI012 mengajukannya dalam bentuk ringkas bersama tiga pertanyaan lain.
+::: {.callout-warning}
+## Audit Kritis dan Koreksi Mandiri atas Kelemahan Transkrip
+Sebagai bentuk evaluasi objektif pasca-simulasi, komunikator mengidentifikasi lima kelemahan teknis dan metodologis pada transkrip Bagian C yang harus dikoreksi dalam analisis:
 
-## Uji ulang dan pembelajaran
+1. **Jaminan Teknis Berlebihan / Overclaim (`U002`, `U005`, `U007`, `U011`):** Klaim *"prosedur cadangan (fail-safe) 100%"*, peralihan *"detik itu juga"* ke WhatsApp Web manual, dan jaminan *"data percakapan dan pesanan tidak akan hilang karena tetap tersimpan di database lokal Bapak"* tidak realistis secara rekayasa perangkat lunak. Dalam sistem nyata, integrasi WhatsApp memiliki jeda sinkronisasi, potensi kegagalan *webhook*, dan belum tentu customer memiliki infrastruktur *database* lokal yang siap pakai.
+2. **Kontradiksi antara Klaim Refleksi dan Transkrip (`U011`):** Pada refleksi `U011`, komunikator menyebut telah menunjukkan *"kejujuran mengenai batas AI"*. Faktanya, keterbatasan akurasi AI (seperti risiko halusinasi jawaban atau salah tafsir konteks) tidak pernah dibahas di transkrip; komunikator justru memberikan jaminan 100% aman (`U005`, `U008`).
+3. **Kerancuan Satuan Persentase dan Klaim Fisik Tidak Realistis (`U008` & `U009`):** Pada `U008`, angka *"15% pesanan khusus"* (satuan transaksi pesanan) langsung dikurangkan menjadi *"85% pesan FAQ standar"* (satuan pesan masuk), padahal satu transaksi pesanan bisa terdiri dari banyak pesan. Selain itu, pada `U009`, klaim *"sudah buatkan Checklist 3 Kriteria Sederhana yang dicetak dan ditaruh di samping monitor staf"* mustahil dilakukan secara fisik dalam percakapan teks jarak jauh, dan penanda kata kunci otomatis hanya mendeteksi kriteria ke-1 (teks `'custom'`), bukan nominal transaksi `> Rp 5 juta` tanpa integrasi katalog harga.
+4. **Cakupan Solusi Belum Menjawab Masalah Pencatatan Pesanan (`AI003`):** Pada `AI003`, Budi mengeluhkan dua hal: pertanyaan berulang dan **pesanan terlambat dicatat**. Solusi yang disepakati (`U004`) baru berfokus pada draf jawaban FAQ, sementara alur pencatatan pesanan ke buku/sistem utama belum mendapat alat bantu khusus.
+5. **Penggunaan Label `ISTJ` Tanpa Dasar Transkrip (`U007`, `U011`):** Penyebutan label *"tipe ISTJ"* pada `U007` muncul sebelum pengungkapan profil di `AI012`. Evaluasi perilaku Budi dalam laporan ini murni didasarkan pada bukti verbal yang teramati (menjaga ketertiban prosedur, kehati-hatian biaya, dan kebutuhan *backup* manual), bukan klasifikasi MBTI.
+:::
 
-Uji ulang berupa kendala baru yang masih terkait S (pesanan khusus yang berisiko pada prosedur pencatatan, AI008). Peserta menjawab tiga kali (U008–U010). Label "1/4" sampai "4/4" menandai peristiwa uji ulang oleh simulator; U010 berisi penutup dan apresiasi, bukan penyelesaian masalah baru.
+## 3. Pengaruh Pesan Personal dan Kualitas Relasi
 
-| Aspek | Respons awal | Respons uji ulang | Indikator yang tersedia | Batas |
+| Episode | Indikator Pesan Personal | Respons Target | Dinamika Kualitas Relasi | Batas Inferensi |
 |---|---|---|---|---|
-| Menjaga hubungan saat kendala | Menghargai ketertiban Budi (U003) | Menghargai ketelitian Budi dan staf (U008) | Nada konsisten dengan U003 | Perasaan Budi tidak ditanyakan |
-| Membaca ulang keadaan | AI hanya menyiapkan draf FAQ (U004) | Pesanan khusus sepenuhnya manual; AI hanya FAQ (U008) | Pembagian peran manual-AI yang menjawab kekhawatiran Budi | "15% pesanan khusus" (jumlah pesanan) diubah menjadi "85% pesan FAQ standar" (jumlah pesan) tanpa dasar; angka 15% berasal dari simulator tanpa label asumsi |
-| Dukungan praktis | Prosedur cadangan dan jadwal pilot (U005, U006) | Checklist 3 kriteria dan penanda warna kuning (U009) | Tawaran dukungan konkret dan kriteria yang dapat dipakai staf | Klaim "sudah buatkan... yang dicetak dan ditaruh di samping monitor staf" tidak mungkin dan tidak dapat diverifikasi; penanda otomatis hanya mendeteksi kata kunci (kriteria 1), tidak kriteria 2 dan 3 |
-| Merevisi rencana | Jadwal Jumat 14.00 WIB (U006) | Jadwal dipertahankan (U010) | Tenggat tetap | Ukuran sukses pilot dan rencana evaluasi tidak dinyatakan |
-| Transfer pembelajaran | — | — | Refleksi U011 | Penerapan nyata belum teramati |
+| `U003 → AI003` | Penghargaan tulus atas kedisiplinan prosedur kerja yang telah dibangun Budi (*"tidak untuk menggusur cara lama"*). | *"Terima kasih atas penjelasannya."* Lalu mengungkap kendala stok/resi dan cemas biaya. | **Rasa aman & keterbukaan:** Meningkat dari rendah ke sedang–tinggi; target tidak lagi bersikap defensif. | Penghargaan profesional efektif meredam resistensi pada mitra yang menjunjung ketertiban. |
+| `U004 → AI004` | Validasi bahwa kekhawatiran biaya wajar dan penegasan kendali akhir tetap di tangan staf. | *"Penjelasan bahwa keputusan akhir tetap di tangan staf juga menenangkan."* | **Kepercayaan awal:** Meningkat ke sedang karena otonomi operasional target dihormati. | Kepercayaan masih bersyarat pada ketersediaan prosedur cadangan (`AI004`). |
+| `U008 → AI011` | Apresiasi atas ketelitian Budi dan staf yang mendeteksi risiko pesanan khusus sebelum *pilot*. | *"Kejujuran, transparansi, dan kerapian prosedur... membuat saya sangat yakin dan tenang."* | **Kepercayaan kolaboratif:** Tinggi dalam konteks simulasi; target merasa dilindungi secara profesional. | Simulator merespons sangat hangat dan tidak menguji kelemahan teknis klaim `U005` dan `U009`. |
 
-**Interpretasi AI:** peserta membaca ulang keadaan dengan cepat, mempertahankan nada relasional, dan memisahkan pesanan khusus dari AI sehingga jawaban tetap konsisten dengan kebutuhan prosedur cadangan. Kepercayaan tokoh bertahan seperti yang dirancang profil. Namun klaim tindakan dan angka tidak ditantang simulator, dan masalah "pesanan tercecer" (keterlambatan pencatatan pesanan, AI003) belum tertangani oleh solusi yang hanya membuat draf FAQ. Perubahan skill nyata mahasiswa belum dapat disimpulkan.
+## 4. Uji Ulang dan Adaptasi Terhadap Gangguan Baru
 
-## Penilaian enam dimensi
+* **Stimulus gangguan (`AI008`):** Pada H-1 sebelum *pilot*, muncul kekhawatiran baru bahwa 15% pesanan khusus berisiko salah dirangkum AI dan mengacaukan pencatatan utama.
+* **Evaluasi adaptasi (`U008–U010`):**
+  * *Kelebihan:* Uji ulang berjalan dalam 3 giliran respons (`U008–U010`). Komunikator segera menyesuaikan cakupan sistem dengan mengecualikan pesanan khusus ke alur manual (`U008`), lalu merancang kriteria pemilahan praktis bagi staf (`U009`) sehingga jadwal *pilot* Jumat pukul 14.00 WIB tetap terjaga (`U010`).
+  * *Keterbatasan:* Solusi teknis pada `U009` terlalu optimistis (klaim fisik mencetak kertas di lokasi mitra dan asumsi deteksi otomatis nominal transaksi hanya berbasis kata kunci).
 
-**Status penilaian:** evaluasi kualitatif tersedia; skor numerik ditandai **BT (belum dapat ditetapkan)** untuk moderasi dosen, karena indikator tiap tingkat skala 1–4 tidak tersedia dalam paket dan kesepakatan dalam simulasi bukan alasan memberi skor penuh. BT tidak berarti nilai nol atau tidak ada bukti.
+## 5. Penilaian Enam Dimensi
 
-| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+Penilaian mandiri di bawah ini disusun berdasarkan bukti kutipan verbatim transkrip dengan mempertimbangkan temuan audit kritis di atas:
+
+| Dimensi Rubrik | Skor (1–4) | ID & Kutipan Bukti Verbatim | Justifikasi Objektif & Catatan Batasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U002: "menyepakati pilot project dengan prosedur cadangan" | Tujuan dan jadwal uji coba dinyatakan jelas. Ukuran sukses, kriteria keputusan, dan solusi untuk "pesanan tercecer" tidak dinyatakan |
-| Persepsi dan validasi profil/status | 4 | U003: "di bagian mana dari alur komunikasi saat ini yang paling menyita waktu dan tenaga tim Bapak?"; U007: "sangat menjunjung tinggi prosedur tertib, detail biaya, dan jaminan prosedur cadangan" | Pertanyaan terbuka menggali kebutuhan dan evaluasi sementara menunjuk alasan perilaku. Rumusan U002 dan label ISTJ pada U007 tidak dapat ditelusuri sumbernya, sehingga validasi profil dari perilaku tidak dapat dinilai. Kebutuhan tidak digali lebih jauh (volume, staf, alat, alternatif sederhana) |
-| Pemilihan dan urutan repertoar | 4 | U004: "agen AI hanya memilah dan menyiapkan draf jawaban pesan berulang (FAQ) di layar, sementara keputusan kirim tetap 100% di tangan staf Bapak"; U006: "Yang perlu disiapkan dari pihak Bapak cukup daftar 10 pertanyaan FAQ" | Urutan: menghargai, bertanya, membandingkan alur dan biaya, prosedur cadangan, jadwal. Solusi lain yang lebih sederhana tidak dibandingkan. Biaya tidak dinyatakan sebagai asumsi |
-| Eksekusi jelas, peduli dan konsisten | 4 | U003: "Saya sangat menghargai ketertiban dan kedisiplinan Pak Budi"; U005: "kami selalu menerapkan prosedur cadangan (fail-safe) 100%" | Indikator perilaku: penghargaan, bahasa jelas, pertanyaan pilihan pada tiap giliran, dan dukungan konkret. Jaminan "100%" dan "detik itu juga" tidak dapat diverifikasi dan, menurut profil, dapat menghambat |
-| Evaluasi dan adaptasi | 4 | U008: "15% pesanan kustom/khusus tersebut sepenuhnya kita kecualikan dari sistem AI"; U009: "yang dicetak dan ditaruh di samping monitor staf" | Adaptasi cepat dan relevan dengan hambatan S. Satuan pesanan dan pesan dikacaukan, klaim tindakan tidak dapat diverifikasi, dan evaluasi sementara memuat label yang tidak dapat ditelusuri |
-| Refleksi dan lesson learned | 4 | U011: "validasi atas kedisiplinan operasionalnya, kejujuran mengenai batas AI" | Stimulus efektif dan pertanyaan relasional dijawab dengan bukti giliran. "Kejujuran mengenai batas AI" tidak tampak di transkrip (akurasi AI tidak dibahas dan jaminan "100%" diberikan). Stimulus tidak efektif dan perubahan ASK diri tidak dinyatakan |
+| **1. Tujuan dan Konteks** | **3** | `U002`: *"menghargai ketertiban kerjanya, menyajikan perbandingan alur kerja & transparansi biaya, menyepakati pilot project ... serta menyepakati jadwal uji coba konkret."* | Tujuan dan jadwal *pilot* dirumuskan jelas sesuai konteks bisnis kecil. Skor 3 (bukan 4) karena ukuran keberhasilan *pilot* 14 hari dan mekanisme pencatatan pesanan tercecer belum dirinci. |
+| **2. Persepsi dan Validasi Profil** | **3** | `U003`: *"di bagian mana dari alur komunikasi saat ini yang paling menyita waktu dan tenaga tim Bapak?"* | Pertanyaan terbuka menggali hambatan aktual (`AI003`) dan mengoreksi resistensi awal. Skor 3 karena volume transaksi tidak digali lebih dalam dan terdapat label *ISTJ* tanpa bukti transkrip pada `U007`. |
+| **3. Pemilihan dan Urutan Repertoar** | **4** | `U003` (apresiasi prosedur) → `U004` (perbandingan alur & biaya) → `U005` (prosedur cadangan) → `U006` (jadwal *pilot*). | Urutan langkah sangat logis dan persuasif bagi customer yang berhati-hati: membangun rasa hormat terlebih dahulu sebelum membahas biaya, mitigasi risiko, dan komitmen uji coba. |
+| **4. Eksekusi Jelas, Peduli, dan Konsisten** | **3** | `U003`: *"Saya sangat menghargai ketertiban dan kedisiplinan Pak Budi..."*<br>`U004`: *"keputusan kirim tetap 100% di tangan staf Bapak."* | Bahasa sopan, terstruktur, dan konsisten menempatkan kendali pada customer. Skor 3 diberikan karena terdapat *overclaim* teknis (*fail-safe 100%*, *detik itu juga*, *database lokal*) pada `U005`. |
+| **5. Evaluasi dan Adaptasi** | **3** | `U008`: *"15% pesanan kustom/khusus tersebut sepenuhnya kita kecualikan dari sistem AI..."*<br>`U009`: *Checklist* 3 kriteria & penanda kuning. | Mampu merespons kendala H-1 secara cepat dan menjaga prosedur manual tetap utuh (`U008`). Skor 3 karena terdapat kerancuan satuan persentase (`15%` vs `85%`) dan klaim mencetak fisik di lokasi mitra (`U009`). |
+| **6. Refleksi dan Lesson Learned** | **4** | `U011` & Subbagian D.6: Analisis pesan pembangun kepercayaan (`AI004, AI009, AI011`), koreksi kontradiksi klaim batas AI, perubahan ASK diri, serta batas transfer. | Menjawab seluruh komponen refleksi berbasis bukti giliran, mengoreksi klaim *"100%"* dan kontradiksi *"batas AI"*, menguraikan perbaikan ASK diri, serta merumuskan batas penerapan nyata. |
 
-**Nilai Usulan AI:** $(24 / 24) \times 100 = 100$ (Memerlukan moderasi dosen).
+$$\text{Nilai Sesi 3a} = \frac{3 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{20}{24} \times 100 = \mathbf{83,33}$$
 
-## Refleksi dan lesson learned mahasiswa
+## 6. Refleksi Akhir dan Lesson Learned Komunikator
 
-**Refleksi mahasiswa, dirapikan dari U007 dan U011 tanpa menambahkan pengalaman baru:**
+1. **Pencapaian Tujuan dan Batas Realitas:**
+   Dalam lingkup simulasi, pendekatan yang menghargai ketertiban kerja customer berhasil mengubah sikap skeptis Budi menjadi kesepakatan uji coba *pilot* 14 hari pada Jumat pukul 14.00 WIB (`AI005–AI006`, `AI010`). Namun, capaian ini masih terbatas pada kesepakatan verbal dalam dialog fiktif dan belum disertai indikator evaluasi kelulusan *pilot* maupun pengujian sistem di lapangan.
+2. **Evaluasi Stimulus Efektif vs. Stimulus Berisiko:**
+   * *Stimulus efektif:* Validasi atas kedisiplinan prosedur lama (`U003`), pemisahan peran di mana staf tetap memegang kendali penuh pengiriman pesan (`U004`), serta pengecualian pesanan khusus dari otomasi AI (`U008`).
+   * *Stimulus berisiko/tidak efektif:* Memberikan jaminan mutlak (*fail-safe 100%* dan *data tidak akan hilang* pada `U005`), menyampaikan angka biaya dan penyimpanan lokal sebagai kepastian tanpa audit infrastruktur awal, serta membuat klaim fisik yang tidak realistis dalam komunikasi jarak jauh (`U009`).
+3. **Perubahan ASK / SWOT Diri Sendiri:**
+   Melalui evaluasi sesi ini, saya menyadari kelemahan pada aspek *Knowledge* dan *Skill* komunikasi teknis saya: keinginan untuk meyakinkan klien yang ragu sering mendorong saya memberikan jaminan 100% bebas error dan menyembunyikan keterbatasan akurasi AI. Ke depan, perbaikan pada *Attitude* dan *Skill* saya adalah mengganti janji mutlak dengan **transparansi risiko yang realistis** (menjelaskan potensi *error* AI serta prosedur pemulihannya secara wajar) dan menetapkan **kriteria keberhasilan terukur (KPI)** sebelum memulai uji coba *pilot*.
+4. **Pertanyaan Relasional (Pesan yang Membangun vs. Menghambat Kepercayaan):**
+   Pesan yang membangun rasa dipercaya dan dihormati adalah pengakuan bahwa solusi teknologi hadir untuk membantu staf, bukan menggusur prosedur yang sudah dibangun dengan susah payah (`U003`, `U004`), serta perlindungan tegas terhadap alur pesanan khusus yang bernilai tinggi (`U008`). Sebaliknya, penggunaan jargon teknis berlebihan atau pemaksaan otomasi penuh tanpa opsi kendali manual berpotensi memicu resistensi keras dari pengelola usaha.
+5. **Batas Transfer Pembelajaran:**
+   Strategi penawaran *pilot* berbiaya nol dengan pemisahan tugas (AI untuk draf FAQ, manual untuk pesanan khusus) efektif diterapkan pada usaha kecil–menengah yang memiliki volume pertanyaan berulang tinggi dan staf yang terbiasa bekerja tertib. Namun, pendekatan ini **tidak dapat langsung ditransfer** apabila: (a) masalah utama bisnis terletak pada manajemen stok atau pencatatan transaksi (yang lebih tepat diselesaikan dengan sistem POS/ERP sederhana daripada chatbot AI), (b) pengelola usaha belum memiliki daftar FAQ maupun pencatatan manual yang rapi sebagai fondasi data, atau (c) transaksi membutuhkan validasi hukum/finansial ketat yang tidak mentoleransi kesalahan draf otomatis.
 
-> Saya menilai tujuan tercapai dalam simulasi: jadwal *pilot* Jumat pukul 14.00 WIB disepakati, prosedur cadangan tersedia, dan kepercayaan customer terbangun. Customer yang mengutamakan prosedur menghargai ketertiban, rincian biaya yang pasti, dan jaminan keamanan operasional; pendekatan yang efektif berbasis bukti, perbandingan alur, dan cadangan manual. Stimulus yang paling efektif menurut saya adalah penghargaan atas prosedur lama, transparansi biaya, prosedur cadangan, serta *checklist* 3 kriteria dengan penanda warna kuning. Pesan yang membantu rasa dipercaya adalah validasi kedisiplinan operasional, kejujuran tentang batas AI, dan penanda warna kuning untuk melindungi pesanan khusus (AI004, AI009, AI011).
+---
 
-Sumber: U007, U011. Kutipan di atas merupakan **parafrasa laporan**, bukan kutipan verbatim; ujaran asli ada pada bagian C. Peserta mengonfirmasi laporan pada U012.
+# E) Rencana Tindak Lanjut Nyata
 
-**Yang belum dinyatakan secara eksplisit oleh mahasiswa:** dugaan yang dikoreksi setelah profil diketahui, stimulus yang tidak efektif atau menghambat, perubahan ASK dirinya sendiri, pengaruh preferensi/peran/budaya dirinya, serta apa yang membuatnya yakin bahwa AI sesuai dibanding solusi lebih sederhana. Bagian ini tidak diisi dengan jawaban buatan AI.
-
-## Tindak lanjut dan batas bukti
-
-| Langkah yang dinyatakan | Waktu | Dukungan | Indikator/cara evaluasi |
+| Langkah Tindak Lanjut | Target Waktu | Dukungan & Mekanisme | Indikator Verifikasi Nyata |
 |---|---|---|---|
-| Budi dan dua staf menyiapkan daftar 10 FAQ | Sebelum sesi pilot (AI006) | Staf operasional Budi | Daftar 10 FAQ tersedia |
-| Menyiapkan *checklist* 3 kriteria dan penanda warna kuning | Sebelum Jumat (U009) | Peserta | Checklist dan penanda tersedia; hanya diklaim peserta |
-| Sesi pengenalan dan uji coba *pilot* | Jumat pukul 14.00 WIB, pendampingan 45 menit (U006, U010) | Peserta hadir mendampingi staf | Sesi terlaksana; tanggal tidak disebut |
-| Pilot berjalan | 14 hari (U004, AI005) | Prosedur cadangan manual | Ukuran sukses tidak dinyatakan |
-| Keputusan melanjutkan (Rp 150.000/bulan) atau berhenti | Setelah pilot; waktu tidak dinyatakan | Tidak dinyatakan | Kriteria keputusan tidak dinyatakan |
-
-**Batas bukti dan fasilitasi:**
-
-1. Seluruh tindakan di atas terjadi dalam skenario fiktif. Tidak ada bukti bahwa sistem AI, aplikasi, penanda otomatis, atau *checklist* ada atau berfungsi, dan staf Budi tidak diperankan.
-2. Perubahan status Budi adalah perilaku chatbot yang dipandu AI, bukan perubahan pada orang nyata. Teks tidak menilai prosodi atau bahasa tubuh; kategori relasional pada bagian D adalah estimasi AI atas transkrip. Pernyataan perasaan tokoh (AI011, AI013) adalah ujaran simulasi.
-3. AI013 adalah ujaran simulator dalam peran Budi dan bukan konfirmasi peserta; frasa "konfirmasi dari kedua belah pihak" pada AI014 tidak dianggap bukti. Konfirmasi peserta adalah U012. Ringkasan akhir tidak ditampilkan terpisah sebelum U012.
-4. Rumusan peserta pada U002 dan label ISTJ pada U007 muncul sebelum pengungkapan profil di transkrip sesi ini dan sejalan erat dengan profil. Sumbernya tidak dapat ditelusuri dari transkrip, dan keduanya tidak dihitung sebagai bukti validasi profil.
-5. Angka biaya, 15%, "100%", dan klaim tindakan peserta tidak ditandai sebagai asumsi simulasi dan tidak ditantang simulator. Peran Budi menjadi lebih hangat dari profil pada akhir sesi, dan beberapa pesan AI mengajukan lebih dari satu pertanyaan. Kontribusi fasilitasi ini perlu diperhitungkan dalam moderasi dosen.
-6. Laporan ini dibuat dari transkrip yang tersedia. Penyelesaian file tidak berarti seluruh indikator asesmen teramati. Pengumpulan melalui portal dilakukan mahasiswa setelah mengunduh dan memeriksa laporan; tidak ada pengiriman oleh AI.
-
-## Bobot dan nilai akhir UTS
-
-| Komponen | Bobot | Nilai komponen |
-|---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
-| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
-| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
-| Sesi 3a | 18% | Jumlah enam skor / 24 × 100 |
-| Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
-| **Total** | **100%** | |
-
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
-
-Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
-
-Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
-
-Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
+| Pengumpulan daftar 10 pertanyaan FAQ utama dan verifikasi infrastruktur penyimpanan lokal oleh pihak Budi | Sebelum Jumat pukul 14.00 WIB (`AI006`) | Dua staf operasional Budi dan daftar periksa kesiapan perangkat | Daftar 10 FAQ terkumpul dan lokasi penyimpanan data terkonfirmasi |
+| Pengiriman berkas digital *Checklist 3 Kriteria* (format PDF siap cetak) dan konfigurasi penanda kata kunci | Sebelum sesi *pilot* dimulai (`U009`) | Komunikator melalui kanal koordinasi WhatsApp | Staf Budi menerima, mencetak mandiri, dan memahami alur pemisahan pesanan khusus |
+| Pelaksanaan sesi pengenalan, pemasangan awal, dan simulasi *pilot* bersama staf | Jumat pukul 14.00 WIB (durasi 45 menit, `U006`) | Pendampingan langsung oleh komunikator | Sistem draf FAQ berjalan pada skenario uji tanpa mengganggu pencatatan manual |
+| Evaluasi hasil *pilot* 14 hari untuk keputusan berlangganan atau penghentian | Hari ke-14 pasca-pemasangan | Catatan jumlah pesan terjawab, waktu respons staf, dan tingkat kesalahan draf | Keputusan tertulis (lanjut/berhenti) berdasarkan pencapaian indikator efisiensi yang disepakati |

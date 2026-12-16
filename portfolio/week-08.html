@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Makalah pra-UTS dan lima laporan kasus individual dengan analisis stimulus–respons, relasi, uji ulang, dan refleksi PASK/SWOT terintegrasi.">
+<meta name="description" content="Makalah pra-UTS dan lima laporan kasus individual (hasil revisi evaluasi kritis) dengan analisis stimulus–respons, relasi, uji ulang, refleksi PASK/SWOT, serta audit batas bukti.">
 
 <title>Portfolio Minggu 8 — UTS KIPP 2026 – Portfolio KIPP-2</title>
 <style>
@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -277,24 +306,25 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kasus-1-memimpin-diri-dan-terus-belajar" id="toc-kasus-1-memimpin-diri-dan-terus-belajar" class="nav-link" data-scroll-target="#kasus-1-memimpin-diri-dan-terus-belajar">Kasus 1: memimpin diri dan terus belajar</a>
   <ul class="collapse">
   <li><a href="#tujuan-dan-keadaan-awal" id="toc-tujuan-dan-keadaan-awal" class="nav-link" data-scroll-target="#tujuan-dan-keadaan-awal">Tujuan dan keadaan awal</a></li>
-  <li><a href="#momen-adaptasi-dan-uji-ulang" id="toc-momen-adaptasi-dan-uji-ulang" class="nav-link" data-scroll-target="#momen-adaptasi-dan-uji-ulang">Momen adaptasi dan uji ulang</a></li>
+  <li><a href="#momen-adaptasi-uji-ulang-dan-koreksi-kritis" id="toc-momen-adaptasi-uji-ulang-dan-koreksi-kritis" class="nav-link" data-scroll-target="#momen-adaptasi-uji-ulang-dan-koreksi-kritis">Momen adaptasi, uji ulang, dan koreksi kritis</a></li>
   </ul></li>
   <li><a href="#kasus-2-persahabatan-dan-profesionalitas" id="toc-kasus-2-persahabatan-dan-profesionalitas" class="nav-link" data-scroll-target="#kasus-2-persahabatan-dan-profesionalitas">Kasus 2: persahabatan dan profesionalitas</a>
   <ul class="collapse">
-  <li><a href="#sesi-2a-fajar-kesepakatan-praktis-dukungan-payload-dan-mock-server" id="toc-sesi-2a-fajar-kesepakatan-praktis-dukungan-payload-dan-mock-server" class="nav-link" data-scroll-target="#sesi-2a-fajar-kesepakatan-praktis-dukungan-payload-dan-mock-server">Sesi 2a — Fajar: kesepakatan praktis, dukungan payload, dan mock server</a></li>
-  <li><a href="#sesi-2b-elsa-empati-pembagian-murni-dan-skenario-50-50" id="toc-sesi-2b-elsa-empati-pembagian-murni-dan-skenario-50-50" class="nav-link" data-scroll-target="#sesi-2b-elsa-empati-pembagian-murni-dan-skenario-50-50">Sesi 2b — Elsa: empati, pembagian murni, dan skenario 50-50</a></li>
+  <li><a href="#sesi-2a-fajar-penyederhanaan-tugas-dukungan-payload-dan-mock-server" id="toc-sesi-2a-fajar-penyederhanaan-tugas-dukungan-payload-dan-mock-server" class="nav-link" data-scroll-target="#sesi-2a-fajar-penyederhanaan-tugas-dukungan-payload-dan-mock-server">Sesi 2a — Fajar: penyederhanaan tugas, dukungan payload, dan mock server</a></li>
+  <li><a href="#sesi-2b-elsa-validasi-empati-redistribusi-transparan-dan-skenario-50-50" id="toc-sesi-2b-elsa-validasi-empati-redistribusi-transparan-dan-skenario-50-50" class="nav-link" data-scroll-target="#sesi-2b-elsa-validasi-empati-redistribusi-transparan-dan-skenario-50-50">Sesi 2b — Elsa: validasi empati, redistribusi transparan, dan skenario 50-50</a></li>
   <li><a href="#perbandingan-adaptasi-kasus-2" id="toc-perbandingan-adaptasi-kasus-2" class="nav-link" data-scroll-target="#perbandingan-adaptasi-kasus-2">Perbandingan adaptasi Kasus 2</a></li>
   </ul></li>
   <li><a href="#kasus-3-menawarkan-solusi-ti-dan-ai" id="toc-kasus-3-menawarkan-solusi-ti-dan-ai" class="nav-link" data-scroll-target="#kasus-3-menawarkan-solusi-ti-dan-ai">Kasus 3: menawarkan solusi TI dan AI</a>
   <ul class="collapse">
-  <li><a href="#sesi-3a-budi-transparansi-biaya-fail-safe-100-dan-checklist" id="toc-sesi-3a-budi-transparansi-biaya-fail-safe-100-dan-checklist" class="nav-link" data-scroll-target="#sesi-3a-budi-transparansi-biaya-fail-safe-100-dan-checklist">Sesi 3a — Budi: transparansi biaya, fail-safe 100%, dan checklist</a></li>
-  <li><a href="#sesi-3b-dimas-akurasi-jujur-human-in-the-loop-dan-slider-threshold" id="toc-sesi-3b-dimas-akurasi-jujur-human-in-the-loop-dan-slider-threshold" class="nav-link" data-scroll-target="#sesi-3b-dimas-akurasi-jujur-human-in-the-loop-dan-slider-threshold">Sesi 3b — Dimas: akurasi jujur, human-in-the-loop, dan slider threshold</a></li>
+  <li><a href="#sesi-3a-budi-transparansi-biaya-mekanisme-cadangan-dan-pemilahan-pesanan-khusus" id="toc-sesi-3a-budi-transparansi-biaya-mekanisme-cadangan-dan-pemilahan-pesanan-khusus" class="nav-link" data-scroll-target="#sesi-3a-budi-transparansi-biaya-mekanisme-cadangan-dan-pemilahan-pesanan-khusus">Sesi 3a — Budi: transparansi biaya, mekanisme cadangan, dan pemilahan pesanan khusus</a></li>
+  <li><a href="#sesi-3b-dimas-akurasi-berbatas-human-in-the-loop-dan-kontrol-ambang-kepercayaan" id="toc-sesi-3b-dimas-akurasi-berbatas-human-in-the-loop-dan-kontrol-ambang-kepercayaan" class="nav-link" data-scroll-target="#sesi-3b-dimas-akurasi-berbatas-human-in-the-loop-dan-kontrol-ambang-kepercayaan">Sesi 3b — Dimas: akurasi berbatas, human-in-the-loop, dan kontrol ambang kepercayaan</a></li>
   <li><a href="#perbandingan-adaptasi-kasus-3" id="toc-perbandingan-adaptasi-kasus-3" class="nav-link" data-scroll-target="#perbandingan-adaptasi-kasus-3">Perbandingan adaptasi Kasus 3</a></li>
   </ul></li>
   <li><a href="#evaluasi-stimulus-relasi-dan-pask" id="toc-evaluasi-stimulus-relasi-dan-pask" class="nav-link" data-scroll-target="#evaluasi-stimulus-relasi-dan-pask">Evaluasi stimulus, relasi, dan PASK</a></li>
-  <li><a href="#penilaian-enam-dimensi-dan-rekap-nilai" id="toc-penilaian-enam-dimensi-dan-rekap-nilai" class="nav-link" data-scroll-target="#penilaian-enam-dimensi-dan-rekap-nilai">Penilaian enam dimensi dan Rekap Nilai</a>
+  <li><a href="#audit-mandiri-batas-bukti-validasi-profil-dan-fasilitasi-lintas-sesi" id="toc-audit-mandiri-batas-bukti-validasi-profil-dan-fasilitasi-lintas-sesi" class="nav-link" data-scroll-target="#audit-mandiri-batas-bukti-validasi-profil-dan-fasilitasi-lintas-sesi">Audit mandiri: batas bukti, validasi profil, dan fasilitasi lintas sesi</a></li>
+  <li><a href="#penilaian-enam-dimensi-dan-rekap-nilai" id="toc-penilaian-enam-dimensi-dan-rekap-nilai" class="nav-link" data-scroll-target="#penilaian-enam-dimensi-dan-rekap-nilai">Penilaian enam dimensi dan rekap nilai</a>
   <ul class="collapse">
-  <li><a href="#rekap-nilai-komponen-uts" id="toc-rekap-nilai-komponen-uts" class="nav-link" data-scroll-target="#rekap-nilai-komponen-uts">Rekap nilai komponen UTS</a></li>
+  <li><a href="#rekap-komponen-nilai-uts" id="toc-rekap-komponen-nilai-uts" class="nav-link" data-scroll-target="#rekap-komponen-nilai-uts">Rekap komponen nilai UTS</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -313,7 +343,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Makalah pra-UTS dan lima laporan kasus individual dengan analisis stimulus–respons, relasi, uji ulang, dan refleksi PASK/SWOT terintegrasi.
+    Makalah pra-UTS dan lima laporan kasus individual (hasil revisi evaluasi kritis) dengan analisis stimulus–respons, relasi, uji ulang, refleksi PASK/SWOT, serta audit batas bukti.
   </div>
 </div>
 
@@ -340,66 +370,66 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Halaman ini merupakan indeks utama, ringkasan eksekutif, dan refleksi lintas sesi untuk Paket Pengumpulan UTS KIPP 2026 atas nama <strong>Olsen Danilson Sitohang</strong> (NIM <strong>18225061</strong>), Kelas K1 Sistem dan Teknologi Informasi ITB. Seluruh transkrip aktual, analisis PASK/SWOT, dan bukti giliran percakapan dimuat secara utuh di dalam masing-masing laporan individual di folder <code>portfolio/UTS/</code>.</p>
+<p>Halaman ini merupakan indeks utama, ringkasan eksekutif, refleksi lintas sesi, dan catatan audit batas bukti untuk Paket Pengumpulan UTS KIPP 2026 atas nama <strong>Olsen Danilson Sitohang</strong> (NIM <strong>18225061</strong>), Kelas K1 Sistem dan Teknologi Informasi ITB. Seluruh transkrip aktual (100% verbatim), audit kritis atas asumsi/klaim simulasi, analisis PASK/SWOT, dan bukti giliran percakapan dimuat utuh pada masing-masing berkas di folder <code>portfolio/UTS/</code>.</p>
 </div>
 </div>
 <section id="paket-jawaban-dan-pemetaan-penugasan" class="level2">
 <h2 class="anchored" data-anchor-id="paket-jawaban-dan-pemetaan-penugasan">Paket jawaban dan pemetaan penugasan</h2>
-<p>Pra-UTS menghasilkan satu makalah konseptual; UTS menghasilkan lima laporan komunikasi aktual yang dijalankan secara berurutan (<strong>1, 2a, 2b, 3a, 3b</strong>). Sesi kedua pada Kasus 2 dan Kasus 3 dimulai sebagai sesi baru dengan target yang berbeda tanpa mewarisi kepercayaan dari target sebelumnya.</p>
+<p>Pra-UTS menghasilkan satu makalah konseptual; UTS menghasilkan lima laporan simulasi komunikasi yang dijalankan berurutan (<strong>1, 2a, 2b, 3a, 3b</strong>). Setiap sesi pada Kasus 2 dan Kasus 3 dijalankan sebagai interaksi independen dengan tokoh target berbeda tanpa mewarisi kepercayaan dari sesi sebelumnya.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
 <th>Tahap</th>
 <th>Laporan Sesi</th>
 <th>Sasaran / Target</th>
-<th>Status Bukti &amp; Usulan Skor</th>
+<th>Status Bukti &amp; Skor Evaluasi Kritis (Pra-Moderasi)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Pra-UTS</td>
 <td><a href="UTS/paper.html">Makalah MBTI dan PASK</a></td>
-<td>Kajian 4 Pertanyaan MBTI &amp; PASK</td>
-<td>Selesai (<code>paper.qmd</code>) — <strong>100/100</strong></td>
+<td>Kajian 4 Pertanyaan Konseptual MBTI, SWOT-like, &amp; PASK</td>
+<td>Selesai (<code>paper.qmd</code>) — <strong>Menunggu nilai dosen (BT)</strong></td>
 </tr>
 <tr class="even">
 <td>1</td>
 <td><a href="UTS/hasil_1_18225061.html">Memimpin Diri dan Terus Belajar</a></td>
-<td>Diri; Budi (K1-02, ISTJ, fiktif)</td>
-<td>Selesai (<code>hasil_1_18225061.qmd</code>) — <strong>92/100</strong></td>
+<td>Diri; pembanding Budi (K1-02, parameter ISTJ, fiktif)</td>
+<td>Selesai (<code>hasil_1_18225061.qmd</code>) — <strong>20/24 (83,33)</strong> <em>(Pra-moderasi)</em></td>
 </tr>
 <tr class="odd">
 <td>2a</td>
 <td><a href="UTS/hasil_2a_18225061.html">Persahabatan &amp; Profesionalitas: Fajar</a></td>
-<td>Fajar (K2-06, ESTP, fiktif)</td>
-<td>Selesai (<code>hasil_2a_18225061.qmd</code>) — <strong>92/100</strong></td>
+<td>Fajar (K2-06, parameter ESTP, fiktif)</td>
+<td>Selesai (<code>hasil_2a_18225061.qmd</code>) — <strong>21/24 (87,50)</strong> <em>(Pra-moderasi)</em></td>
 </tr>
 <tr class="even">
 <td>2b</td>
 <td><a href="UTS/hasil_2b_18225061.html">Persahabatan &amp; Profesionalitas: Elsa</a></td>
-<td>Elsa (K2-05, ISFJ, fiktif)</td>
-<td>Selesai (<code>hasil_2b_18225061.qmd</code>) — <strong>92/100</strong></td>
+<td>Elsa (K2-05, parameter ISFJ, fiktif)</td>
+<td>Selesai (<code>hasil_2b_18225061.qmd</code>) — <strong>22/24 (91,67)</strong> <em>(Pra-moderasi)</em></td>
 </tr>
 <tr class="odd">
 <td>3a</td>
 <td><a href="UTS/hasil_3a_18225061.html">Menawarkan Solusi TI/AI: Budi</a></td>
-<td>Budi (K3-02, ISTJ, fiktif)</td>
-<td>Selesai (<code>hasil_3a_18225061.qmd</code>) — <strong>100/100</strong></td>
+<td>Budi (K3-02, parameter ISTJ, fiktif)</td>
+<td>Selesai (<code>hasil_3a_18225061.qmd</code>) — <strong>20/24 (83,33)</strong> <em>(Pra-moderasi)</em></td>
 </tr>
 <tr class="even">
 <td>3b</td>
 <td><a href="UTS/hasil_3b_18225061.html">Menawarkan Solusi TI/AI: Dimas</a></td>
-<td>Dimas (K3-04, INTJ, fiktif)</td>
-<td>Selesai (<code>hasil_3b_18225061.qmd</code>) — <strong>100/100</strong></td>
+<td>Dimas (K3-04, parameter INTJ, fiktif)</td>
+<td>Selesai (<code>hasil_3b_18225061.qmd</code>) — <strong>22/24 (91,67)</strong> <em>(Pra-moderasi)</em></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Ketentuan Nama Berkas:</strong> Mengikuti instruksi penugasan aktif versi 2.0 (<code>PENUGASAN.md</code> pada paket ZIP individual <code>18225061</code>). Seluruh laporan disimpan di folder <code>portfolio/UTS/</code> dalam format <code>.qmd</code> dan di-render menjadi halaman HTML interaktif untuk asesmen portal.</p>
+<p><strong>Ketentuan Penamaan &amp; Struktur Berkas:</strong> Mengikuti spesifikasi paket penugasan individual versi 2.0 (<code>PENUGASAN.md</code> / <code>PENUGASAN_4.md</code> untuk NIM <code>18225061</code>). Seluruh berkas <code>.qmd</code> tersimpan di direktori <code>portfolio/UTS/</code> untuk dirender ke format HTML. <em>(Catatan teknis: <code>paper.qmd</code> menyertakan direktif <code>include</code> relatif terhadap struktur repositori induk kelas.)</em></p>
 <hr>
 </section>
 <section id="pra-uts-makalah-akademik" class="level2">
 <h2 class="anchored" data-anchor-id="pra-uts-makalah-akademik">Pra-UTS: makalah akademik</h2>
-<p><a href="UTS/paper.html">Makalah Pra-UTS</a> menjawab empat pertanyaan kajian utama melalui definisi operasional, tinjauan literatur kritis, tabel penerapan strategi, dan pustaka terdistribusi.</p>
+<p><a href="UTS/paper.html">Makalah Pra-UTS</a> (<code>paper.qmd</code>) menjawab empat pertanyaan kajian utama melalui definisi operasional, tinjauan literatur kritis terhadap batasan psikometri MBTI (kontinuitas sifat, pencegahan stereotip, serta larangan pelabelan prematur tanpa verifikasi perilaku), matriks penyesuaian komunikasi, penjembatanan konseptual PASK dengan rubrik praktik (Persepsi Profil dan ASK), serta integrasi kerangka <em>SWOT-like</em> dan PASK.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -416,22 +446,22 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><strong>MBTI &amp; Komunikasi</strong></td>
-<td>4 pasang preferensi membentuk 16 tipe kepribadian; preferensi berfungsi mengenali gaya pemrosesan informasi &amp; kebutuhan komunikan, bukan membatasi kemampuan.</td>
+<td>4 pasang preferensi membentuk 16 tipe; berfungsi sebagai heuristik pintu masuk gaya pemrosesan informasi &amp; kebutuhan komunikan, bukan ukuran kapasitas atau alasan pembenaran perilaku.</td>
 <td>Kategori MBTI dan Komunikasi Efektif</td>
 </tr>
 <tr class="even">
 <td><strong>Strategi Profil Spesifik</strong></td>
-<td>Konfirmasi kebutuhan eksplisit, sesuaikan media, tempo, dan urutan pesan, validasi pemahaman, serta sepakati tindakan konkret.</td>
-<td>Strategi Komunikasi untuk Profil Pertentu</td>
+<td>Konfirmasi kebutuhan eksplisit (<em>best-fit approach</em>), sesuaikan media, tempo, dan urutan pesan, validasi pemahaman, serta sepakati tindak lanjut konkret.</td>
+<td>Strategi Komunikasi untuk Profil Tertentu</td>
 </tr>
 <tr class="odd">
 <td><strong>Deteksi Lewat Percakapan</strong></td>
-<td>Mengamati pola respons lintas konteks, menghindari klaim sepihak (<em>over-diagnosis</em>), serta memverifikasi dugaan melalui pertanyaan terbuka.</td>
+<td>Mengamati pola perilaku verbal lintas konteks sebagai hipotesis sementara, mempertimbangkan penjelasan alternatif, dan memverifikasi lewat pertanyaan terbuka tanpa pelabelan dini.</td>
 <td>Mengenali Preferensi melalui Percakapan</td>
 </tr>
 <tr class="even">
 <td><strong>Stimulus, SWOT, &amp; PASK</strong></td>
-<td>Memisahkan persepsi situasi dari kapasitas nyata; melatih <em>Perception, Attitude, Skill, Knowledge</em> (PASK) berbasis indikator perilaku terukur.</td>
+<td>Memilah fakta objektif dari reaksi emosional lewat <em>SWOT-like</em> serta melatih <em>Perception, Attitude, Skill, Knowledge</em> (PASK) untuk beralih dari respons refleks/reaktif ke responsif/apresiatif.</td>
 <td>Stimulus, SWOT-like, dan PASK; Pendidikan untuk Menumbuhkan PASK</td>
 </tr>
 </tbody>
@@ -440,7 +470,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="struktur-laporan-uts" class="level2">
 <h2 class="anchored" data-anchor-id="struktur-laporan-uts">Struktur laporan UTS</h2>
-<p>Setiap laporan individual terdiri dari <strong>empat bagian utama (A–D)</strong> sesuai standar template v2.0:</p>
+<p>Seluruh laporan individual (<code>hasil_1</code> hingga <code>hasil_3b</code>) telah diseragamkan ke dalam <strong>enam bagian utama (A–F)</strong> agar konsisten secara visual maupun metodologis:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -449,25 +479,33 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Bagian</th>
-<th>Elemen yang Diverifikasi</th>
+<th>Elemen yang Didokumentasikan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>A) Identitas</strong></td>
-<td>Nama/NIM (teks), kelas, tanggal pelaksanaan, nomor/judul kasus, nama/ID target, modalitas, status fiktif/nyata, dan kelengkapan transkrip.</td>
+<td>Nama/NIM, kelas, tanggal pelaksanaan, nomor/judul kasus, nama/ID target, modalitas teks, status nyata/fiktif, dan kelengkapan transkrip.</td>
 </tr>
 <tr class="even">
 <td><strong>B) Kasus &amp; Tujuan</strong></td>
-<td>Brief kasus, tujuan SMART &amp; indikator; profil komunikator (SWOT/ASK); dugaan awal profil target sebelum pengungkapan; serta rencana TAIDA.</td>
+<td>Brief kasus, tujuan tindakan, indikator keberhasilan terukur, profil awal komunikator (SWOT/ASK), dugaan awal target, serta pemetaan rencana TAIDA.</td>
 </tr>
 <tr class="odd">
 <td><strong>C) Skrip Percakapan</strong></td>
-<td>Transkrip aktual utuh dari identifikasi hingga konfirmasi ringkasan; ID giliran (<code>U001</code> &amp; <code>AI001</code>); label tahap dan penutur eksplisit.</td>
+<td>Transkrip aktual kronologis (100% verbatim tanpa perubahan redaksional) dari identifikasi hingga konfirmasi (<code>U</code> dan <code>AI</code>).</td>
 </tr>
 <tr class="even">
-<td><strong>D) Hasil, Evaluasi, &amp; Refleksi</strong></td>
-<td>Capaian tujuan; perubahan SWOT/ASK; tabel stimulus–respons–adaptasi; analisis relasi &amp; rasa aman; skenario uji ulang; penilaian 6 dimensi; refleksi &amp; tindak lanjut.</td>
+<td><strong>D) Hasil, Evaluasi, &amp; Refleksi Kritis</strong></td>
+<td>Evaluasi capaian tujuan, perubahan SWOT/ASK, tabel stimulus–respons, <strong>Audit Kritis &amp; Koreksi Mandiri</strong>, dinamika relasi, uji ulang, penilaian 6 dimensi, serta refleksi mendalam (termasuk perubahan ASK diri dan batas transfer).</td>
+</tr>
+<tr class="odd">
+<td><strong>E) Rencana Tindak Lanjut Nyata</strong></td>
+<td>Tabel langkah eksekusi pasca-sesi lengkap dengan target waktu, dukungan/mekanisme, dan indikator verifikasi nyata.</td>
+</tr>
+<tr class="even">
+<td><strong>F) Rekapitulasi Nilai Komponen UTS</strong></td>
+<td>Pemetaan bobot komponen UTS (10% makalah + 90% lima sesi simulasi) yang saling terhubung antarberkas.</td>
 </tr>
 </tbody>
 </table>
@@ -477,18 +515,18 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="kasus-1-memimpin-diri-dan-terus-belajar">Kasus 1: memimpin diri dan terus belajar</h2>
 <section id="tujuan-dan-keadaan-awal" class="level3">
 <h3 class="anchored" data-anchor-id="tujuan-dan-keadaan-awal">Tujuan dan keadaan awal</h3>
-<p>Dalam <a href="UTS/hasil_1_18225061.html">Laporan Sesi 1</a>, Olsen Danilson Sitohang menetapkan fokus pengembangan diri pada perancangan arsitektur perangkat lunak, <em>clean code</em> Pemrograman Berorientasi Objek (OOP), dan integrasi backend modul Sistem Informasi.</p>
-<p>Hambatan utama yang dihadapi adalah <strong>akumulasi utang teknis (<em>technical debt</em>)</strong>: saat dikejar tenggat tugas perkuliahan (seperti Jarkom, Arsikom, dan Matdis), muncul dorongan <em>“yang penting programnya jalan dulu”</em>, menghasilkan kode yang tidak modular dan tanpa dokumentasi API.</p>
-<p><strong>Komitmen SMART (27 Oktober 2026 / 14 hari):</strong> 1. Menyelesaikan <em>refactoring</em> 1 modul backend utama berarsitektur modular. 2. Menyusun dokumentasi API standar menggunakan OpenAPI/Swagger. 3. Menguji keterbacaan dan keandalan jalur kepada minimal <strong>5 orang rekan tim/pengguna</strong>. 4. Membangun <em>coding convention</em> yang dapat dipakai ulang oleh tim.</p>
-<p><strong>Langkah Terkecil 2 Hari (15 Oktober 2026):</strong> Menyiapkan repository GitHub terstruktur, dokumen <em>coding style guide</em> ringkas, dan <em>boilerplate</em> arsitektur modular. Target pembanding yang disimulasikan adalah <strong>Budi (K1-02, ISTJ)</strong>.</p>
+<p>Dalam <a href="UTS/hasil_1_18225061.html">Laporan Sesi 1</a>, kasus berangkat dari pengalaman nyata pengembangan kemampuan perancangan arsitektur perangkat lunak, <em>clean code</em> Pemrograman Berorientasi Objek (OOP), dan integrasi <em>backend</em> modul Sistem Informasi (<code>U003</code>).</p>
+<p>Hambatan utama yang diidentifikasi adalah <strong>akumulasi utang teknis (<em>technical debt</em>)</strong>: di bawah tekanan tenggat paralel lintas mata kuliah (Jarkom, Arsikom, Matdis), muncul dorongan jalan pintas <em>“yang penting programnya jalan dulu”</em> sehingga kode tidak modular dan minim dokumentasi API (<code>U004</code>, <code>U010</code>, <code>U012</code>).</p>
+<p><strong>Komitmen SMART yang dirumuskan bersama fasilitator (<code>AI008</code>, dikonfirmasi <code>U033</code>):</strong> 1. Menyelesaikan <em>refactoring</em> 1 modul <em>backend</em> utama berarsitektur modular pada <strong>27 Oktober 2026 (14 hari sejak 13 Oktober 2026)</strong>. 2. Menyusun dokumentasi API standar menggunakan OpenAPI/Swagger. 3. Menguji keterbacaan dan keandalan jalur kepada minimal <strong>5 orang rekan tim/pengguna</strong>. 4. Membangun <em>coding convention</em> yang dapat dipakai ulang oleh tim (<code>U008</code>).</p>
+<p><strong>Langkah Terkecil 2 Hari (15 Oktober 2026):</strong> Menyiapkan repositori GitHub terstruktur, dokumen <em>coding style guide</em> ringkas, dan <em>boilerplate</em> arsitektur modular (<code>U009</code>, <code>AI010</code>). Tokoh pembanding dalam simulasi adalah <strong>Budi (K1-02, parameter ISTJ)</strong>.</p>
 </section>
-<section id="momen-adaptasi-dan-uji-ulang" class="level3">
-<h3 class="anchored" data-anchor-id="momen-adaptasi-dan-uji-ulang">Momen adaptasi dan uji ulang</h3>
+<section id="momen-adaptasi-uji-ulang-dan-koreksi-kritis" class="level3">
+<h3 class="anchored" data-anchor-id="momen-adaptasi-uji-ulang-dan-koreksi-kritis">Momen adaptasi, uji ulang, dan koreksi kritis</h3>
 <ul>
-<li><strong>Pesan kepada Diri (U013):</strong> <em>“Olsen, keberhasilan dan kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi. Jika kamu tidak mengalokasikan waktu terdedikasi untuk merapikan arsitektur sekarang, kamu hanya menunda kehancuran sistem saat integrasi nanti. Kerjakan dengan benar sejak awal.”</em></li>
-<li><strong>Sesi Pembanding Budi (ISTJ) (U014–U015):</strong> Menjawab kekhawatiran Budi terhadap potensi penundaan jadwal dengan menyediakan <em>boilerplate</em>, <em>style guide</em>, dan <em>checkpoint</em> pengujian per modul.</li>
-<li><strong>Uji Ulang Distraksi Tugas Kelompok (U019):</strong> Merespons secara asertif dengan memprioritaskan <em>milestone</em> backend, lalu menawarkan petunjuk/referensi setelah <em>milestone</em> selesai.</li>
-<li><strong>Uji Ulang Ide Fitur AI (U020–U021):</strong> Menahan <em>scope creep</em> dengan mencatat ide fitur AI ke dalam <em>backlog/issue tracker</em> GitHub di bagian <em>“Future Enhancement”</em>, dengan indikator keberhasilan berupa ketepatan jadwal <em>milestone</em>.</li>
+<li><strong>Pesan kepada Diri (<code>U013</code>):</strong> <em>“Olsen, keberhasilan dan kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi. Jika kamu tidak mengalokasikan waktu terdedikasi untuk merapikan arsitektur sekarang, kamu hanya menunda kehancuran sistem saat integrasi nanti. Kerjakan dengan benar sejak awal.”</em> <em>(Audit kritis: premis absolut bahwa kualitas semata-mata bergantung pada fokus dikoreksi dengan perlunya alokasi blok waktu dan estimasi kapasitas yang realistis.)</em></li>
+<li><strong>Sesi Pembanding Budi (<code>U014</code>–<code>U015</code>):</strong> Menghargai komitmen Budi menjaga kelancaran sistem lama, menjelaskan risiko <em>bug</em> saat ekspansi fitur, serta menawarkan <em>boilerplate</em>, <em>style guide</em>, dan <em>checkpoint</em> pengujian per modul. Budi memberikan penerimaan bersyarat pada pembuktian 2 hari (<code>AI016</code>). <em>(Audit kritis: frasa “Saya jamin jadwal utama tidak terganggu” dikoreksi sebagai janji kuat yang seharusnya dirumuskan sebagai mitigasi bertahap.)</em></li>
+<li><strong>Uji Ulang Distraksi Tugas Luar (<code>U019</code>):</strong> Melakukan penolakan asertif terhadap permintaan bantuan tugas mata kuliah lain demi menjaga <em>milestone backend</em>, sembari menawarkan bantuan petunjuk singkat setelah <em>milestone</em> selesai.</li>
+<li><strong>Uji Ulang <em>Scope Creep</em> Fitur AI (<code>U020</code>–<code>U021</code>):</strong> Mencatat ide fitur rekomendasi AI ke dalam <em>backlog/issue tracker</em> GitHub bagian <em>“Future Enhancement”</em> agar tenggat 14 hari tidak bergeser.</li>
 </ul>
 <table class="caption-top table">
 <colgroup>
@@ -498,31 +536,31 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
-<th>PASK</th>
-<th>Bukti Kualitatif pada Laporan</th>
+<th>Dimensi PASK</th>
+<th>Bukti Verbal pada Transkrip</th>
 <th>Batas Evaluasi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Persepsi</strong></td>
-<td>Mengenali dorongan mengambil jalan pintas &amp; dampak <em>technical debt</em> jangka panjang.</td>
-<td>Catatan harian di luar sesi belum dilampirkan.</td>
+<td>Mengenali pola jalan pintas saat tenggat menumpuk &amp; risiko integrasi (<code>U012</code>, <code>U017</code>).</td>
+<td>Dugaan awal Budi tidak dinyatakan sebelum <code>AI014</code>; pengalaman Budi belum digali lebih dulu (<code>U014</code>).</td>
 </tr>
 <tr class="even">
 <td><strong>Sikap</strong></td>
-<td>Mengutamakan kualitas sistem dan disiplin eksekusi di atas kemudahan sementara.</td>
-<td>Evaluasi motivasi bersifat laporan diri (<em>self-report</em>).</td>
+<td>Menegaskan prioritas kualitas arsitektur jangka panjang di atas kecepatan semu (<code>U013</code>).</td>
+<td>Konsistensi sikap di luar sesi belum teramati.</td>
 </tr>
 <tr class="odd">
 <td><strong>Keterampilan</strong></td>
-<td>Penolakan asertif, manajemen <em>backlog</em> GitHub, dan penjadwalan <em>checkpoint</em>.</td>
-<td>Demonstrasi verbal dalam simulasi.</td>
+<td>Merumuskan penolakan asertif, pengelolaan <em>backlog</em>, dan <em>checkpoint</em> bertahap (<code>U015</code>, <code>U019</code>, <code>U020</code>).</td>
+<td>Demonstrasi verbal pada skenario hipotetis; tidak ada giliran uji ulang lanjutan bersama Budi.</td>
 </tr>
 <tr class="even">
 <td><strong>Pengetahuan</strong></td>
-<td>Menjelaskan <em>clean code</em> OOP, OpenAPI/Swagger, <em>boilerplate</em>, dan <em>issue tracking</em>.</td>
-<td>Kemampuan eksekusi koding belum diuji langsung.</td>
+<td>Menjelaskan modularitas OOP, OpenAPI/Swagger, <em>boilerplate</em>, dan kontrol <em>scope creep</em> (<code>U006</code>, <code>U014</code>, <code>U020</code>).</td>
+<td>Indikator <code>U021</code> baru mengukur ketepatan jadwal, sedangkan bukti <em>commit</em> repositori berada di luar sesi.</td>
 </tr>
 </tbody>
 </table>
@@ -531,20 +569,22 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="kasus-2-persahabatan-dan-profesionalitas" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-2-persahabatan-dan-profesionalitas">Kasus 2: persahabatan dan profesionalitas</h2>
-<section id="sesi-2a-fajar-kesepakatan-praktis-dukungan-payload-dan-mock-server" class="level3">
-<h3 class="anchored" data-anchor-id="sesi-2a-fajar-kesepakatan-praktis-dukungan-payload-dan-mock-server">Sesi 2a — Fajar: kesepakatan praktis, dukungan payload, dan mock server</h3>
-<p>Dalam <a href="UTS/hasil_2a_18225061.html">Laporan Sesi 2a</a>, Fajar (K2-06, ESTP) merasa pembagian tugas kelompok tidak adil dan enggan mengikuti rapat yang berbelit-belit di tengah tekanan praktikum lain.</p>
+<section id="sesi-2a-fajar-penyederhanaan-tugas-dukungan-payload-dan-mock-server" class="level3">
+<h3 class="anchored" data-anchor-id="sesi-2a-fajar-penyederhanaan-tugas-dukungan-payload-dan-mock-server">Sesi 2a — Fajar: penyederhanaan tugas, dukungan payload, dan mock server</h3>
+<p>Dalam <a href="UTS/hasil_2a_18225061.html">Laporan Sesi 2a</a>, tokoh fiktif <strong>Fajar (K2-06, parameter ESTP)</strong> menahan pengumpulan tugas karena merasa pembagian kerja tidak adil, kriteria selesai kabur, dan enggan mengikuti rapat berlarut di tengah jadwal praktikum lain (<code>AI002</code>–<code>AI003</code>).</p>
 <ul>
-<li><strong>Adaptasi Repertoar (U003–U005):</strong> Mengapresiasi waktu Fajar, menyederhanakan tanggung jawab Fajar murni menjadi <strong>2 poin utama</strong> (uji fungsi API login dan screenshot hasil di tabel 1), serta menyediakan file contoh <em>payload request</em> <code>.json</code> untuk Postman agar Fajar tidak perlu menyusun dari nol. Fajar berkomitmen menyelesaikan tugas sebelum pukul <strong>20.00 WIB</strong>.</li>
-<li><strong>Uji Ulang Event Server Down (U008–AI009):</strong> Pada pukul 19.30 WIB server mengalami <em>error 500</em>. Peserta merespons cepat dengan me-<em>restart</em> server, menyediakan <em>mock server</em> cadangan di <code>localhost/mock</code> (200 OK), serta mengirimkan video panduan 15 detik. Fajar berhasil mengunggah screenshot tepat pukul <strong>20.00 WIB</strong>.</li>
+<li><strong>Adaptasi Repertoar (<code>U003</code>–<code>U006</code>):</strong> Mengapresiasi waktu Fajar, menyederhanakan porsinya menjadi <strong>2 poin konkret</strong> (uji fungsi API login dan tangkapan layar hasil di tabel 1), serta menyatakan pengiriman berkas contoh <em>payload request</em> <code>.json</code> untuk Postman dengan target selesai pukul <strong>20.00 WIB</strong>.</li>
+<li><strong>Uji Ulang <em>Error 500</em> (<code>U008</code>–<code>AI009</code>):</strong> Saat simulasi memunculkan kendala <em>500 Internal Server Error</em> pada pukul 19.30 WIB, peserta merespons cepat dengan skenario <em>restart</em> server, penyediaan <em>endpoint mock</em> (<code>localhost/mock</code>), serta tawaran video panduan 15 detik. Fajar dalam simulasi menyatakan tugas selesai pukul <strong>20.00 WIB</strong>.</li>
+<li><strong>Audit Kritis &amp; Batas Teknis:</strong> Seluruh tindakan (berkas <code>.json</code>, <em>mock server</em>, unggahan tabel) merupakan klaim dalam skenario fiktif. Secara teknis, alamat <code>localhost/mock</code> merujuk pada mesin lokal masing-masing pengguna sehingga memerlukan konfigurasi <em>port forwarding</em>/<em>tunneling</em> agar dapat diakses rekan tim; janji <em>“siaga dalam 5 menit”</em> (<code>U006</code>) juga bersifat terlalu mutlak, video 15 detik baru sebatas ditawarkan (<code>U008</code>), dan konfirmasi akhir tercatat oleh simulator (<code>AI012</code>) tanpa giliran penutup terpisah dari peserta.</li>
 </ul>
 </section>
-<section id="sesi-2b-elsa-empati-pembagian-murni-dan-skenario-50-50" class="level3">
-<h3 class="anchored" data-anchor-id="sesi-2b-elsa-empati-pembagian-murni-dan-skenario-50-50">Sesi 2b — Elsa: empati, pembagian murni, dan skenario 50-50</h3>
-<p>Dalam <a href="UTS/hasil_2b_18225061.html">Laporan Sesi 2b</a>, Elsa (K2-05, ISFJ) merasa beban membantu anggota lain tidak terlihat, khawatir membebani Rian jika tugas diubah, dan bingung akan batas tanggung jawabnya.</p>
+<section id="sesi-2b-elsa-validasi-empati-redistribusi-transparan-dan-skenario-50-50" class="level3">
+<h3 class="anchored" data-anchor-id="sesi-2b-elsa-validasi-empati-redistribusi-transparan-dan-skenario-50-50">Sesi 2b — Elsa: validasi empati, redistribusi transparan, dan skenario 50-50</h3>
+<p>Dalam <a href="UTS/hasil_2b_18225061.html">Laporan Sesi 2b</a>, tokoh fiktif <strong>Elsa (K2-05, parameter ISFJ)</strong> enggan menyampaikan keluhan karena khawatir dianggap lepas tangan, merasa beban membantu teman tidak terlihat, dan takut perubahan tugas membebani anggota lain (<code>AI002</code>–<code>AI004</code>).</p>
 <ul>
-<li><strong>Adaptasi Repertoar (U003–U005):</strong> Memvalidasi empati Elsa, memfokuskan porsi Elsa murni pada <strong>pengolahan tabel data sampel Modul 2</strong>, mengalihkan penulisan narasi dan <em>formatting</em> ke Rian setelah konfirmasi langsung, serta memberikan template Excel ber-rumus. Elsa berkomitmen selesai pukul <strong>20.30 WIB</strong>.</li>
-<li><strong>Uji Ulang Outlier Data (U008–AI010):</strong> Saat subtugas pembersihan <em>outlier</em> di sheet 2 terbukti rumit, peserta menawarkan mengambil alih sheet 2. Elsa mengusulkan pembagian <strong>50-50</strong>. Peserta menyetujui, memberikan penanda warna hijau otomatis di Excel dan panduan 3 langkah. Elsa mengunggah berkas ke Drive pada pukul <strong>20.25 WIB</strong>.</li>
+<li><strong>Adaptasi Repertoar (<code>U003</code>–<code>U006</code>):</strong> Memvalidasi beban bantuan Elsa, memfokuskan porsinya murni pada <strong>pengolahan tabel data sampel Modul 2</strong>, menginformasikan pengalihan narasi dan <em>formatting</em> kepada Rian agar Elsa tenang, serta menyatakan penyediaan templat Excel dengan target pukul <strong>20.30 WIB</strong>.</li>
+<li><strong>Uji Ulang <em>Outlier</em> Sheet 2 (<code>U008</code>–<code>AI011</code>):</strong> Ketika subtugas pembersihan <em>outlier</em> di <em>sheet 2</em> memakan waktu (<code>AI008</code>), peserta menawarkan pengambilalihan penuh (<code>U008</code>), lalu menghormati usul balasan Elsa untuk membagi pekerjaan <strong>50-50</strong> (<code>AI009</code>, <code>U009</code>) disertai penanda warna hijau dan panduan 3 langkah. Elsa dalam simulasi menyatakan berkas terunggah pukul <strong>20.25 WIB</strong>.</li>
+<li><strong>Audit Kritis &amp; Batas Bukti:</strong> Rian tidak diperankan dalam simulasi (persetujuannya hanya diklaim pada <code>U005</code>), berkas Excel dan instruksi 3 langkah tidak dilampirkan secara literal, dan penyelesaian bagian bawah <em>sheet 2</em> yang menjadi porsi peserta tidak dinyatakan secara eksplisit hingga akhir transkrip.</li>
 </ul>
 </section>
 <section id="perbandingan-adaptasi-kasus-2" class="level3">
@@ -558,30 +598,30 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Aspek Komunikasi</th>
-<th>Sesi 2a — Fajar (ESTP)</th>
-<th>Sesi 2b — Elsa (ISFJ)</th>
+<th>Sesi 2a — Fajar (Parameter ESTP)</th>
+<th>Sesi 2b — Elsa (Parameter ISFJ)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Hambatan Utama</strong></td>
-<td>Rapat teori panjang, ketidakjelasan kriteria selesai.</td>
-<td>Beban bantuan tak terlihat, takut membebani Rian.</td>
+<td>Rapat panjang, kriteria selesai tidak spesifik, kekhawatiran format dari nol.</td>
+<td>Beban bantuan tak terlihat, takut membebani Rian, batas tanggung jawab kabur.</td>
 </tr>
 <tr class="even">
 <td><strong>Repertoar Komunikasi</strong></td>
-<td>Bahasa lugas, penyederhanaan 2 poin, file <code>.json</code>.</td>
-<td>Validasi empati, pembagian tegas, template Excel.</td>
+<td>Bahasa ringkas, penyederhanaan 2 poin, klaim dukungan <code>.json</code> &amp; siaga 5 menit.</td>
+<td>Validasi empati, pemurnian 1 tugas, kepastian persetujuan Rian, klaim templat Excel.</td>
 </tr>
 <tr class="odd">
-<td><strong>Solusi Uji Ulang</strong></td>
-<td><em>Mock server</em> <code>localhost/mock</code> + video 15 detik.</td>
-<td>Pembagian 50-50 sheet 2 + penanda hijau Excel.</td>
+<td><strong>Respons Uji Ulang</strong></td>
+<td>Solusi cepat pengganti server + tawaran video 15 detik <em>(dikoreksi: isu teknis <code>localhost</code>)</em>.</td>
+<td>Menerima usul bagi dua 50-50 dari Elsa + klaim penanda warna hijau &amp; 3 langkah.</td>
 </tr>
 <tr class="even">
-<td><strong>Hasil &amp; Ketepatan</strong></td>
-<td>Komitmen jam 20.00 WIB tercapai tepat waktu.</td>
-<td>Berkas terunggah di Drive jam 20.25 WIB (lebih awal).</td>
+<td><strong>Capaian dalam Simulasi</strong></td>
+<td>Komitmen pukul 20.00 WIB terpenuhi dalam peran chatbot (<code>AI009</code>).</td>
+<td>Berkas dinyatakan terunggah pukul 20.25 WIB dalam peran chatbot (<code>AI010</code>).</td>
 </tr>
 </tbody>
 </table>
@@ -590,20 +630,22 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="kasus-3-menawarkan-solusi-ti-dan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-3-menawarkan-solusi-ti-dan-ai">Kasus 3: menawarkan solusi TI dan AI</h2>
-<section id="sesi-3a-budi-transparansi-biaya-fail-safe-100-dan-checklist" class="level3">
-<h3 class="anchored" data-anchor-id="sesi-3a-budi-transparansi-biaya-fail-safe-100-dan-checklist">Sesi 3a — Budi: transparansi biaya, fail-safe 100%, dan checklist</h3>
-<p>Dalam <a href="UTS/hasil_3a_18225061.html">Laporan Sesi 3a</a>, Budi (K3-02, ISTJ) ragu mengadopsi AI karena takut biaya membengkak tak terduga dan merusak prosedur operasional pencatatan yang sudah tertib.</p>
+<section id="sesi-3a-budi-transparansi-biaya-mekanisme-cadangan-dan-pemilahan-pesanan-khusus" class="level3">
+<h3 class="anchored" data-anchor-id="sesi-3a-budi-transparansi-biaya-mekanisme-cadangan-dan-pemilahan-pesanan-khusus">Sesi 3a — Budi: transparansi biaya, mekanisme cadangan, dan pemilahan pesanan khusus</h3>
+<p>Dalam <a href="UTS/hasil_3a_18225061.html">Laporan Sesi 3a</a>, tokoh fiktif <strong>Budi (K3-02, parameter ISTJ)</strong> menghadapi penumpukan pertanyaan stok/resi dan keterlambatan pencatatan pesanan, namun khawatir AI menimbulkan biaya tak terduga dan mengacaukan prosedur tertib yang sudah berjalan (<code>AI002</code>–<code>AI003</code>).</p>
 <ul>
-<li><strong>Adaptasi Repertoar (U003–U006):</strong> Menjelaskan bahwa agen AI hanya bertugas memilah &amp; menyiapkan draf jawaban FAQ di layar (keputusan kirim 100% di tangan staf). Menetapkan biaya transparan: <em>pilot</em> 14 hari <strong>Rp 0</strong>, dan biaya berlangganan flat <strong>Rp 150.000/bulan</strong>. Menjamin <em>fail-safe</em> 100% (otomatis beralih ke WA Web manual dan database lokal jika koneksi terputus). Disepakati <em>pilot</em> hari <strong>Jumat pukul 14.00 WIB</strong> (45 menit, 10 FAQ).</li>
-<li><strong>Uji Ulang Pesanan Khusus (U008–AI010):</strong> Menghadapi 15% pesanan kustom yang rumit, peserta mengecualikan pesanan khusus 100% dari AI (tetap manual di buku utama), serta menyediakan <strong><em>Checklist 3 Kriteria Sederhana</em></strong> (dicetak di samping monitor) dan penanda otomatis warna kuning di sistem AI.</li>
+<li><strong>Adaptasi Repertoar (<code>U003</code>–<code>U006</code>):</strong> Menghargai ketertiban kerja Budi, memosisikan AI sebatas penyusun draf jawaban FAQ (keputusan kirim tetap di tangan staf), memaparkan asumsi biaya transparan (<em>pilot</em> 14 hari <strong>Rp 0</strong>, selanjutnya flat <strong>Rp 150.000/bulan</strong>), serta menjamin mekanisme cadangan (<em>fail-safe</em>) ke WhatsApp Web manual dan penyimpanan lokal. Disepakati sesi <em>pilot</em> hari <strong>Jumat pukul 14.00 WIB</strong> (45 menit, 10 FAQ).</li>
+<li><strong>Uji Ulang Pesanan Khusus (<code>U008</code>–<code>AI011</code>):</strong> Merespons kekhawatiran atas 15% pesanan kustom non-standar (<code>AI008</code>), peserta mengecualikan pesanan khusus sepenuhnya dari sistem AI (tetap manual) dan menawarkan <strong><em>Checklist 3 Kriteria Sederhana</em></strong> beserta penanda otomatis warna kuning untuk kata kunci kustom (<code>U008</code>–<code>U009</code>).</li>
+<li><strong>Audit Kritis &amp; Batas Asumsi:</strong> Klaim teknis <em>fail-safe 100%</em> dan peralihan <em>detik itu juga</em> (<code>U005</code>) dikoreksi sebagai <em>overclaim</em> rekayasa sistem; angka <em>“15% pesanan khusus”</em> (satuan pesanan) sempat dikacaukan menjadi <em>“85% pesan FAQ”</em> (satuan pesan, <code>U008</code>); klaim cetakan <em>checklist</em> fisik di samping monitor (<code>U009</code>) mustahil dilakukan dalam chat jarak jauh; serta ukuran keberhasilan <em>pilot</em> 14 hari dan solusi langsung untuk pencatatan pesanan tercecer belum dirinci.</li>
 </ul>
 </section>
-<section id="sesi-3b-dimas-akurasi-jujur-human-in-the-loop-dan-slider-threshold" class="level3">
-<h3 class="anchored" data-anchor-id="sesi-3b-dimas-akurasi-jujur-human-in-the-loop-dan-slider-threshold">Sesi 3b — Dimas: akurasi jujur, human-in-the-loop, dan slider threshold</h3>
-<p>Dalam <a href="UTS/hasil_3b_18225061.html">Laporan Sesi 3b</a>, Dimas (K3-04, INTJ) adalah penilai teknis yang sangat analitis-kritis, skeptis terhadap janji manis AI, dan menuntut bukti logika serta kontrol penuh.</p>
+<section id="sesi-3b-dimas-akurasi-berbatas-human-in-the-loop-dan-kontrol-ambang-kepercayaan" class="level3">
+<h3 class="anchored" data-anchor-id="sesi-3b-dimas-akurasi-berbatas-human-in-the-loop-dan-kontrol-ambang-kepercayaan">Sesi 3b — Dimas: akurasi berbatas, human-in-the-loop, dan kontrol ambang kepercayaan</h3>
+<p>Dalam <a href="UTS/hasil_3b_18225061.html">Laporan Sesi 3b</a>, tokoh fiktif <strong>Dimas (K3-04, parameter INTJ)</strong> bersikap skeptis terhadap klaim AI yang muluk dan menuntut bukti kuantitatif, batasan kesalahan yang jujur, serta kontrol penuh di tangan staf (<code>AI002</code>–<code>AI004</code>).</p>
 <ul>
-<li><strong>Adaptasi Repertoar (U003–U006):</strong> Menyajikan data akurasi jujur (<strong>92% akurat vs 8% error</strong>), menjelaskan arsitektur <em>Human-in-the-Loop</em> (tombol kirim 100% manual oleh staf / <em>human override</em> dalam 2 detik), dan menawarkan <em>Pilot Benchmark Test</em> 7 hari dengan <strong>3 metrik kuantitatif</strong> (<em>Average Handling Time</em> &lt;45 detik, <em>Staff Approval Rate</em> &gt;85%, pesanan tercecer 0). Disepakati sesi Jumat pukul 14.00 WIB (dokumen 2 halaman).</li>
-<li><strong>Uji Ulang Ambiguitas Bahasa (U008–AI011):</strong> Menangani bahasa gaul/ambigu dengan menetapkan <strong><em>Confidence Threshold</em> 85%</strong> dan <strong><em>Label Merah</em></strong> otomatis (langsung dilempar ke staf manual). Menyediakan slider <strong><em>Threshold Adjustment</em></strong> di dashboard agar Dimas dapat mengatur batas akurasi dan memantau dampak data secara <em>real-time</em>.</li>
+<li><strong>Adaptasi Repertoar (<code>U003</code>–<code>U006</code>):</strong> Menghindari klaim sempurna dengan memaparkan asumsi performa uji (<strong>92% akurat vs 8% ambigu/error</strong>), menjelaskan arsitektur <em>Human-in-the-Loop</em> (tombol kirim dan <em>override</em> 100% pada staf), dan mengusulkan <em>Pilot Benchmark Test</em> 7 hari tanpa biaya dengan <strong>3 metrik evaluasi mandiri</strong> (<em>Average Handling Time</em> &lt;45 detik, <em>Staff Approval Rate</em> &gt;85%, pesanan tercecer 0). Disepakati sesi persiapan hari <strong>Jumat pukul 14.00 WIB</strong> dengan pengiriman dokumen ringkas 2 halaman.</li>
+<li><strong>Uji Ulang Ambiguitas Bahasa (<code>U008</code>–<code>AI011</code>):</strong> Menangani risiko salah tafsir pada bahasa gaul/ambigu dengan menetapkan <strong><em>Confidence Threshold</em> 85%</strong> dan <strong><em>Label Merah</em></strong> otomatis (langsung dialihkan ke alur manual tanpa draf AI), dilengkapi <em>slider</em> <strong><em>Threshold Adjustment</em></strong> (80%–90%) agar tim Dimas dapat menyetel batas kepercayaan secara mandiri.</li>
+<li><strong>Audit Kritis &amp; Batas Asumsi:</strong> Angka <em>benchmark</em> waktu (<code>3 menit menjadi 10 detik</code>) dan akurasi (<code>92%</code>) disebutkan pada <code>U003</code> sebelum menggali <em>baseline</em> operasional mitra (<code>AI003</code>), klaim pembaruan <em>dashboard</em> siap pakai secara instan (<code>U010</code>) tidak dapat diverifikasi di dalam chat, dan kalibrasi <em>confidence score</em> tetap memerlukan pengujian data lokal selama <em>pilot</em> 7 hari.</li>
 </ul>
 </section>
 <section id="perbandingan-adaptasi-kasus-3" class="level3">
@@ -617,30 +659,30 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Aspek Komunikasi</th>
-<th>Sesi 3a — Budi (ISTJ)</th>
-<th>Sesi 3b — Dimas (INTJ)</th>
+<th>Sesi 3a — Budi (Parameter ISTJ)</th>
+<th>Sesi 3b — Dimas (Parameter INTJ)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Hambatan Utama</strong></td>
-<td>Keraguan biaya &amp; takut prosedur lama terganggu.</td>
-<td>Skeptis pada janji AI, menuntut kontrol &amp; data rasional.</td>
+<td>Takut biaya membengkak &amp; prosedur pencatatan terganggu.</td>
+<td>Skeptis klaim muluk AI, menuntut kontrol &amp; metrik evaluatif.</td>
 </tr>
 <tr class="even">
 <td><strong>Repertoar Utama</strong></td>
-<td>Skema Rp 150rb/bln, <em>fail-safe</em> 100%, pendampingan.</td>
-<td>Data akurasi 92% vs 8%, <em>Human-in-the-Loop</em>, 3 metrik pilot.</td>
+<td>Asumsi biaya flat Rp 150rb/bln, cadangan manual, pendampingan 45 menit.</td>
+<td>Asumsi akurasi 92% vs 8%, <em>Human-in-the-Loop</em>, 3 metrik <em>benchmark</em>.</td>
 </tr>
 <tr class="odd">
 <td><strong>Solusi Uji Ulang</strong></td>
-<td><em>Checklist 3 Kriteria</em> + penanda warna kuning.</td>
-<td><em>Confidence Threshold</em> 85%, Label Merah, slider <em>adjustment</em>.</td>
+<td>Pengecualian pesanan khusus + <em>Checklist 3 Kriteria</em> &amp; penanda kuning.</td>
+<td><em>Confidence Threshold</em> 85%, <em>Label Merah</em>, &amp; <em>slider</em> pengaturan mandiri.</td>
 </tr>
 <tr class="even">
-<td><strong>Bentuk Kesepakatan</strong></td>
-<td><em>Pilot test</em> Jumat 14.00 WIB (10 FAQ).</td>
-<td><em>Pilot Benchmark Test</em> Jumat 14.00 WIB (dokumen 2 hlm).</td>
+<td><strong>Kesepakatan Simulasi</strong></td>
+<td>Sesi <em>pilot</em> Jumat 14.00 WIB (10 FAQ; KPI evaluasi perlu dirinci).</td>
+<td>Sesi <em>Pilot Benchmark Test</em> Jumat 14.00 WIB (7 hari uji mandiri).</td>
 </tr>
 </tbody>
 </table>
@@ -649,7 +691,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="evaluasi-stimulus-relasi-dan-pask" class="level2">
 <h2 class="anchored" data-anchor-id="evaluasi-stimulus-relasi-dan-pask">Evaluasi stimulus, relasi, dan PASK</h2>
-<p>Tabel berikut merangkum alur pergeseran keadaan awal, stimulus komunikator, respons target, adaptasi, dan bukti perilaku dari seluruh sesi:</p>
+<p>Tabel berikut merangkum pergeseran status simulasi, stimulus komunikator, respons target, adaptasi, serta batas bukti dari kelima sesi:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -663,72 +705,85 @@ ul.task-list li input[type="checkbox"] {
 <th>Sesi &amp; Target</th>
 <th>Status Awal</th>
 <th>Stimulus Komunikator</th>
-<th>Respons &amp; Perubahan Relasi</th>
-<th>Adaptasi &amp; Bukti Lanjutan</th>
+<th>Respons &amp; Dinamika Relasi</th>
+<th>Adaptasi &amp; Catatan Batas Bukti</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Sesi 1</strong> (Budi ISTJ)</td>
-<td>Takut <em>refactoring</em> merusak jadwal &amp; standar.</td>
-<td><em>Boilerplate</em>, <em>style guide</em>, &amp; <em>checkpoint</em> per modul.</td>
-<td>Budi terbuka setelah kepastian prosedur diberikan.</td>
-<td>Menyiapkan <em>boilerplate</em> 2 hari &amp; <em>backlog</em> GitHub (<code>U015</code>, <code>U020</code>).</td>
+<td><strong>Sesi 1</strong> (Budi K1-02)</td>
+<td>Khawatir <em>refactoring</em> merusak jadwal &amp; standar.</td>
+<td>Penghargaan tanggung jawab, <em>boilerplate</em>, <em>style guide</em>, &amp; <em>checkpoint</em> per modul.</td>
+<td>Kepercayaan bersyarat pada pembuktian 2 hari (<code>AI016</code>).</td>
+<td>Rencana komitmen <code>15 Okt</code> &amp; <code>27 Okt 2026</code> + <em>backlog</em> GitHub (<code>U015</code>, <code>U020</code>); belum ada bukti <em>commit</em> riil.</td>
 </tr>
 <tr class="even">
-<td><strong>Sesi 2a</strong> (Fajar ESTP)</td>
-<td>Rapat teori membosankan, beban tidak adil.</td>
-<td>Penyederhanaan 2 poin &amp; file <code>.json</code> Postman.</td>
-<td>Defensivitas turun; Fajar berkomitmen jam 20.00 WIB.</td>
-<td><em>Restart</em> server + <em>mock server</em> <code>localhost/mock</code> (<code>U005</code>, <code>U008</code>).</td>
+<td><strong>Sesi 2a</strong> (Fajar K2-06)</td>
+<td>Tidak sabar pada rapat panjang; beban dirasa timpang.</td>
+<td>Apresiasi waktu, pemangkasan ke 2 poin, &amp; dukungan contoh <code>.json</code>.</td>
+<td>Defensivitas turun; komitmen pukul 20.00 WIB (<code>AI006</code>).</td>
+<td>Solusi <em>mock server</em> &amp; video 15 detik (<code>U008</code>); klaim simulasi &amp; koreksi teknis <code>localhost</code>.</td>
 </tr>
 <tr class="odd">
-<td><strong>Sesi 2b</strong> (Elsa ISFJ)</td>
-<td>Cemas membebani orang lain &amp; beban tak terlihat.</td>
-<td>Memvalidasi empati, porsi murni, &amp; template Excel.</td>
-<td>Rasa aman tinggi; Elsa berkomitmen jam 20.30 WIB.</td>
-<td>Skenario 50-50 sheet 2 + penanda hijau Excel (<code>U004</code>, <code>U009</code>).</td>
+<td><strong>Sesi 2b</strong> (Elsa K2-05)</td>
+<td>Cemas membebani rekan lain; batas tugas membingungkan.</td>
+<td>Validasi empati, pemurnian 1 tugas, kepastian Rian, &amp; templat Excel.</td>
+<td>Rasa aman meningkat; komitmen pukul 20.30 WIB (<code>AI006</code>).</td>
+<td>Bagi dua 50-50 <em>sheet 2</em> + penanda hijau (<code>U009</code>); konfirmasi Rian &amp; berkas hanya klaim simulasi.</td>
 </tr>
 <tr class="even">
-<td><strong>Sesi 3a</strong> (Budi ISTJ)</td>
-<td>Ragu biaya membengkak &amp; gangguan prosedur.</td>
-<td>Skema Rp 150rb/bln, <em>fail-safe</em> 100% WA Web manual.</td>
-<td>Rasa percaya tinggi; menyepakati <em>pilot</em> Jumat 14.00.</td>
-<td><em>Checklist 3 Kriteria</em> + penanda kuning AI (<code>U004</code>, <code>U009</code>).</td>
+<td><strong>Sesi 3a</strong> (Budi K3-02)</td>
+<td>Ragu biaya tak terduga &amp; risiko gangguan prosedur.</td>
+<td>Penghargaan ketertiban, asumsi biaya flat, cadangan WA Web manual.</td>
+<td>Percaya dengan syarat cadangan; sepakat <em>pilot</em> Jumat (<code>AI006</code>).</td>
+<td>Pengecualian pesanan khusus &amp; <em>Checklist 3 Kriteria</em> (<code>U008</code>–<code>U009</code>); <em>overclaim</em> 100% dikoreksi.</td>
 </tr>
 <tr class="odd">
-<td><strong>Sesi 3b</strong> (Dimas INTJ)</td>
-<td>Skeptis klaim AI, takut kehilangan kontrol.</td>
-<td>Akurasi jujur 92% vs 8%, <em>Human-in-the-Loop</em>, 3 metrik.</td>
-<td>Rasa dihormati tinggi; menyetujui <em>pilot benchmark</em>.</td>
-<td><em>Threshold</em> 85%, Label Merah, &amp; slider real-time (<code>U003</code>, <code>U008</code>).</td>
+<td><strong>Sesi 3b</strong> (Dimas K3-04)</td>
+<td>Skeptis klaim AI; protektif terhadap otonomi staf.</td>
+<td>Validasi nalar kritis, akurasi berbatas (92%/8%), <em>Human-in-the-Loop</em>.</td>
+<td>Rasa dihormati tinggi; sepakat <em>benchmark</em> 7 hari (<code>AI006</code>).</td>
+<td><em>Threshold</em> 85%, <em>Label Merah</em>, &amp; <em>slider</em> mandiri (<code>U008</code>–<code>U009</code>); metrik bersifat asumsi simulasi.</td>
 </tr>
 </tbody>
 </table>
 <hr>
 </section>
+<section id="audit-mandiri-batas-bukti-validasi-profil-dan-fasilitasi-lintas-sesi" class="level2">
+<h2 class="anchored" data-anchor-id="audit-mandiri-batas-bukti-validasi-profil-dan-fasilitasi-lintas-sesi">Audit mandiri: batas bukti, validasi profil, dan fasilitasi lintas sesi</h2>
+<p>Sebagai bentuk evaluasi kritis pasca-sesi terhadap seluruh paket UTS, terdapat empat batasan metodologis dan teknis yang dicatat secara transparan di setiap laporan:</p>
+<ol type="1">
+<li><strong>Simulasi Verbal vs.&nbsp;Bukti Dunia Nyata:</strong> Seluruh kesepakatan waktu, berkas contoh, <em>mock server</em>, templat Excel, dokumen 2 halaman, dan <em>dashboard slider</em> terjadi dalam percakapan teks simulasi. Perubahan sikap tokoh (Fajar, Elsa, Budi, Dimas) adalah respons peran chatbot dan tidak mewakili uji coba lapangan maupun pengukuran prosodi/nonverbal.</li>
+<li><strong>Koreksi atas Janji dan Asumsi Teknis (<em>Overpromise</em>):</strong> Pada beberapa giliran simulasi muncul jaminan absolut atau klaim yang melampaui batas uji percakapan—seperti <em>“fail-safe 100%”</em> (<code>Sesi 3a, U005</code>), <em>“siaga jam berapa pun dalam 5 menit”</em> (<code>Sesi 2a, U006</code>), alamat <code>localhost/mock</code> tanpa konfigurasi jaringan (<code>Sesi 2a, U008</code>), penyajian angka <em>benchmark</em> sebelum menggali <em>baseline</em> mitra (<code>Sesi 3b, U003</code>), serta pembaruan <em>dashboard</em> instan (<code>Sesi 3b, U010</code>). Seluruhnya telah diaudit dan dikoreksi pada Bagian D masing-masing laporan.</li>
+<li><strong>Kedudukan Preferensi MBTI dan Larangan Pelabelan Prematur:</strong> Kode preferensi (<code>ISTJ</code>, <code>ESTP</code>, <code>ISFJ</code>, <code>INTJ</code>) yang tercantum pada bagian Identitas adalah parameter perancangan tokoh fiktif, bukan diagnosis psikologis. Pada <code>Sesi 2a</code>, <code>Sesi 2b</code>, <code>Sesi 3a</code>, dan <code>Sesi 3b</code>, label tipe dan rumusan kebutuhan awal sempat dituliskan pada <code>U002</code>/<code>U007</code> sebelum pengungkapan resmi oleh simulator pada akhir sesi, sehingga bagian tersebut tidak diklaim sebagai hasil inferensi perilaku murni dari transkrip.</li>
+<li><strong>Keterbatasan Fasilitasi Lintas Sesi:</strong> Simulator dalam beberapa sesi menyetujui klaim peserta tanpa meminta bukti artefak (<code>Sesi 2a</code>–<code>3b</code>), sempat menyebut karakter tokoh Budi lebih awal pada <code>Sesi 1 (AI014)</code>, dan menampilkan konfirmasi penutup tanpa giliran balasan peserta pada <code>Sesi 2a (AI012)</code>. Kontribusi fasilitasi ini dicatat secara eksplisit untuk bahan moderasi dosen.</li>
+</ol>
+<hr>
+</section>
 <section id="penilaian-enam-dimensi-dan-rekap-nilai" class="level2">
-<h2 class="anchored" data-anchor-id="penilaian-enam-dimensi-dan-rekap-nilai">Penilaian enam dimensi dan Rekap Nilai</h2>
-<p>Penilaian performa komunikasi didasarkan pada 6 dimensi kualitatif KIPP (skala 1–4): 1. <strong>Tujuan dan Konteks:</strong> Kejelasan sasaran SMART, batas tanggung jawab, dan kondisi awal. 2. <strong>Persepsi &amp; Validasi Profil:</strong> Pengenalan preferensi MBTI target dan pengungkapan kebutuhan riil. 3. <strong>Pemilihan &amp; Urutan Repertoar:</strong> Keselarasan strategi komunikasi dengan gaya pemrosesan target. 4. <strong>Eksekusi Jelas, Peduli, &amp; Konsisten:</strong> Kejelasan pesan, empati personal, dan kepatuhan janji. 5. <strong>Evaluasi &amp; Adaptasi:</strong> Kemampuan membaca keluhan baru dan menyesuaikan rencana pada uji ulang. 6. <strong>Refleksi &amp; Lesson Learned:</strong> Kedalaman analisis PASK/SWOT dan pemaknaan relasional pasca-sesi.</p>
-<section id="rekap-nilai-komponen-uts" class="level3">
-<h3 class="anchored" data-anchor-id="rekap-nilai-komponen-uts">Rekap nilai komponen UTS</h3>
-<p>Nilai Akhir UTS = (0,10 × Makalah) + 0,18 × (Sesi 1 + Sesi 2a + Sesi 2b + Sesi 3a + Sesi 3b) = (0,10 × 100) + 0,18 × (92 + 92 + 92 + 100 + 100) = 10 + 0,18 × (476) = 10 + 85,68 = 95,68 (dibulatkan menjadi 96/100)</p>
+<h2 class="anchored" data-anchor-id="penilaian-enam-dimensi-dan-rekap-nilai">Penilaian enam dimensi dan rekap nilai</h2>
+<p>Penilaian performa simulasi merujuk pada 6 dimensi kualitatif KIPP (skala 1–4): 1. <strong>Tujuan dan Konteks:</strong> Kejelasan sasaran SMART, indikator keberhasilan, dan batas tanggung jawab. 2. <strong>Persepsi &amp; Validasi Profil:</strong> Ketepatan menggali hambatan serta memvalidasi status/kebutuhan target melalui pertanyaan terbuka tanpa pelabelan dini. 3. <strong>Pemilihan &amp; Urutan Repertoar:</strong> Keselarasan urutan strategi komunikasi dengan kebutuhan dan gaya pemrosesan target. 4. <strong>Eksekusi Jelas, Peduli, &amp; Konsisten:</strong> Kejelasan bahasa, empati personal, penghormatan pilihan, dan kepatuhan janji (bebas <em>overclaim</em>). 5. <strong>Evaluasi &amp; Adaptasi:</strong> Kemampuan membaca kendala baru pada uji ulang dan menyesuaikan rencana secara relevan dan realistis. 6. <strong>Refleksi &amp; Lesson Learned:</strong> Kedalaman refleksi PASK/SWOT, pembelajaran relasional, audit kelemahan mandiri, perubahan ASK diri, serta batas transfer.</p>
+<section id="rekap-komponen-nilai-uts" class="level3">
+<h3 class="anchored" data-anchor-id="rekap-komponen-nilai-uts">Rekap komponen nilai UTS</h3>
+<p>Sesuai pedoman bobot komponen UTS:</p>
+<p><span class="math display">\[\text{Nilai Akhir UTS} = 0{,}10 \times M + 0{,}18 \times (S_1 + S_{2a} + S_{2b} + S_{3a} + S_{3b})\]</span></p>
+<p>Seluruh skor numerik pada tabel berikut berstatus <strong>BT (Belum Ditetapkan secara resmi)</strong> hingga proses moderasi dosen dan penilaian makalah pra-UTS (<code>M</code>) selesai dilakukan. Skor evaluasi mandiri pada kolom <strong>Nilai Hasil Revisi Kritis</strong> telah disesuaikan secara objektif berdasarkan temuan audit kelemahan pada tiap sesi:</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 15%">
+<col style="width: 13%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 13%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Komponen Penugasan</th>
 <th style="text-align: right;">Bobot</th>
-<th>Self-Assessment /100</th>
-<th>Usulan AI /100</th>
-<th>Nilai Resmi Dosen /100</th>
+<th style="text-align: right;">Skor Rubrik Revisi</th>
+<th style="text-align: right;">Nilai Hasil Revisi Kritis (/100)</th>
+<th style="text-align: right;">Kontribusi Terbobot</th>
 <th>Status Bukti</th>
 </tr>
 </thead>
@@ -736,54 +791,69 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><strong>Makalah Pra-UTS</strong></td>
 <td style="text-align: right;">10%</td>
-<td>100</td>
-<td>100</td>
-<td>—</td>
-<td>Lengkap (<code>paper.qmd</code>)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>Lengkap (<code>paper.qmd</code>; menunggu nilai dosen)</td>
 </tr>
 <tr class="even">
 <td><strong>Sesi 1 (Kasus 1)</strong></td>
 <td style="text-align: right;">18%</td>
-<td>92</td>
-<td>92</td>
-<td>—</td>
-<td>Lengkap (<code>hasil_1_18225061.qmd</code>)</td>
+<td style="text-align: right;">20 / 24</td>
+<td style="text-align: right;">83,33</td>
+<td style="text-align: right;">15,00</td>
+<td>Lengkap (<code>hasil_1_18225061.qmd</code>; selaras)</td>
 </tr>
 <tr class="odd">
 <td><strong>Sesi 2a (Kasus 2)</strong></td>
 <td style="text-align: right;">18%</td>
-<td>92</td>
-<td>92</td>
-<td>—</td>
-<td>Lengkap (<code>hasil_2a_18225061.qmd</code>)</td>
+<td style="text-align: right;">21 / 24</td>
+<td style="text-align: right;">87,50</td>
+<td style="text-align: right;">15,75</td>
+<td>Lengkap (<code>hasil_2a_18225061.qmd</code>; selaras)</td>
 </tr>
 <tr class="even">
 <td><strong>Sesi 2b (Kasus 2)</strong></td>
 <td style="text-align: right;">18%</td>
-<td>92</td>
-<td>92</td>
-<td>—</td>
-<td>Lengkap (<code>hasil_2b_18225061.qmd</code>)</td>
+<td style="text-align: right;">22 / 24</td>
+<td style="text-align: right;">91,67</td>
+<td style="text-align: right;">16,50</td>
+<td>Lengkap (<code>hasil_2b_18225061.qmd</code>; selaras)</td>
 </tr>
 <tr class="odd">
 <td><strong>Sesi 3a (Kasus 3)</strong></td>
 <td style="text-align: right;">18%</td>
-<td>100</td>
-<td>100</td>
-<td>—</td>
-<td>Lengkap (<code>hasil_3a_18225061.qmd</code>)</td>
+<td style="text-align: right;">20 / 24</td>
+<td style="text-align: right;">83,33</td>
+<td style="text-align: right;">15,00</td>
+<td>Lengkap (<code>hasil_3a_18225061.qmd</code>; selaras)</td>
 </tr>
 <tr class="even">
 <td><strong>Sesi 3b (Kasus 3)</strong></td>
 <td style="text-align: right;">18%</td>
-<td>100</td>
-<td>100</td>
-<td>—</td>
-<td>Lengkap (<code>hasil_3b_18225061.qmd</code>)</td>
+<td style="text-align: right;">22 / 24</td>
+<td style="text-align: right;">91,67</td>
+<td style="text-align: right;">16,50</td>
+<td>Lengkap (<code>hasil_3b_18225061.qmd</code>; selaras)</td>
+</tr>
+<tr class="odd">
+<td><strong>Subtotal 5 Sesi Simulasi</strong></td>
+<td style="text-align: right;"><strong>90%</strong></td>
+<td style="text-align: right;"><strong>105 / 120</strong></td>
+<td style="text-align: right;"><strong>Rata-rata: 87,50</strong></td>
+<td style="text-align: right;"><strong>78,75</strong></td>
+<td><strong>Siap digabung dengan nilai <code>paper.qmd</code></strong></td>
+</tr>
+<tr class="even">
+<td><strong>Total Akhir UTS</strong></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>Belum dihitung</strong></td>
+<td><strong>Menunggu nilai makalah &amp; moderasi dosen</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Nilai Akhir UTS (Self-Assessment):</strong> <strong>95,68 / 100</strong> (Siap direview dan dimoderasi oleh Dosen Pengampu).</p>
 
 
 </section>

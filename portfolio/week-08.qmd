@@ -44,16 +44,14 @@ Pra-UTS menghasilkan satu makalah konseptual; UTS menghasilkan lima laporan simu
 
 ## Struktur laporan UTS
 
-Seluruh laporan individual (`hasil_1` hingga `hasil_3b`) telah diseragamkan ke dalam **enam bagian utama (A–F)** agar konsisten secara visual maupun metodologis:
+Seluruh laporan individual (`hasil_1` hingga `hasil_3b`) telah diseragamkan ke dalam **empat bagian utama (A–D)** sesuai ketentuan templat penugasan agar konsisten secara visual maupun metodologis:
 
 | Bagian | Elemen yang Didokumentasikan |
 |---|---|
 | **A) Identitas** | Nama/NIM, kelas, tanggal pelaksanaan, nomor/judul kasus, nama/ID target, modalitas teks, status nyata/fiktif, dan kelengkapan transkrip. |
 | **B) Kasus & Tujuan** | Brief kasus, tujuan tindakan, indikator keberhasilan terukur, profil awal komunikator (SWOT/ASK), dugaan awal target, serta pemetaan rencana TAIDA. |
 | **C) Skrip Percakapan** | Transkrip aktual kronologis (100% verbatim tanpa perubahan redaksional) dari identifikasi hingga konfirmasi (`U` dan `AI`). |
-| **D) Hasil, Evaluasi, & Refleksi Kritis** | Evaluasi capaian tujuan, perubahan SWOT/ASK, tabel stimulus–respons, **Audit Kritis & Koreksi Mandiri**, dinamika relasi, uji ulang, penilaian 6 dimensi, serta refleksi mendalam (termasuk perubahan ASK diri dan batas transfer). |
-| **E) Rencana Tindak Lanjut Nyata** | Tabel langkah eksekusi pasca-sesi lengkap dengan target waktu, dukungan/mekanisme, dan indikator verifikasi nyata. |
-| **F) Rekapitulasi Nilai Komponen UTS** | Pemetaan bobot komponen UTS (10% makalah + 90% lima sesi simulasi) yang saling terhubung antarberkas. |
+| **D) Hasil, Evaluasi, & Refleksi Kritis** | Evaluasi capaian tujuan, perubahan SWOT/ASK, tabel stimulus–respons, **Audit Kritis & Koreksi Mandiri**, dinamika relasi 4 kategori (`rendah/sedang/tinggi`), uji ulang, penilaian 6 dimensi pra-moderasi, refleksi mendalam (perubahan ASK diri, evaluasi alternatif non-AI, & batas transfer), serta rencana tindak lanjut nyata. |
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0 (Revisi Evaluasi Kritis)"
+title: "Laporan UTS KIPP 2026 — Versi 2.1 (Revisi Evaluasi Kritis & Kepatuhan Rubrik)"
 subtitle: "Sesi 2a — Kasus 2: Persahabatan dan Profesionalitas"
 author: "Olsen Danilson Sitohang (18225061)"
 date: "2026-10-14"
@@ -52,10 +52,10 @@ Detail teknis dalam simulasi (pengujian API login, Postman, berkas `.json`, dan 
 
 | Unsur | Laporan / Dugaan Awal | Bukti & Gap yang Diidentifikasi | Tingkat Kepastian |
 |---|---|---|---|
-| **SWOT Subjektif** | **Strength:** Mampu menyusun solusi teknis secara ringkas.<br>**Threat:** Memicu konflik jika komunikasi terkesan menekan. | **U002.** *Gap awal:* Belum mengantisipasi risiko *over-accommodation* (kecenderungan mengambil alih beban kerja rekan demi meredam konflik). | Laporan diri; sementara |
-| **Attitude** | Menghargai hubungan persahabatan dan keadilan dalam kerja tim. | **U002.** Perlu menjaga keseimbangan antara empati personal dan akuntabilitas tugas. | Laporan diri; sementara |
+| **SWOT Subjektif** | **Strength:** Mampu menyusun solusi teknis secara ringkas.<br>**Threat:** Memicu konflik jika komunikasi terkesan menekan. | **U002.** *Gap awal:* Belum mengantisipasi risiko *over-accommodation* (kecenderungan mengambil alih beban kerja rekan demi meredam konflik) dan *overcommitment* waktu dukungan. | Laporan diri; sementara |
+| **Attitude** | Menghargai hubungan persahabatan dan keadilan dalam kerja tim. | **U002.** Perlu menjaga keseimbangan antara empati personal dan akuntabilitas distribusi tugas yang adil. | Laporan diri; sementara |
 | **Knowledge** | Memahami alur teknis tugas kelompok STI dan batas waktu 48 jam. | **U002.** *Gap awal:* Belum memverifikasi rincian pembagian beban kerja aktual dari perspektif Fajar sebelum bernegosiasi. | Laporan diri; sementara |
-| **Skill** | Negosiasi interpersonal dan simplifikasi struktur tugas. | **U002.** *Gap awal:* Perlu mengendalikan kebiasaan memberikan janji dukungan di luar batas kapasitas realistis. | Laporan diri; sementara |
+| **Skill** | Negosiasi interpersonal dan simplifikasi struktur tugas. | **U002.** *Gap awal:* Perlu mengendalikan kebiasaan memberikan janji dukungan tanpa batas waktu dan memastikan akurasi arsitektur solusi teknis (*mock environment*). | Laporan diri; sementara |
 | **Peran & Kultur** | Mahasiswa STI (U001); rekan dekat dalam kelompok kuliah. | **U001.** Menggunakan gaya bahasa informal-kolaboratif khas rekan sebaya kampus. | Kontekstual |
 
 ## 3. Dugaan Awal Profil Target dan Rencana TAIDA
@@ -216,12 +216,12 @@ Saya konfirmasi.
 
 # D) Hasil, Evaluasi, dan Refleksi Kritis
 
-## 1. Capaian Tujuan dan Batas Bukti Simulasi
+## 1. Capaian Tujuan dan Perubahan ASK / SWOT
 
 **Status capaian:** Tujuan komunikasi **tercapai dalam batas percakapan simulasi**, bukan bukti penyelesaian teknis di dunia nyata.
 
 * Tokoh simulasi (Fajar) menurunkan resistensinya (`AI003`), menyepakati batas 2 poin kerja (`AI004`), menetapkan target waktu pukul 20.00 WIB (`AI005–AI006`), dan melaporkan penyelesaian setelah gangguan server (`AI009`).
-* **Koreksi atas klaim "tercapai 100%" (U010):** Ungkapan *"tercapai 100%"* pada `U010` merupakan pernyataan antusiasme di akhir simulasi. Secara metodologis, kesepakatan verbal chatbot AI tidak membuktikan bahwa berkas JSON terkirim, pengujian berjalan tanpa bug, atau beban kerja kelompok benar-benar seimbang di luar sesi.
+* **Koreksi atas klaim "tercapai 100%" (`U010`):** Ungkapan *"tercapai 100%"* pada `U010` merupakan pernyataan antusiasme di akhir simulasi. Secara metodologis, kesepakatan verbal chatbot AI tidak membuktikan bahwa berkas JSON terkirim, pengujian berjalan tanpa *bug*, atau beban kerja kelompok benar-benar seimbang di luar sesi.
 
 | Unsur | Kondisi Awal (`AI002–AI003`) | Kondisi Akhir Simulasi (`AI006, AI009`) | Bukti Giliran | Batas Inferensi & Validasi |
 |---|---|---|---|---|
@@ -229,7 +229,7 @@ Saya konfirmasi.
 | **Attitude (Target)** | Singkat, mendesak manfaat langsung, cenderung defensif (`AI002`). | Terbuka, menghargai kejelasan langkah, dan komunikatif saat kendala muncul (`AI006`, `AI008`). | `AI002`, `AI006`, `AI008` | Sikap kooperatif bersyarat pada kejelasan instruksi dan dukungan teknis konkret. |
 | **Knowledge (Target)** | Tidak mengetahui batas akhir pengerjaan pada analisis modul 2 (`AI003`). | Memahami dua kriteria selesai: hasil tes API login dan ringkasan di Tabel 1 (`AI005`). | `AI003`, `U004`, `AI005` | Pemahaman terbatas pada cakupan parsial yang telah disederhanakan. |
 | **Skill (Target)** | Khawatir harus menyusun format *payload* dari nol dalam waktu sempit (`AI004`). | Menyatakan mampu menjalankan tes menggunakan contoh berkas dan jalur cadangan (`AI005`, `AI009`). | `AI004`, `AI005`, `AI009` | Klaim eksekusi teknis berasal dari narasi chatbot, bukan verifikasi log sistem nyata. |
-| **Skill (Komunikator)** | Memiliki kemampuan negosiasi dan penyederhanaan tugas (`U002`). | Berhasil mengarahkan ke 2 poin spesifik (`U004`) dan merespons gangguan teknis cepat (`U008`). | `U002`, `U004`, `U008` | Terdeteksi kecenderungan mengambil alih sisa tugas dan membuat janji dukungan yang terlalu luas. |
+| **Skill (Komunikator)** | Memiliki kemampuan negosiasi dan penyederhanaan tugas (`U002`). | Berhasil mengarahkan ke 2 poin spesifik (`U004`) dan merespons gangguan teknis cepat (`U008`). | `U002`, `U004`, `U008` | Terdeteksi kecenderungan *over-accommodation* (mengambil alih sisa tugas) dan membuat janji dukungan tanpa batas waktu (`U006`). |
 
 ## 2. Evaluasi Stimulus–Respons dan Koreksi Asumsi
 
@@ -243,43 +243,43 @@ Saya konfirmasi.
 
 ::: {.callout-warning}
 ## Audit Kritis dan Koreksi Mandiri atas Kelemahan Transkrip
-Sebagai bagian dari evaluasi diri pasca-simulasi, komunikator mengidentifikasi empat kelemahan pada transkrip bagian C yang harus dikoreksi dalam analisis:
+Sebagai bagian dari evaluasi diri pasca-simulasi, komunikator mengidentifikasi empat kelemahan pada transkrip Bagian C yang harus dikoreksi secara tegas:
 
-1. **Ketidakakuratan Teknis dan Overclaim pada `U008`:** Pernyataan *"link `localhost/mock` yang aktif 100%"* dan klaim telah me-*restart* server mengandung kelemahan teknis. Secara arsitektur jaringan, alamat `localhost` merujuk pada komputer lokal masing-masing pengguna sehingga Fajar tidak dapat mengakses `localhost` milik komunikator tanpa konfigurasi *tunneling* atau *deployment* bersama. Selain itu, klaim *"aktif 100%"* adalah jaminan mutlak yang tidak dapat dibuktikan, dan video 15 detik baru sebatas tawaran (belum dikirimkan dalam sesi). Pada praktik nyata, solusi yang tepat adalah mengirimkan berkas koleksi *mock environment* Postman agar dijalankan langsung di mesin Fajar.
-2. **Pengambilan Alih Beban Kerja Terlalu Cepat (`U004`):** Komunikator langsung mengambil alih penyusunan laporan Quarto dan analisis teori sebelum memeriksa rincian pembagian tugas awal bersama Fajar. Hal ini berpotensi menciptakan ketidakadilan baru bagi komunikator demi menghindari konflik jangka pendek.
-3. **Janji Dukungan Tanpa Batas Waktu (`U006`):** Janji siaga *"jam berapa pun"* dengan waktu respons *"5 menit"* merupakan *overcommitment* yang sulit dipertahankan dalam situasi kerja nyata dan dapat memicu kelelahan komunikator.
-4. **Penggunaan Label Kepribadian (`U007` & `U010`):** Penyebutan label *"ESTP"* pada `U007` tidak memiliki dasar bukti dalam transkrip. Evaluasi perilaku Fajar dalam laporan ini sepenuhnya didasarkan pada bukti verbal yang teramati (menolak rapat bertele-tele dan membutuhkan kriteria selesai yang konkret), bukan klasifikasi tipe kepribadian.
+1. **Ketidakakuratan Teknis dan Overclaim pada `U008`:** Pernyataan *"link `localhost/mock` yang aktif 100%"* dan klaim telah me-*restart* server mengandung kesalahan teknis. Secara arsitektur jaringan, alamat `localhost` merujuk pada antarmuka *loopback* komputer lokal masing-masing pengguna sehingga Fajar tidak dapat mengakses `localhost` milik komunikator tanpa *port forwarding*/*tunneling* atau *deployment* server bersama. Selain itu, klaim *"aktif 100%"* merupakan jaminan mutlak yang mustahil dalam rekayasa sistem, dan video 15 detik baru sebatas tawaran (belum dikirimkan dalam sesi). Pada praktik nyata, solusi teknis yang benar adalah mengirimkan berkas koleksi *Postman Mock Environment* atau skrip *mock server* lokal agar dijalankan langsung di mesin Fajar.
+2. **Janji Dukungan Tanpa Batas Waktu (`U006`):** Janji siaga *"jam berapa pun"* dengan jaminan respons *"dalam 5 menit"* merupakan *overcommitment* yang tidak berkelanjutan. Jika di dunia nyata komunikator sedang berada di kelas atau perjalanan dan terlambat membalas 15 menit, janji absolut ini justru berbalik merusak kepercayaan rekan tim. Standar komunikasi profesional seharusnya menetapkan **jendela dukungan terukur** (misalnya: *"siaga pukul 18.30–20.00 WIB dengan waktu respons maksimal 15 menit"*).
+3. **Pengambilan Alih Beban Kerja Terlalu Cepat (`U004`):** Komunikator langsung mengambil alih penyusunan laporan Quarto dan analisis teori sebelum memeriksa rincian pembagian tugas awal seluruh anggota. Pola *over-accommodation* ini memang meredam konflik sesaat, tetapi menciptakan ketimpangan beban kerja baru.
+4. **Penggunaan Label Kepribadian (`U007` & `U010`):** Penyebutan label *"ESTP"* pada `U007` tidak memiliki dasar bukti dalam transkrip. Evaluasi perilaku Fajar dalam laporan ini murni didasarkan pada bukti verbal yang teramati (menolak rapat bertele-tele dan membutuhkan kriteria selesai yang konkret), bukan klasifikasi tipe kepribadian.
 :::
 
 ## 3. Pengaruh Pesan Personal dan Kualitas Relasi
 
-| Episode | Indikator Pesan Personal | Respons Target | Dinamika Kualitas Relasi | Batas Inferensi |
+| Episode / ID | Indikator Pesan Personal | Respons Target | Kategori Kualitas Relasi (Rendah / Sedang / Tinggi) | Batas Inferensi |
 |---|---|---|---|---|
-| `U003 → AI003` | Empati terhadap keterbatasan waktu tanpa menyalahkan keterlambatan. | *"Nah, gitu dong, langsung poinnya."* | **Rasa aman & keterbukaan:** Meningkat dari rendah ke sedang–tinggi; target mau mengungkap kendala praktikum. | Keterbukaan muncul karena topik langsung menyasar solusi praktis. |
-| `U006 → AI006` | Afirmasi nilai persahabatan dan peran Fajar dalam tim. | *"Thanks juga udah ngertiin kondisi saya."* | **Kepercayaan:** Sedang–tinggi, namun bersifat **bersyarat** pada kejelasan langkah dan ketersediaan dukungan konkret. | Pujian personal tanpa kejelasan teknis tidak akan cukup memicu komitmen. |
-| `U008 → AI009` | Apresiasi atas inisiatif melapor cepat saat terjadi *error 500*. | Mengonfirmasi progres dan merampungkan tugas tepat waktu. | **Kepercayaan kolaboratif:** Terjaga hingga akhir sesi; tidak muncul kepanikan atau saling menyalahkan. | Simulator merespons kooperatif tanpa menguji detail teknis tautan *mock*. |
+| `U003 → AI003` | Empati terhadap keterbatasan waktu tanpa menyalahkan keterlambatan. | *"Nah, gitu dong, langsung poinnya."* | **Rasa aman:** Sedang–Tinggi<br>**Merasa dipahami/dipedulikan:** Sedang–Tinggi<br>**Kepercayaan:** Sedang<br>**Kesediaan membuka informasi:** Tinggi (mengungkap kendala praktikum & kriteria kabur) | Keterbukaan muncul karena topik langsung menyasar solusi praktis. |
+| `U006 → AI006` | Afirmasi nilai persahabatan dan peran Fajar dalam tim. | *"Thanks juga udah ngertiin kondisi saya."* | **Rasa aman:** Tinggi<br>**Merasa dipahami/dipedulikan:** Tinggi<br>**Kepercayaan:** Sedang–Tinggi (**bersyarat** pada kejelasan langkah & dukungan teknis)<br>**Kesediaan membuka informasi:** Sedang–Tinggi | Pujian personal tanpa kejelasan teknis tidak akan cukup memicu komitmen. |
+| `U008 → AI009` | Apresiasi atas inisiatif melapor cepat saat terjadi *error 500*. | Mengonfirmasi progres dan merampungkan tugas tepat waktu. | **Rasa aman:** Tinggi<br>**Merasa dipahami/dipedulikan:** Tinggi<br>**Kepercayaan:** Tinggi (dalam batas simulasi)<br>**Kesediaan membuka informasi:** Tinggi (langsung melapor kendala pukul 19.30 WIB) | Simulator merespons kooperatif tanpa menguji detail teknis tautan *mock*. |
 
 ## 4. Uji Ulang dan Adaptasi Terhadap Gangguan Baru
 
 * **Stimulus gangguan (`AI008`):** Pada pukul 19.30 WIB (30 menit sebelum tenggat), server pengujian mengembalikan galat `500 Internal Server Error`.
 * **Evaluasi adaptasi (`U008`):**
   * *Sisi positif:* Komunikator tidak panik, tidak menyalahkan Fajar, dan segera menawarkan jalur alternatif agar alur kerja tidak terhenti.
-  * *Keterbatasan bukti:* Uji ulang hanya berlangsung dalam satu giliran (`U008`), memuat klaim teknis yang tidak akurat (`localhost/mock` lintas pengguna dan klaim *aktif 100%*), serta belum memverifikasi ulang kesiapan tenggat waktu setelah gangguan terjadi.
+  * *Keterbatasan bukti:* Uji ulang hanya berlangsung dalam satu giliran (`U008`), memuat klaim teknis yang tidak akurat (`localhost/mock` lintas pengguna dan klaim *aktif 100%*), serta tidak melakukan konfirmasi ulang batas waktu penyelesaian setelah gangguan terjadi.
 
-## 5. Penilaian Enam Dimensi
+## 5. Penilaian Enam Dimensi (Usulan Evaluasi Mandiri Pra-Moderasi)
 
-Penilaian mandiri di bawah ini disusun berdasarkan bukti kutipan verbatim transkrip dengan mempertimbangkan temuan audit kritis di atas:
+Penilaian mandiri di bawah ini disusun sebagai **usulan evaluasi diri untuk moderasi dosen** berdasarkan bukti kutipan verbatim transkrip dan temuan audit kritis di atas:
 
 | Dimensi Rubrik | Skor (1–4) | ID & Kutipan Bukti Verbatim | Justifikasi Objektif & Catatan Batasan |
 |---|---|---|---|
 | **1. Tujuan dan Konteks** | **4** | `U002`: *"menjaga persahabatan, memvalidasi perasaannya, meluruskan pemahaman/pembagian tugas, serta menyepakati pembagian tugas yang praktis, konkret, dan jelas batas waktunya."* | Tujuan relasional dan operasional dinyatakan eksplisit sejak awal sesuai konteks tenggat 48 jam, dan indikator keberhasilan telah dirinci pada Bagian B. |
-| **2. Persepsi dan Validasi Profil** | **3** | `U003`: *"Kamu sendiri ngerasa pembagian yang kemarin kurang adil di sebelah mana, Jar?"* | Pertanyaan terbuka berhasil menggali hambatan aktual (`AI003`) dan mengoreksi dugaan awal. Skor 3 (bukan 4) karena fakta beban kerja awal tidak diaudit bersama dan terdapat penyebutan label *ESTP* tanpa dasar di `U007`. |
+| **2. Persepsi dan Validasi Profil** | **3** | `U003`: *"Kamu sendiri ngerasa pembagian yang kemarin kurang adil di sebelah mana, Jar?"* | Pertanyaan terbuka berhasil menggali hambatan aktual (`AI003`) dan mengoreksi dugaan awal. Skor 3 karena fakta beban kerja awal tidak diaudit bersama dan terdapat penyebutan label *ESTP* tanpa dasar di `U007`. |
 | **3. Pemilihan dan Urutan Repertoar** | **4** | `U003` (validasi waktu) → `U004` (simplifikasi 2 poin) → `U005` (contoh berkas `.json`) → `U006` (jalur konfirmasi). | Urutan tindakan mengikuti alur TAIDA secara logis: menurunkan resistensi terlebih dahulu sebelum menegosiasikan cakupan kerja dan menyediakan dukungan teknis. |
-| **4. Eksekusi Jelas, Peduli, dan Konsisten** | **3** | `U003`: *"Thanks ya udah mau meluangkan waktu sejenak."*<br>`U005`: *"File contoh payload request `.json` ... sudah aku siapkan."* | Bahasa ringkas, empatik, dan konsisten menghargai waktu target sepanjang sesi. Skor 3 diberikan karena terdapat *overclaim* pada `U006` (*"jam berapa pun"*, *"5 menit"*) dan `U008` (*"aktif 100%"*, `localhost/mock`). |
-| **5. Evaluasi dan Adaptasi** | **3** | `U007`: *"Ia tidak malas, tetapi menolak ketidakjelasan kriteria..."*<br>`U008`: Menyediakan opsi jalur *mock* saat server mengembalikan *error 500*. | Mampu mengidentifikasi bukti giliran pada evaluasi sementara (`U007`) dan merespons kendala mendadak dengan cepat (`U008`). Skor 3 karena adaptasi uji ulang hanya satu giliran dan solusi *localhost* kurang presisi secara teknis. |
-| **6. Refleksi dan Lesson Learned** | **4** | `U010` & Subbagian D.6: Identifikasi pesan pembangun kepercayaan (`AI006, AI009`), audit kelemahan diri (`U004, U006, U008`), serta batas transfer pembelajaran. | Menjawab seluruh komponen refleksi berbasis bukti transkrip, mengoreksi klaim *"100%"*, menguraikan perubahan ASK diri, dan merumuskan batas penerapan di dunia nyata. |
+| **4. Eksekusi Jelas, Peduli, dan Konsisten** | **3** | `U003`: *"Thanks ya udah mau meluangkan waktu sejenak."*<br>`U005`: *"File contoh payload request `.json` ... sudah aku siapkan."* | Bahasa ringkas, empatik, dan konsisten menghargai waktu target sepanjang sesi. Skor 3 karena terdapat janji dukungan tanpa batas (`U006`) dan klaim teknis berlebih (`U008`). |
+| **5. Evaluasi dan Adaptasi** | **3** | `U007`: *"Ia tidak malas, tetapi menolak ketidakjelasan kriteria..."*<br>`U008`: Menyediakan opsi jalur *mock* saat server mengembalikan *error 500*. | Mampu mengidentifikasi bukti giliran pada evaluasi sementara (`U007`) dan merespons kendala mendadak dengan cepat (`U008`). Skor 3 karena solusi `localhost/mock` kurang presisi secara teknis. |
+| **6. Refleksi dan Lesson Learned** | **4** | `U010` & Subbagian D.6: Analisis pesan pembangun kepercayaan (`AI006, AI009`), audit kelemahan diri (`U004, U006, U008`), perubahan ASK diri, serta batas transfer. | Menjawab seluruh komponen refleksi berbasis bukti transkrip, mengoreksi klaim *"100%"*, membedah risiko *overpromise* & *over-accommodation*, serta merumuskan batas penerapan nyata. |
 
-$$\text{Nilai Sesi 2a} = \frac{4 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{21}{24} \times 100 = \mathbf{87,50}$$
+$$\text{Usulan Skor Mandiri Sesi 2a (Pra-Moderasi)} = \frac{4 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{21}{24} \times 100 = \mathbf{87,50}$$
 
 ## 6. Refleksi Akhir dan Lesson Learned Komunikator
 
@@ -287,20 +287,18 @@ $$\text{Nilai Sesi 2a} = \frac{4 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{21}
    Secara interpersonal, pendekatan komunikasi yang singkat, empatik, dan berorientasi solusi berhasil meredakan ketegangan dan menghasilkan komitmen waktu pukul 20.00 WIB dalam simulasi (`AI006`, `AI009`). Namun, capaian ini merupakan kesepakatan dalam dialog fiktif yang masih memerlukan verifikasi hasil teknis di dunia nyata.
 2. **Evaluasi Stimulus Efektif vs. Stimulus Berisiko:**
    * *Stimulus efektif:* Validasi keterbatasan waktu di pembuka (`U003`), penetapan kriteria selesai yang terukur (`U004`), dan penyediaan templat awal agar rekan tidak memulai dari nol (`U005`).
-   * *Stimulus berisiko/tidak efektif:* Mengambil alih sisa pekerjaan secara sepihak sebelum mengecek fakta pembagian awal (`U004`), menjanjikan kesiagaan tanpa batas waktu (`U006`), serta memberikan klaim jaminan teknis mutlak (*"aktif 100%"* pada `U008`) yang berisiko menurunkan kredibilitas jika gagal di kondisi nyata.
+   * *Stimulus berisiko/tidak efektif:* Mengambil alih sisa pekerjaan secara sepihak sebelum mengecek fakta pembagian awal (`U004`), menjanjikan kesiagaan tanpa batas waktu (`U006`), serta memberikan klaim jaminan teknis mutlak (*"aktif 100%"* dan `localhost/mock` pada `U008`) yang berisiko meruntuhkan kredibilitas jika gagal di kondisi nyata.
 3. **Perubahan ASK / SWOT Diri Sendiri:**
-   Melalui sesi ini, saya menyadari pola komunikasi pribadi yang cenderung menghindari konflik dengan cara mengambil alih beban kerja rekan (*over-accommodation*) dan menjanjikan dukungan berlebihan. Ke depan, perbaikan pada aspek *Skill* dan *Attitude* saya adalah memisahkan empati personal dari distribusi beban kerja: tetap memvalidasi kendala rekan, namun memastikan pembagian tugas tetap proporsional serta memberikan batasan waktu dukungan yang realistis.
+   Melalui sesi ini, saya menyadari pola komunikasi pribadi yang cenderung menghindari konflik dengan cara mengambil alih beban kerja rekan (*over-accommodation*) dan menjanjikan dukungan tanpa batas waktu (*overpromise*). Ke depan, perbaikan pada aspek *Skill* dan *Attitude* saya adalah memisahkan empati personal dari distribusi beban kerja: tetap memvalidasi kendala rekan, tetapi menetapkan **jendela waktu bantuan yang realistis** dan **solusi teknis yang dapat direproduksi di lingkungan lokal rekan**.
 4. **Pertanyaan Relasional (Pesan yang Membangun vs. Menghambat Kepercayaan):**
    Pesan yang membangun rasa dipercaya dan dipedulikan adalah pengakuan tulus atas kesibukan lawan bicara tanpa nada menyalahkan (`U003`) yang diikuti bantuan teknis konkret (`U005`). Sebaliknya, diskusi teoretis yang berputar-putar tanpa kejelasan target (`AI003`) terbukti menghambat keterlibatan rekan yang sedang berada di bawah tekanan waktu.
 5. **Batas Transfer Pembelajaran:**
    Strategi penyederhanaan cakupan kerja dan penggunaan lingkungan simulasi (*mock*) efektif diterapkan pada tim kecil dengan tenggat mendesak untuk tahap pengujian fungsional awal. Namun, metode ini **tidak dapat langsung ditransfer** apabila: (a) proyek sudah memasuki tahap integrasi sistem produksi yang mewajibkan pengujian pada server asli, (b) rekan kerja menolak seluruh bentuk tanggung jawab meskipun kriteria sudah diperjelas, atau (c) pengambilalihan tugas oleh satu anggota dilakukan berulang kali sehingga merusak akuntabilitas tim.
 
----
-
-# E) Rencana Tindak Lanjut Nyata
+## 7. Rencana Tindak Lanjut Nyata
 
 | Langkah Tindak Lanjut | Target Waktu | Dukungan & Mekanisme | Indikator Verifikasi Nyata |
 |---|---|---|---|
-| Mengirimkan berkas contoh *payload* `.json` dan koleksi *mock environment* Postman yang dapat dijalankan lokal di komputer rekan | Segera setelah kesepakatan | Grup koordinasi tim / repositori Git bersama | Rekan dapat mengimpor koleksi dan mengonfirmasi status `200 OK` secara mandiri |
+| Mengirimkan berkas contoh *payload* `.json` dan koleksi *Postman Mock Environment* yang dapat dijalankan lokal di komputer rekan | Segera setelah kesepakatan | Grup koordinasi tim / repositori Git bersama | Rekan dapat mengimpor koleksi dan mengonfirmasi status `200 OK` secara mandiri |
 | Melakukan pemeriksaan singkat atas proporsi beban kerja seluruh anggota kelompok | Sebelum tahap integrasi berikutnya | Daftar pembagian tugas tertulis | Seluruh anggota menyepakati distribusi tugas yang seimbang tanpa penumpukan di satu orang |
-| Verifikasi hasil tangkapan layar Tabel 1 dan kompilasi ke dokumen laporan Quarto | Pukul 20.00 WIB (sesuai kesepakatan) | Kanal komunikasi tim dengan jendela respons realistis (15–30 menit) | Berkas terunggah di repositori dan lolos pemeriksaan kelengkapan format |
+| Verifikasi hasil tangkapan layar Tabel 1 dan kompilasi ke dokumen laporan Quarto | Pukul 20.00 WIB (sesuai kesepakatan) | Kanal komunikasi tim dengan jendela respons realistis (pukul 18.30–20.00 WIB, maks. 15 menit) | Berkas terunggah di repositori dan lolos pemeriksaan kelengkapan format |

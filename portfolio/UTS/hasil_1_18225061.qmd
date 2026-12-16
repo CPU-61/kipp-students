@@ -1,5 +1,5 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0 (Revisi Evaluasi Kritis)"
+title: "Laporan UTS KIPP 2026 — Versi 2.1 (Revisi Evaluasi Kritis & Kepatuhan Rubrik)"
 subtitle: "Sesi 1 — Kasus 1: Memimpin Diri dan Terus Belajar"
 author: "Olsen Danilson Sitohang (18225061)"
 date: "2026-10-13"
@@ -24,7 +24,7 @@ execute:
 | **Nomor/judul kasus** | Sesi 1 (urutan 1 dari 5); Kasus 1 — Memimpin diri dan terus belajar |
 | **Nama dan ID target** | Diri mahasiswa (target utama); pembanding Budi (`K1-02`; tokoh fiktif simulasi) |
 | **Versi bank/aturan** | Bank 2.0; paket individual 2.0 (`PENUGASAN.md` / `kasus_1_18225061.zip`) |
-| **Modalitas & sifat kasus** | Teks; Nyata untuk rencana akademis/pengembangan perangkat lunak peserta (`U003`), sedangkan segmen pembanding Budi dan uji ulang bersifat hipotetis/fiktif |
+| **Modalitas & sifat kasus** | Teks; Nyata untuk rencana akademis/pengembangan perangkat lunak peserta (`U003`), sedangkan segmen pembanding Budi dan uji ulang dilabeli **hipotetis** |
 | **Konfirmasi identitas & laporan** | Terkonfirmasi pada `U001`, `U002`, dan `U033` |
 | **Nama berkas laporan** | `hasil_1_18225061.qmd` |
 | **Kelengkapan transkrip** | Lengkap: 24 pesan peserta (`U001–U023` dan `U033`) dan 24 pesan AI (`AI001–AI024`); jeda penomoran `U024–U032` merupakan log sistem yang dipertahankan apa adanya |
@@ -42,9 +42,9 @@ execute:
   1. *Sasaran utama 14 hari (hingga 27 Oktober 2026):* Menyelesaikan *refactoring* 1 modul *backend* utama menggunakan arsitektur modular, menyusun dokumentasi API standar (OpenAPI/Swagger), merumuskan *coding convention* tim, serta menguji keterbacaan dan keandalannya kepada minimal 5 orang rekan tim/pengguna.
   2. *Langkah awal 2 hari (hingga 15 Oktober 2026, `U009`):* Menyiapkan repositori GitHub terstruktur, dokumen *coding style guide* ringkas, dan *boilerplate* arsitektur modular *backend*.
 * **Indikator keberhasilan terukur (klarifikasi laporan):**
-  1. *Indikator artifak awal (H+2):* Repositori GitHub aktif berisi struktur direktori modular, berkas `style-guide.md`, dan *boilerplate* yang dapat dijalankan tanpa galat kompilasi/sintaks.
-  2. *Indikator kualitas arsitektur & dokumentasi (H+14):* Modul *backend* terpisah sesuai prinsip tanggung jawab tunggal (*separation of concerns*), spesifikasi OpenAPI/Swagger memuat seluruh *endpoint* utama, dan pengujian fungsional modul lulus tanpa *bug* kritis.
-  3. *Indikator validasi eksternal & disiplin diri:* Minimal 5 penguji memberikan umpan balik keterbacaan dokumentasi, serta tidak terjadi pergeseran tenggat akibat fitur tambahan di luar *backlog*.
+  1. *Indikator artifak awal (H+2, 15 Oktober 2026):* Repositori GitHub aktif berisi struktur direktori modular, berkas `style-guide.md`, dan *boilerplate* yang dapat dikompilasi/dijalankan tanpa galat sintaks.
+  2. *Indikator kualitas arsitektur & dokumentasi (H+14, 27 Oktober 2026):* Modul *backend* memisahkan lapisan *controller*, *service*, dan *repository* (*separation of concerns*), spesifikasi OpenAPI/Swagger memuat seluruh *endpoint* beserta contoh *request/response*, dan pengujian fungsional lulus tanpa *bug* kritis.
+  3. *Indikator validasi eksternal & disiplin diri:* Minimal 5 penguji mengisi daftar periksa keterbacaan dokumentasi, serta nol pergeseran tenggat akibat fitur tambahan di luar *backlog*.
 
 ::: {.callout-note}
 ## Catatan Batas Status Capaian
@@ -55,22 +55,23 @@ Seluruh target teknis (`15 Oktober` dan `27 Oktober 2026`) dalam sesi ini bersta
 
 | Unsur | Laporan / Dugaan Awal | Bukti & Gap yang Diidentifikasi | Tingkat Kepastian |
 |---|---|---|---|
-| **SWOT Subjektif** | **Strength:** Mampu merancang argumentasi terstruktur dan melihat dampak jangka panjang arsitektur (`U017`).<br>**Weakness:** Menulis kode tanpa modularitas/dokumentasi saat tertekan tenggat (`U004`); muncul dorongan *"yang penting programnya jalan dulu"* (`U012`).<br>**Opportunity:** Standar kode bersama mempermudah kolaborasi tim (`U008`, `U014`).<br>**Threat:** Beban tugas lintas mata kuliah (Jarkom, Arsikom, Matdis) memicu distraksi (`U010`, `U017`). | **`U004`, `U008`, `U010`, `U012`, `U014`, `U017`.** *Gap awal:* Belum memiliki mekanisme batas kapasitas waktu harian untuk menyeimbangkan mata kuliah lain dengan target *refactoring*. | Laporan diri; sementara |
-| **Attitude** | Meyakini bahwa keberhasilan sistem bergantung pada fokus dan disiplin eksekusi jangka panjang (`U013`). | **`U012`, `U013`, `U022`.** Perlu menyeimbangkan ketegasan disiplin dengan fleksibilitas saat menghadapi kendala teknis nyata. | Laporan diri; sementara |
+| **SWOT Subjektif** | **Strength:** Mampu merancang argumentasi terstruktur dan melihat dampak jangka panjang arsitektur (`U017`).<br>**Weakness:** Menulis kode tanpa modularitas/dokumentasi saat tertekan tenggat (`U004`); muncul dorongan *"yang penting programnya jalan dulu"* (`U012`).<br>**Opportunity:** Standar kode bersama mempermudah kolaborasi tim (`U008`, `U014`).<br>**Threat:** Beban tugas lintas mata kuliah (Jarkom, Arsikom, Matdis) memicu distraksi (`U010`, `U017`). | **`U004`, `U008`, `U010`, `U012`, `U014`, `U017`.** *Gap awal:* Belum memiliki alokasi blok waktu harian yang terukur untuk menyeimbangkan mata kuliah lain dengan target *refactoring*. | Laporan diri; sementara |
+| **Attitude** | Meyakini bahwa keberhasilan sistem bergantung pada fokus dan disiplin eksekusi jangka panjang (`U013`). | **`U012`, `U013`, `U022`.** Cenderung membingkai masalah teknis semata-mata sebagai soal niat/fokus; perlu memadukan ketegasan prinsip dengan estimasi beban kerja yang realistis. | Laporan diri; sementara |
 | **Knowledge** | Memahami konsep OOP, modularitas, dokumentasi OpenAPI/Swagger, *backlog*/*issue tracker*, dan *checkpoint* per modul. | **`U006`, `U014`, `U015`, `U020`.** *Gap awal:* Pemahaman konseptual belum diuji pada skala integrasi tim nyata. | Demonstrasi verbal; sementara |
 | **Skill** | Kemampuan merumuskan penolakan asertif, pengelolaan *backlog*, dan pentahapan kerja per modul. | **`U015`, `U019`, `U020`.** *Gap awal:* Konsistensi penerapan di bawah tekanan tenggat nyata belum teramati. | Demonstrasi verbal; sementara |
-| **Peran & Kultur** | Mahasiswa STI Kelas 01 (`U001–U002`); mengerjakan proyek tim di tengah beban kuliah paralel. | **`U001`, `U004`, `U010`.** Terbiasa dengan kultur kerja tim berbasis repositori Git dan pembagian modul. | Kontekstual |
+| **Preferensi Menerima Informasi** | Lebih nyaman memproses spesifikasi teknis melalui struktur tertulis, spesifikasi kontrak API, dan daftar periksa bertahap sebelum diskusi lisan (`U006`, `U009`, `U015`). | **`U006`, `U009`, `U015`.** Menuntut kejelasan struktur yang sama saat berkoordinasi dengan rekan tim. | Laporan diri; kontekstual |
+| **Peran, Norma, & Pengalaman** | Mahasiswa STI Kelas 01 (`U001–U002`); bekerja dalam norma kolaborasi tim berbasis Git dan pembagian modul proyek kuliah (`U003–U004`). | **`U001`, `U003`, `U004`, `U010`.** Pengalaman nyata menunjukkan kode tanpa standar memperlambat proses *debugging* kelompok. | Kontekstual |
 
 ## 3. Dugaan Awal Target (Diri Sendiri & Pembanding) serta Rencana TAIDA
 
-* **Diagnosis hambatan diri (`U010`, `U012`):** Distraksi datang dari dua arah, yakni tekanan eksternal (tugas mata kuliah lain dan permintaan bantuan rekan) serta dorongan internal (godaan jalan pintas dan *scope creep* ide fitur baru).
-* **Catatan mengenai profil pembanding Budi (`K1-02`):** Peserta tidak menyatakan hipotesis awal mengenai profil Budi sebelum simulator memaparkan karakternya pada `AI014`. Oleh karena itu, analisis segmen Budi difokuskan pada kesesuaian stimulus verbal peserta (`U014–U015`) terhadap keberatan prosedural yang muncul selama dialog.
+* **Diagnosis hambatan diri (`U010`, `U012`):** Distraksi bersumber dari tekanan beban tugas paralel lintas mata kuliah dan godaan internal mengambil jalan pintas (*"yang penting programnya jalan dulu"*) serta *scope creep* ide fitur baru.
+* **Catatan mengenai profil pembanding Budi (`K1-02`):** Peserta tidak menyatakan hipotesis awal mengenai profil Budi sebelum simulator memaparkan karakternya pada `AI014`. Oleh karena itu, segmen Budi diperlakukan murni sebagai **cermin pembanding hipotetis** untuk mengamati variasi respons rekan kerja terhadap perubahan metode teknis.
 
 | Tahap TAIDA | Status Awal / Hambatan | Fokus Edukasi (A/K/S) | Repertoar yang Direncanakan | Bukti Keberhasilan yang Diharapkan |
 |---|---|---|---|---|
 | **Attention** | Perhatian mudah terpecah oleh tugas paralel dan godaan jalan pintas (`U012`). | **Attitude:** Kesadaran akan akar distraksi dan biaya *technical debt*. | Mengidentifikasi pemicu jalan pintas dan memvalidasi komitmen prosedur pada rekan. | Pengakuan jujur atas hambatan fokus (`U012`) dan meredanya defensivitas rekan (`AI015`). |
 | **Interest** | Membutuhkan alasan logis mengapa arsitektur modular layak diperjuangkan di tengah tenggat. | **Knowledge:** Analisis dampak jangka panjang (*debugging* & integrasi). | Menjelaskan konsekuensi integrasi tanpa struktur (`U013`, `U014`). | Pemahaman atas urgensi fondasi arsitektur dibanding sekadar kode cepat jalan. |
-| **Desire** | Keraguan terhadap stabilitas jadwal dan kualitas saat perubahan metode dilakukan (`AI015`). | **Attitude & Skill:** Disiplin prioritas diri dan jaminan prosedur bertahap. | Menyampaikan pesan penguat diri (`U013`) dan menawarkan *boilerplate* + *checkpoint* per modul (`U015`). | Kesiapan menjalankan langkah awal 2 hari tanpa merombak sistem sekaligus (`AI016`). |
+| **Desire** | Keraguan terhadap stabilitas jadwal dan kualitas saat perubahan metode dilakukan (`AI015`). | **Attitude & Skill:** Disiplin prioritas diri dan pentahapan kerja per modul. | Menyampaikan pesan penguat diri (`U013`) dan menawarkan *boilerplate* + *checkpoint* per modul (`U015`). | Kesiapan menjalankan langkah awal 2 hari tanpa merombak sistem sekaligus (`AI016`). |
 | **Action** | Risiko pergeseran jadwal akibat permintaan bantuan luar dan ide fitur tambahan (`AI019`, `AI020`). | **Skill:** Penolakan asertif, pengelolaan *backlog*, dan indikator *milestone*. | Menolak tugas luar secara sopan (`U019`) dan mencatat ide baru ke *backlog* GitHub (`U020`). | Terjaganya jadwal *milestone* H+2 (`15 Okt`) dan H+14 (`27 Okt`) tanpa *scope creep*. |
 
 ---
@@ -381,70 +382,78 @@ Ya benar, seluruh ringkasan data sudah sesuai dan saya setujui.
 
 # D) Hasil, Evaluasi, dan Refleksi Kritis
 
-## 1. Capaian Tujuan dan Batas Bukti Sesi
+## 1. Capaian Tujuan dan Perubahan ASK / SWOT
 
 **Status capaian:** Tujuan sesi **tercapai pada tahap perumusan rencana komitmen dan simulasi pengelolaan distraksi**, namun **belum terbukti pada eksekusi teknis nyata**.
 
-* Sasaran SMART 14 hari (`27 Oktober 2026`) dan langkah awal 2 hari (`15 Oktober 2026`) telah ditetapkan secara eksplisit (`U006–U009`, `U033`).
-* **Batas bukti nyata:** Hingga penutupan transkrip, repositori GitHub, *boilerplate* arsitektur, dokumentasi OpenAPI/Swagger, maupun pengujian kepada 5 rekan tim belum dieksekusi di luar sesi. Penerimaan tokoh pembanding Budi (`AI016`) juga bersifat **bersyarat** pada pembuktian artifak dalam dua hari ke depan.
+* Sasaran SMART 14 hari (`27 Oktober 2026`) dan langkah awal 2 hari (`15 Oktober 2026`) telah ditetapkan secara eksplisit (`U006–U009`, `U033`), meskipun rumusan kalimat SMART di `AI008` dibantu fasilitator dan diperkaya dengan standar tim oleh peserta pada `U008`.
+* **Batas bukti nyata:** Hingga penutupan transkrip, repositori GitHub, *boilerplate* arsitektur, dokumentasi OpenAPI/Swagger, maupun pengujian kepada 5 rekan tim belum dieksekusi di luar sesi. Penerimaan tokoh pembanding Budi (`AI016`) bersifat **bersyarat** pada pembuktian artifak dalam dua hari ke depan dan hanya berfungsi sebagai **cermin pembanding hipotetis**, bukan bukti perubahan diri.
 
 | Unsur | Kondisi Awal (`U004, U010, U012`) | Kondisi Akhir Sesi (`U013, U015, U019–U022`) | Bukti Giliran | Batas Inferensi & Validasi |
 |---|---|---|---|---|
-| **SWOT Diri** | **Weakness & Threat:** Cenderung menulis kode tanpa struktur modular saat dikejar tenggat; rentan terdistraksi beban mata kuliah paralel. | **Strength & Strategy:** Memiliki strategi penolakan asertif dan pencatatan *backlog* untuk melindungi prioritas *milestone*. | `U004`, `U012`, `U019`, `U020` | Respons masih berupa pernyataan rencana dalam skenario hipotetis; konsistensi harian belum teruji. |
-| **Attitude** | Muncul dorongan kompromi kualitas (*"yang penting programnya jalan dulu"*, `U012`). | Menegaskan komitmen fokus dan disiplin arsitektur sejak awal pengerjaan (`U013`, `U022`). | `U012`, `U013`, `U022` | Penegasan nilai diri secara verbal; ketahanan di bawah tekanan tenggat nyata memerlukan verifikasi. |
-| **Knowledge** | Memahami kebutuhan modularitas OOP dan dokumentasi API sebagai target belajar (`U003`). | Mampu merumuskan mitigasi *scope creep* (*backlog*) dan pendekatan bertahap (*checkpoint* per modul). | `U003`, `U015`, `U020` | Pemahaman prosedural teramati secara verbal, namun belum diuji melalui kode produksi. |
-| **Skill** | Mengalami kesulitan menjaga kerapian kode saat tekanan waktu meningkat (`U004`). | Mendemonstrasikan komunikasi asertif (`U019`) dan komunikasi persuasif berbasis tolok ukur (`U014–U015`). | `U004`, `U014`, `U015`, `U019` | Demonstrasi berbasis teks; membutuhkan bukti riwayat *commit* GitHub pada `15` dan `27 Oktober 2026`. |
+| **SWOT Diri** | **Weakness & Threat:** Cenderung menulis kode tanpa struktur modular saat dikejar tenggat; rentan terdistraksi beban mata kuliah paralel. | **Strength & Strategy:** Memiliki strategi penolakan asertif, *time-blocking*, dan pencatatan *backlog* untuk melindungi prioritas *milestone*. | `U004`, `U012`, `U019`, `U020` | Respons masih berupa pernyataan rencana dalam skenario hipotetis; konsistensi harian belum teruji. |
+| **Attitude** | Muncul dorongan kompromi kualitas (*"yang penting programnya jalan dulu"*, `U012`) dan tekanan perfeksionisme (*"fokus dan disiplin"*, `U013`). | Menegaskan komitmen fokus bertahap dan estimasi beban kerja yang proporsional (`U013`, `U015`, `U022`). | `U012`, `U013`, `U015`, `U022` | Penegasan nilai diri secara verbal; ketahanan di bawah tekanan tenggat nyata memerlukan verifikasi. |
+| **Knowledge** | Memahami kebutuhan modularitas OOP dan dokumentasi API sebagai target belajar (`U003`). | Mampu merumuskan mitigasi *scope creep* (*backlog*), kontrak *style guide*, dan *checkpoint* per modul. | `U003`, `U009`, `U015`, `U020` | Pemahaman prosedural teramati secara verbal, namun belum diuji melalui kode produksi. |
+| **Skill** | Mengalami kesulitan menjaga kerapian kode saat tekanan waktu meningkat (`U004`). | Mendemonstrasikan komunikasi asertif (`U019`) dan negosiasi tolok ukur bertahap (`U014–U015`). | `U004`, `U014`, `U015`, `U019` | Demonstrasi berbasis teks; membutuhkan bukti riwayat *commit* GitHub pada `15` dan `27 Oktober 2026`. |
 
-## 2. Evaluasi Stimulus–Respons dan Koreksi Asumsi
+## 2. Evaluasi Stimulus–Respons dan Pemeriksaan Keyakinan Diri
 
 | Episode / ID | Hambatan / Status Target | Stimulus Komunikator | Respons Target / Simulator | Dampak & Evaluasi Kritis |
 |---|---|---|---|---|
-| `U012 → U013` | Dorongan internal mengambil jalan pintas saat tenggat mendekat. | Dialog penguat diri bahwa kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi (`U013`). | Simulator menerima pernyataan diri dan beralih ke segmen pembanding Budi (`AI014`). | **Reflektif, namun perlu batas realistis:** Membangkitkan kesadaran jangka panjang, tetapi pernyataan *"fokus dan disiplin"* saja tidak cukup jika tidak disertai alokasi blok waktu konkret. |
-| `AI014 → U014 → AI015` | Keberatan pembanding Budi terhadap perlunya *refactoring* pada kode yang sudah jalan. | Mengapresiasi komitmen kelancaran program Budi, lalu memaparkan risiko *bug* dan waktu *debugging* tanpa modularitas. | Budi memahami risiko *bug*, namun mempertanyakan jaminan jadwal dan standar kualitas (`AI015`). | **Efektif sebagian:** Apresiasi meredam penolakan awal, tetapi komunikator langsung memberi penjelasan teknis sebelum menggali pengalaman atau kekhawatiran spesifik Budi. |
+| `U012 → U013` | Dorongan internal mengambil jalan pintas saat tenggat mendekat. | Dialog penguat diri bahwa kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi (`U013`). | Simulator menerima pernyataan diri dan beralih ke segmen pembanding Budi (`AI014`). | **Perlu perbaikan pesan diri:** Memicu kesadaran jangka panjang, tetapi keyakinan bahwa disiplin semata menyelesaikan *technical debt* perlu dikoreksi dengan blok waktu terukur (lihat perbaikan pesan di bawah). |
+| `AI014 → U014 → AI015` | Keberatan pembanding Budi terhadap perlunya *refactoring* pada kode yang sudah jalan. | Mengapresiasi komitmen kelancaran program Budi, lalu memaparkan risiko *bug* dan waktu *debugging* tanpa modularitas. | Budi memahami risiko *bug*, namun mempertanyakan jaminan jadwal dan standar kualitas (`AI015`). | **Efektif sebagian:** Apresiasi meredam penolakan awal, tetapi komunikator langsung memberi penjelasan teknis sebelum menggali bagian mana dari prosedur lama yang paling dijaga Budi. |
 | `U015 → AI016` | Kekhawatiran Budi akan jadwal berantakan dan penurunan standar kualitas. | Menjanjikan jadwal tidak terganggu melalui pendekatan per modul, *boilerplate* + *style guide* dalam 2 hari, serta *checkpoint* akhir modul. | Budi menyetujui secara bersyarat (*"Tunjukkan dulu boilerplate dan panduannya dalam dua hari"*, `AI016`). | **Terstruktur, memuat janji kuat:** Penyediaan *boilerplate* dan *checkpoint* menjawab kebutuhan kepastian prosedur, namun frasa *"Saya jamin"* bersifat terlalu mutlak. |
-| `AI019 → U019` | Uji ulang 1: permintaan bantuan mendesak untuk tugas mata kuliah lain. | Mengingatkan fokus prioritas diri, lalu menolak secara sopan dengan menawarkan bantuan terbatas setelah *milestone* selesai. | Simulator mencatat keberhasilan penyaringan prioritas (`AI020`). | **Asertif & menjaga relasi:** Batas tanggung jawab ditegakkan tanpa merusak hubungan pertemanan, meski respons rekan tidak diperankan. |
-| `AI020 → U020–U021` | Uji ulang 2: godaan menambah fitur rekomendasi AI di tengah pengerjaan. | Mencatat ide fitur ke *backlog* GitHub (`Future Enhancement`) dan menetapkan indikator ketepatan jadwal 2 hari & 14 hari. | Simulator memvalidasi pencegahan *scope creep* (`AI021`). | **Disiplin cakupan:** Mencegah *scope creep* secara sistematis, namun indikator `U021` baru mengukur ketepatan waktu, belum mencakup kualitas pengujian kode. |
+| `AI019 → U019` | `[SITUASI HIPOTETIS]` Uji ulang 1: permintaan bantuan mendesak untuk tugas mata kuliah lain. | Mengingatkan fokus prioritas diri, lalu menolak secara sopan dengan menawarkan bantuan terbatas setelah *milestone* selesai. | Simulator mencatat keberhasilan penyaringan prioritas (`AI020`). | **Asertif & menjaga relasi:** Batas tanggung jawab ditegakkan tanpa merusak hubungan pertemanan, meski respons rekan tidak diperankan. |
+| `AI020 → U020–U021` | `[SITUASI HIPOTETIS]` Uji ulang 2: godaan menambah fitur rekomendasi AI di tengah pengerjaan. | Mencatat ide fitur ke *backlog* GitHub (`Future Enhancement`) dan menetapkan indikator ketepatan jadwal 2 hari & 14 hari. | Simulator memvalidasi pencegahan *scope creep* (`AI021`). | **Disiplin cakupan:** Mencegah *scope creep* secara sistematis, namun indikator `U021` baru mengukur ketepatan waktu, belum mencakup kualitas pengujian kode. |
+
+### Pemeriksaan Keyakinan dan Perbaikan Pesan kepada Diri Sendiri
+
+Karena simulator pada `AI014` langsung berpindah ke segmen Budi sebelum menggali respons batin dan revisi pesan diri peserta, berikut adalah hasil pemeriksaan keyakinan dan perbaikan pesan diri terhadap `U013`:
+
+* **Respons batin yang dirasakan setelah `U013`:** Muncul rasa tanggung jawab yang kuat untuk segera membereskan arsitektur, tetapi sekaligus muncul tekanan perfeksionis (*"harus benar sejak awal"*) yang justru berpotensi memicu penundaan saat menghadapi modul yang rumit.
+* **Pemeriksaan keyakinan (`U013`):** Keyakinan bahwa *"kualitas sistem adalah fungsi dari fokus dan disiplin"* benar sebagian, tetapi keliru jika mengabaikan keterbatasan waktu harian dan kebutuhan memecah target besar menjadi unit kerja kecil.
+* **Perbaikan pesan kepada diri sendiri:** *"Olsen, kualitas arsitektur tidak dicapai dengan menuntut kesempurnaan sekaligus, melainkan dengan mengalokasikan blok waktu 90 menit per hari untuk menyelesaikan satu sub-modul dan pengujiannya secara bertahap sesuai checklist."*
 
 ::: {.callout-warning}
 ## Audit Kritis dan Koreksi Mandiri atas Kelemahan Transkrip
-Sebagai bentuk evaluasi objektif pasca-sesi, komunikator mengidentifikasi lima keterbatasan metodologis dan eksekusi pada transkrip Bagian C yang perlu dikoreksi dalam analisis:
+Sebagai bentuk evaluasi objektif pasca-sesi, komunikator mengidentifikasi lima keterbatasan metodologis dan eksekusi pada transkrip Bagian C:
 
-1. **Premis Absolut pada Dialog Diri (`U013`):** Pernyataan *"keberhasilan dan kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi"* membingkai masalah *technical debt* semata-mata sebagai persoalan niat dan fokus. Pada praktik rekayasa perangkat lunak nyata, fokus tinggi tanpa estimasi beban kerja yang realistis atau penguasaan pola desain (*design patterns*) tetap berisiko menghasilkan kode kurang optimal.
-2. **Jaminan Mutlak Tanpa Bukti Empiris (`U015`):** Ungkapan *"Saya jamin jadwal utama tidak terganggu"* kepada Budi merupakan janji kuat yang berisiko menurunkan kredibilitas apabila proses *refactoring* ternyata menemukan dependensi tersembunyi. Rumusan yang lebih akurat adalah menyampaikan **mitigasi risiko bertahap** (*incremental refactoring* per modul), bukan jaminan nol gangguan.
-3. **Kurangnya Penggalian Perspektif Lawan Bicara (`U014`) & Ketiadaan Hipotesis Awal Budi:** Pada `U014`, komunikator langsung memaparkan argumen risiko *bug* sebelum menanyakan bagian mana dari prosedur lama yang paling dijaga oleh Budi. Selain itu, dugaan awal profil Budi tidak dinyatakan sebelum simulator mengungkapkannya pada `AI014` (dan simulator menyebut label `ISTJ` secara langsung pada `AI024`), sehingga validasi profil dari perilaku tidak dapat diklaim penuh.
-4. **Keterbatasan Uji Ulang & Indikator Kualitas (`U019–U021`):** Skenario uji ulang hanya menguji gangguan pada diri sendiri (tugas luar dan ide fitur baru), sementara **tidak ada giliran uji ulang bersama Budi** untuk menguji ketahanan kesepakatan saat jadwal mulai mepet. Pada `U021`, indikator keberhasilan juga masih berfokus pada *ketepatan jadwal* (2 hari dan 14 hari), belum merinci indikator *kualitas* hasil *refactoring*.
-5. **Koreksi Kesalahan Tanggal Tindak Lanjut:** Rencana awal 2 hari sejak `13 Oktober 2026` jatuh pada **15 Oktober 2026** (sebagaimana tercatat di `AI010` dan `AI024`), dan telah diselaraskan pada tabel rencana tindak lanjut Bagian E.
+1. **Premis Absolut pada Dialog Diri (`U013`):** Pernyataan *"keberhasilan dan kualitas sistem adalah fungsi dari fokus dan disiplin eksekusi"* terlalu menyederhanakan akar *technical debt*. Tanpa alokasi blok waktu harian dan estimasi dependensi modul, dorongan disiplin saja rentan runtuh saat tenggat mata kuliah lain bertumpuk.
+2. **Jaminan Mutlak Tanpa Bukti Empiris (`U015`):** Ungkapan *"Saya jamin jadwal utama tidak terganggu"* kepada Budi merupakan janji berlebih (*overpromise*). Rumusan yang lebih jujur adalah menyampaikan **mitigasi risiko bertahap** (*incremental refactoring* per modul dengan batas perubahan terkendali), bukan jaminan nol gangguan.
+3. **Evaluasi Gaya Komunikasi kepada Budi (`U014–U016`):** Pada `U014`, komunikator langsung menyampaikan argumen risiko *bug* sebelum menanyakan bagian mana dari prosedur lama yang paling dijaga Budi. Hal yang perlu diubah dari gaya komunikasi ke depan adalah **mendahulukan pertanyaan eksploratif** sebelum mengajukan solusi teknis, serta tidak menggunakan label `ISTJ` (`U022`, `AI024`) sebagai dasar penilaian karena label tersebut berasal dari parameter simulator.
+4. **Keterbatasan Uji Ulang & Indikator Kualitas (`U019–U021`):** Skenario uji ulang hanya menguji gangguan pada diri sendiri dalam **situasi hipotetis**, tanpa giliran uji ulang bersama Budi saat jadwal mulai mepet. Pada `U021`, indikator keberhasilan juga baru mengukur *ketepatan waktu* (`2 hari` dan `14 hari`), belum merinci indikator *kualitas* kode dan keterbacaan dokumentasi.
+5. **Koreksi Tanggal Tindak Lanjut:** Rencana awal 2 hari sejak `13 Oktober 2026` jatuh pada **15 Oktober 2026** (`AI010`, `AI024`), dan telah diselaraskan pada tabel rencana tindak lanjut.
 :::
 
 ## 3. Pengaruh Pesan Personal dan Kualitas Relasi
 
-| Episode / ID | Indikator Pesan Personal | Respons Target | Dinamika Kualitas Relasi | Batas Inferensi |
+| Episode / ID | Indikator Pesan Personal | Respons Target | Kategori Kualitas Relasi (Rendah / Sedang / Tinggi) | Batas Inferensi |
 |---|---|---|---|---|
-| `U014 → AI015` | Pengakuan atas kontribusi rekan (*"saya sangat menghargai komitmenmu untuk menjaga kelancaran program yang sudah ada"*). | *"Aku paham kekhawatiranmu soal bug. Tapi refactoring butuh waktu."* | **Rasa aman & keterbukaan:** Meningkat dari rendah ke sedang; Budi mau menyampaikan kekhawatiran spesifiknya terkait jadwal dan kualitas. | Apresiasi awal menurunkan resistensi, namun kepercayaan belum terbentuk sebelum ada tolok ukur. |
-| `U015 → AI016` | Pengambilan tanggung jawab konkret (*"Saya yang bertanggung jawab menyiapkan dasarnya"*) dan kesepakatan *checkpoint* bersama. | *"Tunjukkan dulu boilerplate dan panduannya dalam dua hari seperti yang kamu janjikan."* | **Kepercayaan awal:** Sedang dan bersifat **bersyarat** pada pembuktian artifak nyata dalam 2 hari. | Kesepakatan simulasi tidak otomatis berarti kepercayaan bertahan jika eksekusi terlambat. |
-| `U019` | Empati dan penghargaan saat menolak permintaan rekan (*"Terima kasih sudah menghubungi saya"*) disertai opsi bantuan alternatif setelah *milestone*. | Tidak ada respons (rekan tidak diperankan dalam skenario hipotetis). | **Keseimbangan tegas–peduli:** Menjaga batas prioritas pribadi sekaligus menunjukkan kepedulian terbatas. | Efektivitas penolakan asertif terhadap perasaan rekan belum teramati secara langsung. |
+| `U014 → AI015` | Pengakuan atas kontribusi rekan (*"saya sangat menghargai komitmenmu untuk menjaga kelancaran program yang sudah ada"*). | *"Aku paham kekhawatiranmu soal bug. Tapi refactoring butuh waktu."* | **Rasa aman:** Sedang<br>**Merasa dipahami/dipedulikan:** Sedang<br>**Kepercayaan:** Rendah–Sedang<br>**Kesediaan membuka informasi:** Sedang (Budi mengungkap kekhawatiran jadwal & standar) | Apresiasi awal menurunkan resistensi, namun kepercayaan belum terbentuk sebelum ada tolok ukur. |
+| `U015 → AI016` | Pengambilan tanggung jawab konkret (*"Saya yang bertanggung jawab menyiapkan dasarnya"*) dan kesepakatan *checkpoint* bersama. | *"Tunjukkan dulu boilerplate dan panduannya dalam dua hari seperti yang kamu janjikan."* | **Rasa aman:** Sedang–Tinggi<br>**Merasa dipahami/dipedulikan:** Sedang–Tinggi<br>**Kepercayaan:** Sedang (**bersyarat** pada bukti 2 hari)<br>**Kesediaan membuka informasi:** Sedang | Kesepakatan simulasi tidak otomatis berarti kepercayaan bertahan jika eksekusi terlambat. |
+| `U019` (`[Hipotetis]`) | Empati dan penghargaan saat menolak permintaan rekan (*"Terima kasih sudah menghubungi saya"*) disertai opsi bantuan alternatif setelah *milestone*. | Tidak ada respons (rekan tidak diperankan dalam skenario hipotetis). | **Rasa aman:** Sedang (estimasi verbal)<br>**Merasa dipahami/dipedulikan:** Sedang<br>**Kepercayaan:** Sedang<br>**Kesediaan membuka informasi:** Tidak terukur | Efektivitas penolakan asertif terhadap perasaan rekan belum teramati secara langsung. |
 
-## 4. Uji Ulang dan Adaptasi Terhadap Gangguan Baru
+## 4. Uji Ulang dan Adaptasi Terhadap Gangguan Baru (`[Situasi Hipotetis]`)
 
-* **Stimulus gangguan (`AI019` & `AI020`):** Dua gangguan realistis dalam pengembangan perangkat lunak mahasiswa: (1) permintaan bantuan tugas kelompok dari mata kuliah lain saat jam fokus utama, dan (2) godaan internal menambah fitur rekomendasi berbasis AI di tengah pengerjaan.
+* **Stimulus gangguan (`AI019` & `AI020` — `[SITUASI HIPOTETIS]`):** Dua gangguan realistis dalam pengembangan perangkat lunak mahasiswa: (1) permintaan bantuan tugas kelompok dari mata kuliah lain saat jam fokus utama, dan (2) godaan internal menambah fitur rekomendasi berbasis AI di tengah pengerjaan.
 * **Evaluasi adaptasi (`U019–U021`):**
-  * *Kelebihan:* Komunikator mampu beralih dari sekadar motivasi abstrak (`U013`) menjadi tindakan prosedural yang konkret, yaitu melakukan negosiasi waktu bantuan (`U019`) dan memanfaatkan *backlog* GitHub untuk menampung ide tanpa mengganggu *milestone* utama (`U020`).
-  * *Keterbatasan:* Pengujian masih bersifat satu arah (tanpa dialog lanjutan jika rekan mendesak atau jika *refactoring* menemui jalan buntu teknis), dan ukuran evaluasi pada `U021` belum memasukkan metrik kualitas kode.
+  * *Kelebihan:* Komunikator mampu beralih dari motivasi abstrak (`U013`) menjadi tindakan prosedural yang konkret, yaitu melakukan negosiasi waktu bantuan (`U019`) dan memanfaatkan *backlog* GitHub untuk menampung ide tanpa mengganggu *milestone* utama (`U020`).
+  * *Keterbatasan & perbaikan indikator (`U021`):* Pengujian masih bersifat satu arah (tanpa dialog lanjutan jika rekan mendesak atau jika *refactoring* menemui kendala teknis). Untuk melengkapi `U021`, indikator evaluasi tidak cukup hanya mengukur ketepatan jadwal 2 hari dan 14 hari, melainkan harus mencakup **skor keterbacaan dokumentasi oleh 5 penguji ($\ge 4/5$)** dan **nol *regression bug*** pada modul lama.
 
-## 5. Penilaian Enam Dimensi
+## 5. Penilaian Enam Dimensi (Usulan Evaluasi Mandiri Pra-Moderasi)
 
-Penilaian mandiri di bawah ini disusun berdasarkan bukti kutipan verbatim transkrip dengan mempertimbangkan temuan audit kritis di atas:
+Penilaian mandiri di bawah ini disusun sebagai **usulan evaluasi diri untuk moderasi dosen** berdasarkan bukti kutipan verbatim transkrip dan temuan audit kritis di atas:
 
 | Dimensi Rubrik | Skor (1–4) | ID & Kutipan Bukti Verbatim | Justifikasi Objektif & Catatan Batasan |
 |---|---|---|---|
-| **1. Tujuan dan Konteks** | **3** | `U006`: *"1 modul backend utama selesai direfaktorkan dengan arsitektur modular, dilengkapi dokumentasi OpenAPI/Swagger..."*<br>`U007`: *"ditinjau dan diuji coba oleh minimal 5 orang rekan tim..."* | Sasaran SMART, artifak teknis, dan tenggat (2 hari & 14 hari) dirumuskan jelas sesuai konteks masalah *technical debt*. Skor 3 (bukan 4) karena instrumen penilaian keterbacaan bagi 5 penguji belum dirinci. |
+| **1. Tujuan dan Konteks** | **3** | `U006`: *"1 modul backend utama selesai direfaktorkan dengan arsitektur modular, dilengkapi dokumentasi OpenAPI/Swagger..."*<br>`U007`: *"ditinjau dan diuji coba oleh minimal 5 orang rekan tim..."* | Sasaran SMART, artifak teknis, dan tenggat (2 hari & 14 hari) dirumuskan jelas sesuai konteks *technical debt*. Skor 3 karena rubrik pengujian keterbacaan bagi 5 penguji belum dirinci saat sesi berlangsung. |
 | **2. Persepsi dan Validasi Profil** | **3** | `U012`: *"godaan untuk mengambil jalan pintas saat tenggat mendekat..."*<br>`U014`: *"saya sangat menghargai komitmenmu untuk menjaga kelancaran program..."* | Mampu mengidentifikasi pola kelemahan diri sendiri secara jujur (`U012`, `U017`) dan menyasar kebutuhan prosedural Budi. Skor 3 karena dugaan awal Budi tidak dinyatakan sebelum `AI014` dan pengalaman Budi tidak digali lebih dulu. |
-| **3. Pemilihan dan Urutan Repertoar** | **4** | `U014` (apresiasi & alasan risiko) → `U015` (*boilerplate*, *style guide*, *checkpoint* per modul) → `U020` (*backlog* GitHub). | Urutan strategi sangat runtut: memvalidasi stabilitas sistem lama terlebih dahulu sebelum menawarkan perubahan bertahap dengan tolok ukur yang jelas. |
+| **3. Pemilihan dan Urutan Repertoar** | **4** | `U014` (apresiasi & alasan risiko) → `U015` (*boilerplate*, *style guide*, *checkpoint* per modul) → `U020` (*backlog* GitHub). | Urutan strategi runtut dan kontekstual: memvalidasi stabilitas sistem lama terlebih dahulu sebelum menawarkan perubahan bertahap dengan tolok ukur yang jelas. |
 | **4. Eksekusi Jelas, Peduli, dan Konsisten** | **3** | `U015`: *"Kita tidak merombak sekaligus, melainkan per modul."*<br>`U019`: *"Saat ini saya sedang memfokuskan alokasi waktu untuk menyelesaikan milestone backend..."* | Komunikasi lugas, sopan, asertif saat menolak distraksi, dan menghargai pilihan rekan. Skor 3 karena terdapat jaminan mutlak (*"Saya jamin"*, `U015`) dan premis absolut pada dialog diri (`U013`). |
 | **5. Evaluasi dan Adaptasi** | **3** | `U019`: Penolakan asertif dengan opsi bantuan malam hari.<br>`U020`: Mencatat ide AI ke *backlog* `Future Enhancement`. | Mampu merespons dua skenario gangguan dengan langkah prosedural nyata (`U019–U020`). Skor 3 karena tidak ada uji ulang lanjutan bersama Budi dan indikator `U021` hanya mengukur waktu, bukan kualitas kode. |
-| **6. Refleksi dan Lesson Learned** | **4** | `U022` & Subbagian D.6: Analisis hubungan prioritas diri dengan komunikasi prosedural, audit kelemahan (`U013–U015`), perubahan ASK diri, serta batas transfer. | Merangkum pelajaran inti mengenai kepemimpinan diri dan komunikasi berbasis tolok ukur, melengkapi komponen refleksi relasional, serta merumuskan batas penerapan nyata. |
+| **6. Refleksi dan Lesson Learned** | **4** | `U022` & Subbagian D.6: Pemeriksaan keyakinan & perbaikan pesan diri (`U013`), evaluasi gaya komunikasi ke Budi (`U014–U016`), perubahan ASK/SWOT, serta batas transfer. | Merangkum pelajaran inti mengenai kepemimpinan diri dan komunikasi berbasis tolok ukur, mengoreksi kelemahan pesan diri dan janji mutlak, serta merumuskan batas penerapan nyata. |
 
-$$\text{Nilai Sesi 1} = \frac{3 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{20}{24} \times 100 = \mathbf{83,33}$$
+$$\text{Usulan Skor Mandiri Sesi 1 (Pra-Moderasi)} = \frac{3 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{20}{24} \times 100 = \mathbf{83,33}$$
 
 ## 6. Refleksi Akhir dan Lesson Learned Komunikator
 
@@ -454,15 +463,13 @@ $$\text{Nilai Sesi 1} = \frac{3 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{20}{
    * *Stimulus efektif:* Memecah pekerjaan besar menjadi tahapan per modul dengan *checkpoint* pengujian (`U015`), menampung ide fitur baru ke *backlog* GitHub agar tidak mengganggu tenggat (`U020`), serta menyampaikan penolakan asertif dengan tetap menawarkan bantuan terbatas di luar jam fokus (`U019`).
    * *Stimulus berisiko/tidak efektif:* Memberikan jaminan mutlak bahwa jadwal pasti aman (`U015`), memaparkan argumen teknis kepada rekan sebelum menggali sudut pandangnya (`U014`), serta hanya mengandalkan kalimat motivasi diri (`U013`) tanpa jadwal kerja terblokir.
 3. **Perubahan ASK / SWOT Diri Sendiri:**
-   Melalui sesi ini, saya menyadari bahwa kelemahan utama saya bukan pada kurangnya pemahaman teknis arsitektur (*Knowledge*), melainkan pada manajemen batas komitmen (*Attitude* & *Skill*) saat beban tugas menumpuk. Perbaikan yang saya terapkan ke depan adalah mengganti pola *"mengerjakan semua permintaan sekaligus"* dengan **pemilahan prioritas berbasis *backlog***, serta menggunakan bahasa estimasi yang realistis (bukan jaminan mutlak) saat berkoordinasi dengan rekan tim.
+   Melalui sesi ini, saya menyadari bahwa kelemahan utama saya bukan pada kurangnya pemahaman teknis arsitektur (*Knowledge*), melainkan pada manajemen batas komitmen (*Attitude* & *Skill*) saat beban tugas menumpuk. Perbaikan yang saya terapkan ke depan adalah mengganti pola *"mengerjakan semua permintaan sekaligus"* dengan **pemilahan prioritas berbasis *backlog* dan blok waktu harian**, serta menggunakan bahasa estimasi risiko yang realistis (bukan jaminan mutlak) saat berkoordinasi dengan rekan tim.
 4. **Pertanyaan Relasional (Menjaga Kepedulian Sekaligus Batas Tanggung Jawab):**
    Pesan yang membantu menjaga rasa dipercaya dan dipedulikan saat menolak permintaan rekan (`U019`) adalah pengakuan positif atas kontribusinya, penjelasan jujur mengenai tenggat prioritas yang sedang dikerjakan, serta pemberian alternatif solusi tanpa meninggalkan rekan begitu saja. Sebaliknya, penolakan yang kaku tanpa empati atau penerimaan tugas di luar kapasitas yang berujung keterlambatan justru merusak kepercayaan tim.
 5. **Batas Transfer Pembelajaran:**
    Strategi penolakan asertif, pembagian *checkpoint* per modul, dan pencatatan *backlog* sangat efektif diterapkan pada proyek pengembangan perangkat lunak tim kecil dengan tenggat terukur. Namun, metode ini **tidak dapat langsung ditransfer** apabila: (a) hambatan utama bukan sekadar distraksi waktu, melainkan kurangnya penguasaan teknis dasar sehingga membutuhkan sesi *mentoring* atau *pair programming* bersama rekan yang lebih mahir, (b) ide fitur baru yang muncul ternyata merupakan syarat wajib dari pengguna/klien yang tidak bisa ditunda ke *backlog*, atau (c) rekan tim yang meminta bantuan berada pada jalur ketergantungan (*critical path*) yang jika tidak dibantu akan menghentikan seluruh integrasi proyek.
 
----
-
-# E) Rencana Tindak Lanjut Nyata
+## 7. Rencana Tindak Lanjut Nyata
 
 | Langkah Tindak Lanjut | Target Waktu | Dukungan & Mekanisme | Indikator Verifikasi Nyata |
 |---|---|---|---|
@@ -470,17 +477,6 @@ $$\text{Nilai Sesi 1} = \frac{3 + 3 + 4 + 3 + 3 + 4}{24} \times 100 = \frac{20}{
 | *Refactoring* 1 modul *backend* utama secara bertahap dengan *checkpoint* pengujian di setiap akhir modul | **16–25 Oktober 2026** (`U015`) | *Unit/integration test* & *backlog* GitHub (`U020`) | Seluruh sub-modul lulus *checkpoint* pengujian tanpa merusak fungsi utama |
 | Penyusunan dokumentasi API standar (OpenAPI/Swagger) dan pengujian keterbacaan/keandalan | **27 Oktober 2026** (14 hari, `U006–U007`) | Minimal 5 orang rekan tim dan pengguna proyek | Spesifikasi OpenAPI lengkap dan umpan balik tertulis dari minimal 5 penguji terkumpul |
 
----
+## 8. Rekapitulasi Komponen Penilaian UTS (Catatan Status)
 
-# F) Rekapitulasi Nilai Komponen UTS (Seluruh Sesi)
-
-| Komponen UTS | Bobot | Nilai Hasil Revisi Kritis | Kontribusi Terbobot | Status |
-|---|---:|---:|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Menunggu nilai dosen | — | Belum dihitung |
-| Sesi 1 (`hasil_1_18225061.qmd`) | 18% | `83,33` (`20/24`) | `15,00` | Selaras & direvisi |
-| Sesi 2a (`hasil_2a_18225061.qmd`) | 18% | `87,50` (`21/24`) | `15,75` | Selaras & direvisi |
-| Sesi 2b (`hasil_2b_18225061.qmd`) | 18% | `91,67` (`22/24`) | `16,50` | Selaras & direvisi |
-| Sesi 3a (`hasil_3a_18225061.qmd`) | 18% | `83,33` (`20/24`) | `15,00` | Selaras & direvisi |
-| Sesi 3b (`hasil_3b_18225061.qmd`) | 18% | `91,67` (`22/24`) | `16,50` | Selaras & direvisi |
-| **Subtotal 5 Sesi Simulasi** | **90%** | **Rata-rata: `87,50`** | **`78,75`** | **Siap digabung dengan `paper.qmd`** |
-| **Total Akhir UTS** | **100%** | — | **Belum dihitung** | Menunggu nilai `paper.qmd` (10%) |
+Sesuai pedoman penilaian UTS (`0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)`), nilai akhir administratif UTS **belum dihitung** selama nilai makalah pra-UTS (`paper.qmd`) belum ditetapkan oleh dosen, dan seluruh usulan skor sesi tetap menunggu moderasi dosen.

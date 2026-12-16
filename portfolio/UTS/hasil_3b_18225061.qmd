@@ -1,5 +1,5 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0 (Revisi Evaluasi Kritis)"
+title: "Laporan UTS KIPP 2026 — Versi 2.1 (Revisi Evaluasi Kritis & Kepatuhan Rubrik)"
 subtitle: "Sesi 3b — Kasus 3: Menawarkan Solusi TI dan AI"
 author: "Olsen Danilson Sitohang (18225061)"
 date: "2026-10-14"
@@ -113,7 +113,7 @@ Seluruh dialog di bawah ini merupakan **log transkrip aktual tanpa perubahan red
 
 # D) Hasil, Evaluasi, dan Refleksi Kritis
 
-## 1. Capaian Tujuan dan Batas Bukti Simulasi
+## 1. Capaian Tujuan dan Perubahan ASK / SWOT
 
 **Status capaian:** Tujuan komunikasi **tercapai dalam batas percakapan simulasi**, bukan bukti bahwa perangkat lunak telah terpasang atau teruji pada operasional usaha nyata.
 
@@ -126,7 +126,7 @@ Seluruh dialog di bawah ini merupakan **log transkrip aktual tanpa perubahan red
 | **Attitude (Target)** | Kritis, menuntut bukti langsung (*"Apa bukti pendekatan ini lebih baik?"*, `AI002`). | Kooperatif rasional, terbuka mendiskusikan parameter teknis, dan menghargai objektivitas (`AI005`, `AI011`). | `AI002`, `AI005`, `AI011` | Sikap kooperatif bersyarat pada transparansi margin kesalahan dan otonomi kendali. |
 | **Knowledge (Target)** | Belum mengetahui batas akurasi maupun mekanisme penyaringan pesan ambigu (`AI003`, `AI008`). | Memahami pembagian peran AI pembuat draf vs. kirim manual, 3 KPI *pilot*, serta aturan *threshold* (`AI004`, `AI009`). | `AI003`, `U004`, `AI009` | Pemahaman dibangun dari paparan asumsi simulasi tanpa demonstrasi kode atau data nyata. |
 | **Skill (Target)** | Membutuhkan cara agar staf tidak membuang waktu memeriksa draf yang salah (`AI004`, `AI008`). | Menyatakan staf teknis memahami logika *slider threshold* dan siap menjalankan *pilot* (`AI010`). | `AI008`, `U009`, `AI010` | Klaim pengujian logika bersama staf berasal dari narasi chatbot, bukan observasi lapangan. |
-| **Skill (Komunikator)** | Memiliki kemampuan merancang metrik evaluasi mandiri dan aturan *threshold* (`U002`). | Mampu menyusun 3 KPI *pilot* (`U005`) dan menyesuaikan mekanisme *slider* mandiri saat uji ulang (`U008–U009`). | `U002`, `U005`, `U008`, `U009` | Terdeteksi penyajian angka pembanding sebelum menggali baseline mitra (`U003`) dan klaim pembaruan *dashboard* (`U010`). |
+| **Skill (Komunikator)** | Memiliki kemampuan merancang metrik evaluasi mandiri dan aturan *threshold* (`U002`). | Mampu menyusun 3 KPI *pilot* (`U005`) dan menyesuaikan mekanisme *slider* mandiri saat uji ulang (`U008–U009`). | `U002`, `U005`, `U008`, `U009` | Terdeteksi penyajian angka pembanding sebelum menggali *baseline* mitra (`U003`) dan klaim pembaruan *dashboard* (`U010`). |
 
 ## 2. Evaluasi Stimulus–Respons dan Koreksi Asumsi
 
@@ -139,7 +139,7 @@ Seluruh dialog di bawah ini merupakan **log transkrip aktual tanpa perubahan red
 
 ::: {.callout-warning}
 ## Audit Kritis dan Koreksi Mandiri atas Kelemahan Transkrip
-Sebagai bentuk evaluasi objektif pasca-simulasi, komunikator mengidentifikasi empat kelemahan metodologis dan teknis pada transkrip Bagian C yang harus dikoreksi dalam analisis:
+Sebagai bentuk evaluasi objektif pasca-simulasi, komunikator mengidentifikasi empat kelemahan metodologis dan teknis pada transkrip Bagian C:
 
 1. **Penyajian Angka Benchmark Sebelum Menggali Baseline Mitra (`U003`):** Pada `U003`, komunikator langsung menyebut *"memangkas waktu pemilahan pesan FAQ dari rata-rata 3 menit menjadi 10 detik"* dan *"akurasi 92%"* sebelum mengetahui volume pesan maupun waktu penanganan aktual di usaha Dimas (yang baru diungkap pada `AI003`). Pada konsultasi nyata, angka *baseline* harus digali dari data mitra terlebih dahulu agar perbandingan tidak dianggap asumsi sepihak.
 2. **Klaim Kesiapan Sistem & Dashboard Secara Instan (`U010`):** Pernyataan *"Dokumen teknis dan dashboard siap pakai telah kami perbarui"* pada `U010` merupakan klaim perubahan artifak sistem di tengah percakapan teks yang tidak dapat diverifikasi kebenarannya oleh simulator.
@@ -149,11 +149,11 @@ Sebagai bentuk evaluasi objektif pasca-simulasi, komunikator mengidentifikasi em
 
 ## 3. Pengaruh Pesan Personal dan Kualitas Relasi
 
-| Episode | Indikator Pesan Personal | Respons Target | Dinamika Kualitas Relasi | Batas Inferensi |
+| Episode / ID | Indikator Pesan Personal | Respons Target | Kategori Kualitas Relasi (Rendah / Sedang / Tinggi) | Batas Inferensi |
 |---|---|---|---|---|
-| `U003 → AI003` | Penghargaan intelektual (*"Sebagai pengelola yang obyektif, Mas Dimas memang berhak menuntut bukti kuantitatif"*). | *"Data akurasi 92% dan keterbatasan 8% itu terdengar lebih rasional daripada klaim tanpa cela."* | **Rasa aman & keterbukaan:** Meningkat dari rendah ke sedang–tinggi; target mau berbagi data operasional internal. | Penghargaan berbasis nalar objektif jauh lebih efektif dibanding pujian emosional pada mitra yang analitis. |
-| `U005 → AI005` | Penyerahan hak evaluasi dan hak pembatalan sepihak tanpa kewajiban finansial kepada target. | *"Ini memberi ruang bagi saya untuk mengevaluasi data secara independen."* | **Kepercayaan awal:** Meningkat ke tinggi karena target merasa tidak dipaksa membeli produk. | Kepercayaan bersifat rasional dan bersyarat pada pembuktian 3 KPI selama *pilot*. |
-| `U008–U010 → AI011` | Apresiasi atas ketelitian analisis teknis target dan pemberian kontrol parameter *slider* mandiri. | *"Transparansi, objektivitas, dan penghormatan Anda terhadap otonomi kendali kami membuat diskusi teknis ini sangat produktif."* | **Kemitraan profesional:** Tinggi dalam konteks simulasi; tercapai rasa saling menghormati antar-rekan teknis. | Pernyataan `AI011` dan `AI013` merupakan respons simulasi chatbot. |
+| `U003 → AI003` | Penghargaan intelektual (*"Sebagai pengelola yang obyektif, Mas Dimas memang berhak menuntut bukti kuantitatif"*). | *"Data akurasi 92% dan keterbatasan 8% itu terdengar lebih rasional daripada klaim tanpa cela."* | **Rasa aman:** Sedang–Tinggi<br>**Merasa dipahami/dipedulikan:** Sedang–Tinggi<br>**Kepercayaan:** Sedang<br>**Kesediaan membuka informasi:** Tinggi (mengungkap volume 120 pesan/hari & 40% FAQ) | Penghargaan berbasis nalar objektif jauh lebih efektif dibanding pujian emosional pada mitra yang analitis. |
+| `U005 → AI005` | Penyerahan hak evaluasi dan hak pembatalan sepihak tanpa kewajiban finansial kepada target. | *"Ini memberi ruang bagi saya untuk mengevaluasi data secara independen."* | **Rasa aman:** Tinggi<br>**Merasa dipahami/dipedulikan:** Tinggi<br>**Kepercayaan:** Tinggi (**bersyarat** pada 3 KPI *pilot*)<br>**Kesediaan membuka informasi:** Sedang–Tinggi | Kepercayaan bersifat rasional dan bersyarat pada pembuktian 3 KPI selama *pilot*. |
+| `U008–U010 → AI011` | Apresiasi atas ketelitian analisis teknis target dan pemberian kontrol parameter *slider* mandiri. | *"Transparansi, objektivitas, dan penghormatan Anda terhadap otonomi kendali kami membuat diskusi teknis ini sangat produktif."* | **Rasa aman:** Tinggi<br>**Merasa dipahami/dipedulikan:** Tinggi<br>**Kepercayaan:** Tinggi (dalam batas simulasi)<br>**Kesediaan membuka informasi:** Tinggi | Pernyataan `AI011` dan `AI013` merupakan respons simulasi chatbot. |
 
 ## 4. Uji Ulang dan Adaptasi Terhadap Gangguan Baru
 
@@ -162,20 +162,20 @@ Sebagai bentuk evaluasi objektif pasca-simulasi, komunikator mengidentifikasi em
   * *Kelebihan:* Uji ulang berlangsung dinamis dalam 3 giliran respons (`U008–U010`). Komunikator tidak bersikap defensif, segera menetapkan batas *Confidence Threshold* 85% dengan *Label Merah* otomatis ke jalur manual (`U008`), dan merespons pertanyaan lanjutan (`AI009`) dengan memberikan kontrol *slider* mandiri 80%–90% (`U009`).
   * *Keterbatasan:* Klaim bahwa *dashboard* siap pakai sudah diperbarui seketika (`U010`) tidak disertai bukti artifak, dan kalibrasi skor kepercayaan pada bahasa daerah tetap perlu diuji pada data aktual selama masa *pilot*.
 
-## 5. Penilaian Enam Dimensi
+## 5. Penilaian Enam Dimensi (Usulan Evaluasi Mandiri Pra-Moderasi)
 
-Penilaian mandiri di bawah ini disusun berdasarkan bukti kutipan verbatim transkrip dengan mempertimbangkan temuan audit kritis di atas:
+Penilaian mandiri di bawah ini disusun sebagai **usulan evaluasi diri untuk moderasi dosen** berdasarkan bukti kutipan verbatim transkrip dan temuan audit kritis di atas:
 
 | Dimensi Rubrik | Skor (1–4) | ID & Kutipan Bukti Verbatim | Justifikasi Objektif & Catatan Batasan |
 |---|---|---|---|
 | **1. Tujuan dan Konteks** | **4** | `U002`: *"menghargai pemikiran kritisnya, menyajikan metrik evaluasi terukur, menjamin kontrol manusia 100% (human-in-the-loop), serta menyepakati uji coba mandiri tanpa risiko."* | Tujuan, parameter evaluasi (3 KPI *pilot* 7 hari), dan jadwal uji coba dirumuskan eksplisit dan selaras dengan konteks mitra yang skeptis. |
-| **2. Persepsi dan Validasi Profil** | **3** | `U003`: *"Boleh saya tahu, berapa estimasi volume pesan harian dan batas toleransi kesalahan yang dapat diterima..."* | Berhasil memvalidasi karakter kritis target (`AI003`) dan menggali volume pesan. Skor 3 (bukan 4) karena angka pembanding *3 menit* disebut sebelum menggali *baseline* mitra dan terdapat label *INTJ* tanpa dasar transkrip pada `U007`. |
+| **2. Persepsi dan Validasi Profil** | **3** | `U003`: *"Boleh saya tahu, berapa estimasi volume pesan harian dan batas toleransi kesalahan yang dapat diterima..."* | Berhasil memvalidasi karakter kritis target (`AI003`) dan menggali volume pesan. Skor 3 karena angka pembanding *3 menit* disebut sebelum menggali *baseline* mitra dan terdapat label *INTJ* tanpa dasar transkrip pada `U007`. |
 | **3. Pemilihan dan Urutan Repertoar** | **4** | `U003` (transparansi margin *error*) → `U004` (*human-in-the-loop*) → `U005` (3 KPI *pilot* mandiri) → `U008–U009` (*threshold* & *slider*). | Urutan argumen sangat sistematis dan persuasif: membangun kredibilitas lewat kejujuran data terlebih dahulu sebelum menawarkan kontrol operasional dan uji coba bebas risiko. |
 | **4. Eksekusi Jelas, Peduli, dan Konsisten** | **3** | `U004`: *"Tombol 'Kirim' 100% berada di bawah kendali staf Mas Dimas setelah draf diperiksa."*<br>`U009`: *"Otonomi penuh ada di tangan Mas Dimas dan tim."* | Bahasa lugas, objektif, bebas klaim bombastis, dan konsisten menjaga otonomi mitra di setiap giliran. Skor 3 karena terdapat klaim pembaruan *dashboard* secara instan (`U010`) dan klaim *"100% tercapai"* (`U011`). |
 | **5. Evaluasi dan Adaptasi** | **4** | `U008`: Penetapan *Confidence Threshold* 85% & *Label Merah* otomatis.<br>`U009`: Penyediaan *slider Threshold Adjustment* 80%–90%. | Mampu menjawab kekhawatiran teknis baru pada uji ulang 3 giliran secara logis, terukur, dan tetap mempertahankan kendali penuh di pihak customer (`AI010`). |
 | **6. Refleksi dan Lesson Learned** | **4** | `U011` & Subbagian D.6: Koreksi dugaan awal, evaluasi stimulus efektif vs. tidak efektif, audit kelemahan transkrip, perubahan ASK diri, serta batas transfer. | Menjawab seluruh komponen refleksi berbasis bukti transkrip, mengoreksi klaim *"100%"* dan urutan *baseline*, menguraikan perubahan ASK diri, serta merumuskan batas transfer nyata. |
 
-$$\text{Nilai Sesi 3b} = \frac{4 + 3 + 4 + 3 + 4 + 4}{24} \times 100 = \frac{22}{24} \times 100 = \mathbf{91,67}$$
+$$\text{Usulan Skor Mandiri Sesi 3b (Pra-Moderasi)} = \frac{4 + 3 + 4 + 3 + 4 + 4}{24} \times 100 = \frac{22}{24} \times 100 = \mathbf{91,67}$$
 
 ## 6. Refleksi Akhir dan Lesson Learned Komunikator
 
@@ -191,26 +191,10 @@ $$\text{Nilai Sesi 3b} = \frac{4 + 3 + 4 + 3 + 4 + 4}{24} \times 100 = \frac{22}
 5. **Batas Transfer Pembelajaran:**
    Pendekatan *human-in-the-loop* dengan *pilot benchmark* 7 hari dan pengaturan *confidence threshold* mandiri sangat efektif diterapkan pada mitra usaha yang memiliki literasi teknis baik dan membutuhkan kepastian kendali kualitas. Namun, pendekatan ini **tidak dapat langsung ditransfer** apabila: (a) mitra usaha kekurangan tenaga staf untuk melakukan peninjauan manual (*human review*) pada setiap draf jawaban, (b) bahasa pelanggan didominasi dialek daerah atau singkatan tidak baku yang belum memiliki data latih memadai sehingga memicu terlalu banyak *Label Merah*, atau (c) bisnis membutuhkan respons otomatis instan 24/7 tanpa jeda persetujuan staf.
 
----
-
-# E) Rencana Tindak Lanjut Nyata
+## 7. Rencana Tindak Lanjut Nyata
 
 | Langkah Tindak Lanjut | Target Waktu | Dukungan & Mekanisme | Indikator Verifikasi Nyata |
 |---|---|---|---|
 | Pengiriman dokumen teknis ringkas (2 halaman) berisi alur *human-in-the-loop*, definisi 3 KPI, dan panduan *override* | Sebelum Jumat pukul 14.00 WIB (`U006`, `AI006`) | Email resmi kepada Dimas | Dimas mengonfirmasi telah membaca dokumen dan memahami parameter uji |
 | Sesi persiapan teknis, kalibrasi awal *Confidence Threshold* (85%), dan simulasi tombol *override* bersama staf | Jumat pukul 14.00 WIB (durasi 30 menit, `U006`) | Pendampingan langsung oleh komunikator | Staf operasional berhasil menguji pemilahan *Label Merah* dan pengiriman manual |
 | Pelaksanaan *Pilot Benchmark Test* dan pencatatan harian 3 KPI (*Handling Time*, *Approval Rate*, pesanan tercecer) | Hari ke-1 hingga ke-7 pasca-pemasangan (`U005`) | *Dashboard* pemantauan mandiri dengan *slider* penyesuaian parameter | Log data 7 hari terkumpul lengkap sebagai dasar keputusan lanjut atau berhenti |
-
----
-
-# F) Rekapitulasi Nilai Komponen UTS (Referensi Konsistensi)
-
-| Komponen UTS | Bobot | Nilai Hasil Revisi Kritis | Kontribusi Terbobot | Status |
-|---|---:|---:|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Menunggu nilai dosen | — | Belum dihitung |
-| Sesi 1 (`hasil_1_18225061.qmd`) | 18% | `83,33` (`20/24`) | `15,00` | Direvisi |
-| Sesi 2a (`hasil_2a_18225061.qmd`) | 18% | `87,50` (`21/24`) | `15,75` | Direvisi |
-| Sesi 2b (`hasil_2b_18225061.qmd`) | 18% | `91,67` (`22/24`) | `16,50` | Direvisi |
-| Sesi 3a (`hasil_3a_18225061.qmd`) | 18% | `83,33` (`20/24`) | `15,00` | Direvisi |
-| Sesi 3b (`hasil_3b_18225061.qmd`) | 18% | `91,67` (`22/24`) | `16,50` | Direvisi |
-| **Total** | **100%** | — | **Belum dihitung** | Menunggu nilai `paper.qmd` & Sesi 1 |

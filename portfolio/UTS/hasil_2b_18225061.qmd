@@ -1,5 +1,5 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0 (Revisi Evaluasi Kritis)"
+title: "Laporan UTS KIPP 2026 — Versi 2.1 (Revisi Evaluasi Kritis & Kepatuhan Rubrik)"
 subtitle: "Sesi 2b — Kasus 2: Persahabatan dan Profesionalitas"
 author: "Olsen Danilson Sitohang (18225061)"
 date: "2026-10-14"
@@ -272,11 +272,11 @@ Sebagai bentuk refleksi objektif pasca-simulasi, komunikator mengidentifikasi em
 
 ## 3. Pengaruh Pesan Personal dan Kualitas Relasi
 
-| Episode | Indikator Pesan Personal | Respons Target | Dinamika Kualitas Relasi | Batas Inferensi |
+| Episode / ID | Indikator Pesan Personal | Respons Target | Kategori Kualitas Relasi (Rendah / Sedang / Tinggi) | Batas Inferensi |
 |---|---|---|---|---|
-| `U003 → AI003` | Pengakuan atas kepedulian Elsa terhadap anggota tim lain tanpa menyalahkan keterlambatannya. | *"Terima kasih ya Olsen sudah ngertiin."* | **Rasa aman & keterbukaan:** Meningkat dari rendah ke sedang–tinggi; target berani mengungkap rasa sungkannya. | Frasa *"Kamu selalu mikirin..."* (`U003`) adalah generalisasi yang baru tervalidasi sebagian pada `AI003`. |
-| `U005 → AI005` | Memberikan kepastian bahwa anggota lain (Rian) tidak dirugikan oleh perubahan tugas. | *"Penjelasan kamu bikin saya tenang karena Rian juga tidak merasa terbebani."* | **Kepercayaan:** Meningkat ke sedang–tinggi karena kekhawatiran etis/relasional target terjawab. | Kepercayaan bergantung pada keakuratan klaim mengenai Rian. |
-| `U009 → AI011` | Menghormati dan mengapresiasi usul pembagian 50-50 dari target (*"Ide yang sangat adil dan bijak, Sa!"*). | *"Saya jadi merasa sangat dihargai dan tenang kerja dalam tim ini."* | **Kepercayaan & penghormatan timbal balik:** Tinggi; target merasa diperlakukan setara, bukan sekadar dibantu karena lemah. | Pernyataan perasaan `AI011` dan `AI013` adalah respons simulasi chatbot. |
+| `U003 → AI003` | Pengakuan atas kepedulian Elsa terhadap anggota tim lain tanpa menyalahkan keterlambatannya. | *"Terima kasih ya Olsen sudah ngertiin."* | **Rasa aman:** Sedang–Tinggi<br>**Merasa dipahami/dipedulikan:** Sedang–Tinggi<br>**Kepercayaan:** Sedang<br>**Kesediaan membuka informasi:** Tinggi (mengungkap rasa sungkan & beban format rekan) | Frasa *"Kamu selalu mikirin..."* (`U003`) adalah generalisasi yang baru tervalidasi sebagian pada `AI003`. |
+| `U005 → AI005` | Memberikan kepastian bahwa anggota lain (Rian) tidak dirugikan oleh perubahan tugas. | *"Penjelasan kamu bikin saya tenang karena Rian juga tidak merasa terbebani."* | **Rasa aman:** Tinggi<br>**Merasa dipahami/dipedulikan:** Tinggi<br>**Kepercayaan:** Sedang–Tinggi (**bersyarat** pada transparansi tim)<br>**Kesediaan membuka informasi:** Sedang–Tinggi | Kepercayaan bergantung pada keakuratan klaim mengenai Rian. |
+| `U009 → AI011` | Menghormati dan mengapresiasi usul pembagian 50-50 dari target (*"Ide yang sangat adil dan bijak, Sa!"*). | *"Saya jadi merasa sangat dihargai dan tenang kerja dalam tim ini."* | **Rasa aman:** Tinggi<br>**Merasa dipahami/dipedulikan:** Tinggi<br>**Kepercayaan:** Tinggi (dalam batas simulasi)<br>**Kesediaan membuka informasi:** Tinggi | Pernyataan perasaan `AI011` dan `AI013` adalah respons simulasi chatbot. |
 
 ## 4. Uji Ulang dan Adaptasi Terhadap Gangguan Baru
 
@@ -285,9 +285,9 @@ Sebagai bentuk refleksi objektif pasca-simulasi, komunikator mengidentifikasi em
   * *Kelebihan:* Uji ulang berjalan dinamis dalam 3 giliran respons peserta (`U008–U010`). Komunikator menjaga nada empatik, tidak panik, dan menunjukkan fleksibilitas tinggi dengan menerima usulan pembagian 50-50 dari Elsa (`U009`) disertai dukungan filter otomatis.
   * *Keterbatasan:* Komunikasi pada `U009` belum menyertakan konfirmasi eksplisit mengenai status pengerjaan 50% baris bawah yang menjadi tanggung jawab komunikator sendiri.
 
-## 5. Penilaian Enam Dimensi
+## 5. Penilaian Enam Dimensi (Usulan Evaluasi Mandiri Pra-Moderasi)
 
-Penilaian mandiri di bawah ini disusun berdasarkan bukti kutipan verbatim transkrip dengan mempertimbangkan temuan audit kritis di atas:
+Penilaian mandiri di bawah ini disusun sebagai **usulan evaluasi diri untuk moderasi dosen** berdasarkan bukti kutipan verbatim transkrip dengan mempertimbangkan temuan audit kritis di atas:
 
 | Dimensi Rubrik | Skor (1–4) | ID & Kutipan Bukti Verbatim | Justifikasi Objektif & Catatan Batasan |
 |---|---|---|---|
@@ -298,7 +298,7 @@ Penilaian mandiri di bawah ini disusun berdasarkan bukti kutipan verbatim transk
 | **5. Evaluasi dan Adaptasi** | **4** | `U008–U009`: Merespons kendala *sheet 2* dengan cepat lalu menyesuaikan rencana menjadi pembagian kolaboratif 50-50 sesuai usul target. | Mampu membaca ulang situasi saat kendala baru muncul (`AI008`), bernegosiasi dalam 3 giliran uji ulang, dan tetap menjaga tenggat waktu simulasi (`AI010`). |
 | **6. Refleksi dan Lesson Learned** | **4** | `U011` & Subbagian D.6: Analisis pesan pembangun kepercayaan (`AI005, AI009, AI011`), audit kelemahan (`U005, U008`), serta batas transfer. | Menjawab seluruh komponen refleksi berbasis bukti transkrip, mengoreksi klaim *"100%"*, menguraikan perubahan ASK diri, dan merumuskan batas transfer nyata. |
 
-$$\text{Nilai Sesi 2b} = \frac{4 + 3 + 4 + 3 + 4 + 4}{24} \times 100 = \frac{22}{24} \times 100 = \mathbf{91,67}$$
+$$\text{Usulan Skor Mandiri Sesi 2b (Pra-Moderasi)} = \frac{4 + 3 + 4 + 3 + 4 + 4}{24} \times 100 = \frac{22}{24} \times 100 = \mathbf{91,67}$$
 
 ## 6. Refleksi Akhir dan Lesson Learned Komunikator
 
@@ -314,9 +314,7 @@ $$\text{Nilai Sesi 2b} = \frac{4 + 3 + 4 + 3 + 4 + 4}{24} \times 100 = \frac{22}
 5. **Batas Transfer Pembelajaran:**
    Pendekatan validasi empatik dan negosiasi pembagian kerja 50-50 sangat efektif diterapkan pada rekan kerja yang memiliki rasa tanggung jawab tinggi namun terhambat oleh rasa sungkan dan ketidakjelasan batas. Namun, strategi ini **tidak dapat langsung ditransfer** apabila: (a) menghadapi anggota tim yang sengaja melempar tanggung jawab (*social loafing*), (b) redistribusi tugas melibatkan anggota ketiga tanpa persetujuan tertulis di kanal grup resmi, atau (c) kompleksitas teknis tugas membutuhkan waktu pengerjaan yang jauh melampaui estimasi singkat tanpa dapat disederhanakan melalui templat.
 
----
-
-# E) Rencana Tindak Lanjut Nyata
+## 7. Rencana Tindak Lanjut Nyata
 
 | Langkah Tindak Lanjut | Target Waktu | Dukungan & Mekanisme | Indikator Verifikasi Nyata |
 |---|---|---|---|
